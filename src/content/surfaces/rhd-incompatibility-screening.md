@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Rh isoimmunization }]
   specialties: [Obstetrics, Haematology]
-  systems: [Blood, Reproductive]
+  systems: [Blood, Reproductive system]
   stages: [Screening, Prevention]
   patients: [Pregnant women, Newborns]
   boxes:

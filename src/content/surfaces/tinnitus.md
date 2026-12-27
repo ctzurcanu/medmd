@@ -7,7 +7,7 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Tinnitus' }]
-  specialties: [Otolaryngology, Audiology, General practice]
+  specialties: [Otorhinolaryngology, Audiology, General practice]
   systems: [Sense organs]
   stages: [Diagnosis, Treatment]
   patients: [Adults]

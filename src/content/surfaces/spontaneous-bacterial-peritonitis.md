@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Peritonitis' }, { name: 'Liver cirrhosis' }]
   specialties: [Hepatology, Gastroenterology, Emergency medicine]
-  systems: [Digestive]
+  systems: [Digestive system]
   stages: [Diagnosis, Treatment, Prevention]
   patients: [Adults]
   boxes:

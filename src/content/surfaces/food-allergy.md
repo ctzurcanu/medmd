@@ -7,7 +7,7 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Food allergy' }]
-  specialties: [Allergy, Paediatrics, Dietetics]
+  specialties: [Allergology, Paediatrics, Nutrition]
   systems: [Immune system]
   stages: [Treatment, Follow-up]
   patients: [Children, Adults]

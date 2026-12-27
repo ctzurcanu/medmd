@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: "Candidiasis, vulvovaginal" }]
   specialties: [Gynaecology, General practice]
-  systems: [Reproductive]
+  systems: [Reproductive system]
   stages: [Treatment]
   patients: [Women, Pregnant women]
   boxes:

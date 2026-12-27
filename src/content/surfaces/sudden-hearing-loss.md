@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Sudden sensorineural hearing loss' }]
   specialties: [Otorhinolaryngology, General practice, Emergency medicine]
-  systems: [Ears]
+  systems: [Sense organs]
   stages: [Diagnosis, Treatment, Follow-up]
   patients: [Adults]
   boxes:

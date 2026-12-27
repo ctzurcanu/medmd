@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Lung neoplasms }]
   specialties: [General practice, Pulmonology, Oncology, Radiology]
-  systems: [Respiratory]
+  systems: [Respiratory system]
   stages: [Screening]
   patients: [Adults, Older adults]
   boxes:

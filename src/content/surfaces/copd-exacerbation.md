@@ -7,7 +7,7 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Chronic obstructive pulmonary disease' }]
-  specialties: [Emergency medicine, Respiratory medicine]
+  specialties: [Emergency medicine, Pulmonology]
   systems: [Respiratory system]
   stages: [Treatment]
   patients: [Adults]

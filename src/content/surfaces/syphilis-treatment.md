@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Syphilis }, { name: "Syphilis, latent" }]
   specialties: [Infectious diseases, General practice, Dermatology]
-  systems: [Reproductive, Nervous]
+  systems: [Reproductive system, Nervous system]
   stages: [Treatment, Follow-up]
   patients: [Adults, Pregnant women]
   boxes:

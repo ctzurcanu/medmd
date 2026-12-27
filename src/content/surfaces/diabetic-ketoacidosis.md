@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Diabetic ketoacidosis' }]
   specialties: [Endocrinology, Emergency medicine, Intensive care]
-  systems: [Endocrine]
+  systems: [Endocrine system]
   stages: [Diagnosis, Treatment]
   patients: [Adults]
   boxes:

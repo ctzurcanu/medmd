@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Rabies }, { name: Post-exposure prophylaxis }]
   specialties: [Emergency medicine, General practice, Infectious diseases]
-  systems: [Nervous, Immune]
+  systems: [Nervous system, Immune system]
   stages: [Prevention, Treatment]
   patients: [Adults, Children]
   boxes:

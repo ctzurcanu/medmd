@@ -7,8 +7,8 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Gastrointestinal haemorrhage' }]
-  specialties: [Gastroenterology, Emergency medicine, General medicine]
-  systems: [Digestive]
+  specialties: [Gastroenterology, Emergency medicine, Internal medicine]
+  systems: [Digestive system]
   stages: [Diagnosis, Treatment]
   patients: [Adults]
   boxes:

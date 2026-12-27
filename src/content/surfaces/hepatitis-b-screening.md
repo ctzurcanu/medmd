@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Hepatitis B }]
   specialties: [General practice, Infectious diseases, Hepatology]
-  systems: [Digestive]
+  systems: [Digestive system]
   stages: [Screening]
   patients: [Adults, Adolescents]
   boxes:

@@ -9,7 +9,7 @@ diagram:
   conditions: [{ name: Hypertension, mesh: D006973 }]
   icd11: [{ code: BA00, title: Essential hypertension }]
   specialties: [General practice, Cardiology, Nephrology]
-  systems: [Cardiovascular, Urinary]
+  systems: [Cardiovascular system, Urinary system]
   stages: [Treatment]
   patients: [Adults, Adults with diabetes, Adults with chronic kidney disease, Adults with cardiovascular disease]
   boxes:

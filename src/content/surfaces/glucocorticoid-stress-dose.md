@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Adrenal insufficiency' }]
   specialties: [Endocrinology, Emergency medicine, Anaesthesia]
-  systems: [Endocrine]
+  systems: [Endocrine system]
   stages: [Prevention, Treatment]
   patients: [Adults]
   boxes:

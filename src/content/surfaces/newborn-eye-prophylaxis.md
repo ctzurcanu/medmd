@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Ophthalmia neonatorum }, { name: Gonorrhea }]
   specialties: [Paediatrics, Obstetrics, Ophthalmology]
-  systems: [Eyes]
+  systems: [Sense organs]
   stages: [Prevention]
   patients: [Newborns]
   boxes:

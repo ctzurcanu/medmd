@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Syphilis }]
   specialties: [General practice, Infectious diseases]
-  systems: [Reproductive]
+  systems: [Reproductive system]
   stages: [Screening, Diagnosis]
   patients: [Adults, Adolescents]
   boxes:

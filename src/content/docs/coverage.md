@@ -1,0 +1,151 @@
+---
+title: Which sources have been checked
+description: Publishers of medical guidelines, by country, with what each allows and what is still to do.
+---
+
+State on 27 December 2026: 684 diagrams from 529 documents of 216 publishers. No list of "everything on the internet" exists, so this page shows what was checked and what was not.
+
+A diagram is an adaptation. It can only be made when the publisher or the licence of the article allows adaptations. The full list of documents is under [Sources](/medmd/sources/).
+
+## Used
+
+| Country or region | Publishers |
+|---|---|
+| Americas | PAHO |
+| Asia and the Pacific | APHRS |
+| Australia | AADPA, Darwin melioidosis group, Diabetes Feet Australia, NEDC, NHMRC |
+| Australia and New Zealand | ANZJP panel, Australasian HS group, TSANZ |
+| Belgium | Belgian Bone Club |
+| Brazil | ABN, AMIB group, Brazil MoH, Brazilian ENT panel, Brazilian TB screening group, FEBRASGO, SBACV, SBD, SBEM, SBI, SBN, SBR |
+| Canada | Alberta shoulder pathway, CANMAT, Canadian IV iron panel, Canadian glioblastoma panel, SCC |
+| Canada and international | CHAEN, Hypoparathyroidism consensus |
+| China | Chinese RSV expert group, Chinese bladder cancer guideline, Chinese burn consensus, Chinese dental trauma group, Chinese heat stroke panel, Chinese paediatric syncope group, Chinese wart guideline |
+| Europe | EAACI, EAPD, EASD, EASL–EASD–EASO, ECCI, EFCD–ESE–ORCA, EHA–ESMO, EHF, EHS, EHTG–ESCP, ELN, ERA, ERN-EYE, ERS, ESAIC, ESE, ESGAR–EAES–EFISDS–ESGE, ESGO–ESTRO–ESP, ESHRE, ESICM, ESO, ESUR, ETA and BTA, EULAR, EUROMENE, Endo-ERN, EuroGuiDerm, European PKU group, European RDS group, European pancreatic cyst group, European trauma bleeding guideline, Scaphoid guide (EFORT), UEG–ESNM, Vertigo guidance group |
+| Europe and North America | ESPGHAN/NASPGHAN |
+| France | French toxoplasmosis group, SPLF and partners, SRLF–SFAR |
+| Germany | AGIHO/DGHO, DDG (S3), DGAI (S2k), DGG and partners, DGHNO-KHC, DGP, DGP phlebology, DTG, GTÜM, German FASD group |
+| Germany, Austria and Switzerland | DACH cardiac rehabilitation, DGN, MSTCG |
+| Gulf countries | Gulf TTP group |
+| Hong Kong | HK-DADI, Hong Kong dry eye group |
+| India | AIOS, ECTODERM India, ICS–NCCP, IPS, ISA, ISCCM, Indian dry eye group |
+| International | AEACN, AO Spine–Praxis, ARIA, Achondroplasia group, B12 expert panel, Bariatric pregnancy group, Caesarean PPH panel, Chagas consensus, Chiari consensus, Delphi panel, EAACI/GA²LEN urticaria, EHDN, ERAS Society, EXTRIP, Enuresis group, Fasting consensus, Global Andrology Forum, Granulomatous mastitis group, HerniaSurge, IGFS, IPNA, ISHAM, ISPAD, MASCC, Panther ACL group, Pituitary Society, Sarcoidosis Delphi panel, Spasticity panel |
+| Italy | AICE, ISPED, Italian fever panel, Italian hip dysplasia group, Italian paediatric societies, SICCR, SINePe, SIOMMMS, SIP, SIP–SITIP–SITOP, SISET |
+| Japan | J-SSCG, JES, JSA, JSCO, JSC–JSTDM, JSGE, JSPU, JSW, Japanese AKI committee |
+| Latin America | LATS, Latin American melasma group |
+| Netherlands | SWAB |
+| Poland | PTG-E |
+| Rwanda | Caesarean aftercare group |
+| Saudi Arabia | SANEM, STS, Saudi Health Council |
+| Scandinavia | Scandinavian vessel injury group |
+| Scotland | SIGN 157 authors |
+| South Africa | South Africa NDoH |
+| South Korea | KACAP, KASL, KES, KHRS, KSE, KSHF, KSLPL, KSM, KSNM, KSPE, KSVS, KSoLA, KTA, KUA, Korean SAH guideline group, Korean polyp group |
+| Southern Africa | SAHCS |
+| Spain | GEIS, SEOM |
+| Switzerland | Swiss neonatal group, Swiss paediatric societies |
+| Türkiye | TNS, Turkish Fabry panel |
+| United Kingdom | BAP, BSAC, BSG, BSH, BSPED, BSR, BTS, British Sarcoma Group, DAS, FPHC, Heel pain guide, IIH group, JBDS, NOGG, UK pessary group, UKHSA, UKKA |
+| United Kingdom and Ireland | PSGBI |
+| United States | ASAM, ATS, AVF–AVLS–SVM, CDC, Hyponatraemia guideline review, IDSA/ASTMH, NCI, RSDSA, USPSTF, VA/DoD, WMS guidelines review |
+| United States and Europe | ATA–ETA, Endocrine Society–ESE |
+| United States and Germany | NCS–DGNI |
+| Worldwide | ADA/EASD, International PCOS guideline, WHO, WSES |
+
+## Allowed, not fully used yet
+
+| Publisher | Country | Terms | What is missing |
+|---|---|---|---|
+| Ministry of Health, clinical protocols | Brazil | CC BY-NC-SA 4.0 for publications that say so; the website itself does not allow adaptations | Dengue, syphilis tests and advanced AIDS used; leprosy did not load; the other protocols show only the terms of the website |
+| Pan American Health Organization | Americas | CC BY-NC-SA 3.0 IGO, by publication | Dengue, chikungunya and Zika 2022 used; other publications to look through |
+| Ministry of Health | New Zealand | CC BY 4.0 | The opioid substitution document failed to load; adult weight (2017) not drawn |
+| SAMHSA, Treatment Improvement Protocols | United States | Public domain, except quoted material; no fee | Most files on its website do not open for the reader; the parts that opened hold no treatment steps |
+| National Cancer Institute, treatment information | United States | Text free to use, but not under the name PDQ | 58 cancers used, adults and children; some rare cancers, a few more childhood brain tumours and supportive care to do |
+| National Department of Health | South Africa | Free to adapt, not for profit | 25 hospital chapters for adults, 2 for children and 1 for primary care used; tuberculosis did not load; the books for children and primary care are cut off by the reader after the first chapters |
+
+## Reproduction allowed, adaptation not mentioned
+
+A diagram needs a yes from the publisher first.
+
+| Publisher | Country |
+|---|---|
+| European Centre for Disease Prevention and Control | European Union |
+| Ministry of Health, Uganda Clinical Guidelines | Uganda |
+| IMSS and CENETEC guidelines, for teaching within the national health system | Mexico |
+| Current Care (Käypä hoito) | Finland |
+| Public Health Agency | Canada |
+| Directorate of Health: open data licence, but the meaning may not be changed | Norway |
+
+## Link only
+
+The licence, or the publisher, does not allow a diagram, or no permission was found.
+
+| Publisher | Country |
+|---|---|
+| [Hypertension Canada](https://hypertension.ca/) | Canada |
+| [Canadian Task Force on Preventive Health Care](https://canadiantaskforce.ca/) | Canada |
+| [European Society of Cardiology](https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/all-esc-practice-guidelines/) | Europe |
+| [European Society for Medical Oncology (ESMO Open)](https://www.esmo.org/) | Europe |
+| [European Resuscitation Council](https://www.erc.edu/) | Europe |
+| [World Allergy Organization](https://www.worldallergy.org/) | International |
+| [International Federation of Gynecology and Obstetrics (some guidelines)](https://www.figo.org/) | International |
+| [iCARDIO Alliance](https://pmc.ncbi.nlm.nih.gov/) | International |
+| [International Society on Thrombosis and Haemostasis](https://www.isth.org/) | International |
+| [Surviving Sepsis Campaign](https://www.sccm.org/) | International |
+| [Japan Association of Endocrine Surgery](https://pmc.ncbi.nlm.nih.gov/) | Japan |
+| [National Institute for Health and Care Excellence](https://www.nice.org.uk/guidance) | United Kingdom |
+| [Scottish Intercollegiate Guidelines Network](https://www.sign.ac.uk/) | United Kingdom |
+| [American Society of Hematology](https://www.hematology.org/) | United States |
+| [American Association for the Study of Liver Diseases](https://www.aasld.org/) | United States |
+| [American College of Gastroenterology](https://gi.org/) | United States |
+| Queensland Clinical Guidelines (no adaptations) | Australia |
+| Commission on Safety and Quality in Health Care (no adaptations) | Australia |
+| National Clinical Guidelines | Ireland |
+| National disease management guidelines (NVL) | Germany |
+| Guidelines database of the medical specialists | Netherlands |
+| Indian Council of Medical Research, treatment workflows | India |
+| NASCOP, HIV guidelines | Kenya |
+| Médecins Sans Frontières | International |
+| HIV.gov guidelines (no reuse statement found) | United States |
+
+## Not settled yet
+
+| Publisher | Country | Why |
+|---|---|---|
+| Haute Autorité de Santé | France | Its website refused the reader |
+| Ministry of Health guidelines | Malaysia, Tanzania | The copyright page was not in the part that could be read |
+| GuíaSalud | Spain | No reuse terms found |
+| AWMF register | Germany | Terms differ for each guideline; those published in open journals are in the table below |
+| National Board of Health | Sweden, Denmark | Not checked |
+| National guideline system (SNLG) | Italy | Not checked |
+| Ministries and academies | Singapore, Hong Kong, Philippines, Thailand, Indonesia, Taiwan, Turkey, Israel, Egypt, Nigeria, Ethiopia, Argentina, Chile, Colombia, Peru | Not checked |
+| Guideline collections in Chinese, Russian, Japanese and Arabic | | Only what was published in open journals was searched |
+
+## Open journal articles
+
+Most medical societies publish in journals. A public catalogue of 465 million works (OpenAlex) was searched by title for guidelines, consensus and position papers since 2018 under a licence that allows adaptations. Titles that look like guidelines and are not used yet: **7,487**. They were picked by title, not read. Some are not real guidelines, some are older versions, and each licence must be checked in the article itself.
+
+| Field | Diagrams now | Open articles to look at |
+|---|---|---|
+| Cardiology | 34 | 425 |
+| Oncology | 91 | 378 |
+| Infectious diseases | 112 | 703 |
+| Surgery and orthopaedics | 93 | 997 |
+| Emergency and intensive care | 165 | 239 |
+| Lungs | 36 | 594 |
+| Brain and nerves | 55 | 220 |
+| Mental health | 34 | 275 |
+| Digestion and liver | 56 | 233 |
+| Hormones and metabolism | 59 | 399 |
+| Kidneys and urology | 48 | 137 |
+| Women and pregnancy | 89 | 166 |
+| Children | 90 | 116 |
+| Blood | 34 | 181 |
+| Joints and immune system | 39 | 344 |
+| Skin | 31 | 173 |
+| Eyes, ears and teeth | 33 | 197 |
+| Anaesthesia and pain | 21 | 95 |
+| Rehabilitation | 7 | 198 |
+| Radiology and laboratory | 9 | 316 |
+| Public health and general practice | 261 | 1,101 |
+
+A diagram can count in more than one field.

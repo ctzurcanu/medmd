@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Uterine cervicitis }]
   specialties: [Gynaecology, General practice]
-  systems: [Reproductive]
+  systems: [Reproductive system]
   stages: [Treatment, Follow-up]
   patients: [Women]
   boxes:

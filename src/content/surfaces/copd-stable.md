@@ -7,7 +7,7 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Chronic obstructive pulmonary disease' }]
-  specialties: [Respiratory medicine, General practice]
+  specialties: [Pulmonology, General practice]
   systems: [Respiratory system]
   stages: [Treatment]
   patients: [Adults]

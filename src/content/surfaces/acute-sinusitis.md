@@ -7,8 +7,8 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: Rhinosinusitis }]
-  specialties: [General practice, "Ear, nose and throat"]
-  systems: [Respiratory]
+  specialties: [General practice, Otorhinolaryngology]
+  systems: [Respiratory system]
   stages: [Diagnosis, Treatment]
   patients: [Adults]
   boxes:

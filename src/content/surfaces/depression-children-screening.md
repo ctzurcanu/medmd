@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Depressive disorder }, { name: Suicide }]
   specialties: [Paediatrics, Psychiatry]
-  systems: [Nervous]
+  systems: [Nervous system]
   stages: [Screening, Diagnosis, Treatment]
   patients: [Children, Adolescents]
   boxes:

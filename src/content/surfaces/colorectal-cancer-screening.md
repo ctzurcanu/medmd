@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Colorectal neoplasms }]
   specialties: [General practice, Gastroenterology, Oncology]
-  systems: [Digestive]
+  systems: [Digestive system]
   stages: [Screening, Diagnosis]
   patients: [Adults, Older adults]
   boxes:

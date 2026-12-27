@@ -9,7 +9,7 @@ diagram:
   conditions: [{ name: Hypertension, mesh: D006973 }]
   icd11: [{ code: BA00, title: Essential hypertension }]
   specialties: [General practice, Cardiology, Preventive medicine]
-  systems: [Cardiovascular]
+  systems: [Cardiovascular system]
   stages: [Screening, Diagnosis]
   patients: [Adults]
   boxes:

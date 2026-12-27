@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Appendicitis' }]
   specialties: [Surgery, Emergency medicine, Radiology]
-  systems: [Digestive]
+  systems: [Digestive system]
   stages: [Diagnosis]
   patients: [Adults, Children]
   boxes:

@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Urethritis }]
   specialties: [General practice, Urology, Infectious diseases]
-  systems: [Urinary, Reproductive]
+  systems: [Urinary system, Reproductive system]
   stages: [Diagnosis, Treatment, Follow-up]
   patients: [Men]
   boxes:

@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Acute otitis media' }]
   specialties: [Paediatrics, General practice]
-  systems: [Sensory organs]
+  systems: [Sense organs]
   stages: [Treatment]
   patients: [Children]
   boxes:

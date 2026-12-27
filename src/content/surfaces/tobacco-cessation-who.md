@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Tobacco use disorder }, { name: Smoking cessation }]
   specialties: [General practice, Pulmonology, Public health]
-  systems: [Respiratory, Cardiovascular]
+  systems: [Respiratory system, Cardiovascular system]
   stages: [Treatment]
   patients: [Adults]
   boxes:

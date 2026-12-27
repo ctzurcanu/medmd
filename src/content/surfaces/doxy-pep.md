@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: "Sexually transmitted diseases, bacterial" }]
   specialties: [Infectious diseases, General practice]
-  systems: [Reproductive]
+  systems: [Reproductive system]
   stages: [Prevention, Follow-up]
   patients: [Adults]
   boxes:

@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Primary ovarian insufficiency' }]
   specialties: [Gynaecology, Endocrinology]
-  systems: [Reproductive, Endocrine]
+  systems: [Reproductive system, Endocrine system]
   stages: [Diagnosis, Treatment, Follow-up]
   patients: [Women]
   boxes:

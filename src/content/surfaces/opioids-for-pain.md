@@ -7,8 +7,8 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: Pain }, { name: Chronic pain }, { name: Opioid-related disorders }]
-  specialties: [General practice, Anaesthesiology, Emergency medicine]
-  systems: [Nervous]
+  specialties: [General practice, Anaesthesia, Emergency medicine]
+  systems: [Nervous system]
   stages: [Treatment, Follow-up]
   patients: [Adults]
   boxes:

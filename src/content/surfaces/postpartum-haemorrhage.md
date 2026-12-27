@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Postpartum hemorrhage }]
   specialties: [Obstetrics, Emergency medicine, Midwifery]
-  systems: [Reproductive, Cardiovascular]
+  systems: [Reproductive system, Cardiovascular system]
   stages: [Diagnosis, Treatment]
   patients: [Postpartum women]
   boxes:

@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Uterine cervical neoplasms }, { name: Papillomavirus infections }]
   specialties: [General practice, Gynaecology, Oncology]
-  systems: [Reproductive]
+  systems: [Reproductive system]
   stages: [Screening]
   patients: [Women, Older adults]
   boxes:

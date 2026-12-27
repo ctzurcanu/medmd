@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Diarrhea }, { name: Dehydration }, { name: Dysentery }]
   specialties: [Paediatrics, General practice]
-  systems: [Digestive]
+  systems: [Digestive system]
   stages: [Treatment]
   patients: [Children]
   boxes:

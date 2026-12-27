@@ -13,6 +13,7 @@ const here = Astro.url.pathname.replace(/\/$/, '');
 const current = (href: string) => (here === href ? 'page' : undefined);
 const pages = [
 	{ href: `${base}sources`, title: 'Sources' },
+	{ href: `${base}coverage`, title: 'Sources checked' },
 	{ href: `${base}guide`, title: 'Adding a diagram' },
 ];
 ---

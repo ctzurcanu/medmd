@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Obesity }]
   specialties: [General practice, Endocrinology, Nutrition]
-  systems: [Endocrine]
+  systems: [Endocrine system]
   stages: [Treatment]
   patients: [Adults]
   boxes:

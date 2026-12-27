@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: "Meningitis, bacterial" }]
   specialties: [Emergency medicine, Infectious diseases, Neurology, Paediatrics]
-  systems: [Nervous]
+  systems: [Nervous system]
   stages: [Diagnosis, Treatment]
   patients: [Adults, Children]
   boxes:

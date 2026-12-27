@@ -7,7 +7,7 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Pulmonary embolism' }]
-  specialties: [Emergency medicine, Respiratory medicine]
+  specialties: [Emergency medicine, Pulmonology]
   systems: [Respiratory system, Cardiovascular system]
   stages: [Treatment, Follow-up]
   patients: [Adults]

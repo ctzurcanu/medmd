@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Tobacco use disorder }]
   specialties: [Paediatrics, General practice]
-  systems: [Respiratory]
+  systems: [Respiratory system]
   stages: [Prevention]
   patients: [Children, Adolescents]
   boxes:

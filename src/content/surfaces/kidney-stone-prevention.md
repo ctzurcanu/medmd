@@ -7,7 +7,7 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Kidney stones' }]
-  specialties: [Nephrology, General practice, Dietetics]
+  specialties: [Nephrology, General practice, Nutrition]
   systems: [Urinary system]
   stages: [Prevention]
   patients: [Adults]

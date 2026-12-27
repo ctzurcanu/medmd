@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Chlamydia infections }]
   specialties: [General practice, Gynaecology, Infectious diseases]
-  systems: [Reproductive, Urinary]
+  systems: [Reproductive system, Urinary system]
   stages: [Treatment, Follow-up]
   patients: [Adults, Adolescents, Pregnant women]
   boxes:

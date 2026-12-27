@@ -7,8 +7,8 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Hyperglycaemic hyperosmolar nonketotic coma' }, { name: 'Diabetes mellitus, type 2' }]
-  specialties: [Endocrinology, Emergency medicine, General medicine]
-  systems: [Endocrine]
+  specialties: [Endocrinology, Emergency medicine, Internal medicine]
+  systems: [Endocrine system]
   stages: [Diagnosis, Treatment]
   patients: [Adults]
   boxes:

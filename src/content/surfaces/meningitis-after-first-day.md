@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: "Meningitis, bacterial" }, { name: Hearing loss }]
   specialties: [Infectious diseases, Neurology, Paediatrics, Public health]
-  systems: [Nervous, Ears]
+  systems: [Nervous system, Sense organs]
   stages: [Treatment, Follow-up, Prevention]
   patients: [Adults, Children]
   boxes:

@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Anaemia, iron-deficiency' }]
   specialties: [Gastroenterology, General practice, Haematology]
-  systems: [Blood and immune, Digestive]
+  systems: [Blood and immune, Digestive system]
   stages: [Diagnosis, Treatment, Follow-up]
   patients: [Adults]
   boxes:

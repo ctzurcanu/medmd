@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Pediatric obesity }]
   specialties: [Paediatrics, General practice, Nutrition]
-  systems: [Endocrine]
+  systems: [Endocrine system]
   stages: [Screening, Treatment]
   patients: [Children, Adolescents]
   boxes:

@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Anxiety disorders }]
   specialties: [General practice, Psychiatry]
-  systems: [Nervous]
+  systems: [Nervous system]
   stages: [Screening, Diagnosis]
   patients: [Adults, Older adults, Pregnant women]
   boxes:

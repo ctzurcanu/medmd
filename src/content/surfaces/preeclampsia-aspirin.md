@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Pre-eclampsia }]
   specialties: [Obstetrics, General practice]
-  systems: [Cardiovascular, Reproductive]
+  systems: [Cardiovascular system, Reproductive system]
   stages: [Prevention]
   patients: [Pregnant women]
   boxes:

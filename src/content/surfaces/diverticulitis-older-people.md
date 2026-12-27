@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Diverticulitis, colonic' }]
   specialties: [Surgery, Emergency medicine, Geriatrics, Gastroenterology]
-  systems: [Digestive]
+  systems: [Digestive system]
   stages: [Diagnosis, Treatment]
   patients: [Older adults]
   boxes:

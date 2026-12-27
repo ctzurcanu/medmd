@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Histoplasmosis }, { name: HIV infections }]
   specialties: [Infectious diseases]
-  systems: [Immune, Respiratory]
+  systems: [Immune system, Respiratory system]
   stages: [Diagnosis, Treatment]
   patients: [Adults]
   boxes:

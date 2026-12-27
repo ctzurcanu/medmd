@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Liver injury' }]
   specialties: [Surgery, Emergency medicine, Traumatology]
-  systems: [Digestive]
+  systems: [Digestive system]
   stages: [Diagnosis, Treatment]
   patients: [Adults, Children]
   boxes:

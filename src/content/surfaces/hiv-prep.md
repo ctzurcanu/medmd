@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: HIV infections }]
   specialties: [General practice, Infectious diseases]
-  systems: [Immune, Reproductive]
+  systems: [Immune system, Reproductive system]
   stages: [Prevention, Follow-up]
   patients: [Adults, Adolescents]
   boxes:

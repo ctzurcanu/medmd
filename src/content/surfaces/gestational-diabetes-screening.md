@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: "Diabetes, gestational" }]
   specialties: [Obstetrics, Endocrinology, General practice]
-  systems: [Endocrine, Reproductive]
+  systems: [Endocrine system, Reproductive system]
   stages: [Screening, Treatment]
   patients: [Pregnant women]
   boxes:

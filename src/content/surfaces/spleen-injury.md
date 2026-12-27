@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Splenic injury' }]
   specialties: [Surgery, Emergency medicine, Traumatology]
-  systems: [Digestive, Blood and immune]
+  systems: [Digestive system, Blood and immune]
   stages: [Diagnosis, Treatment, Follow-up]
   patients: [Adults]
   boxes:

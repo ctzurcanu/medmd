@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Pancreatitis' }]
   specialties: [Surgery, Emergency medicine, Gastroenterology, Intensive care]
-  systems: [Digestive]
+  systems: [Digestive system]
   stages: [Diagnosis, Treatment]
   patients: [Adults]
   boxes:

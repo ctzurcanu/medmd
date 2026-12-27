@@ -7,7 +7,7 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Asthma' }]
-  specialties: [Respiratory medicine, General practice, Allergology]
+  specialties: [Pulmonology, General practice, Allergology]
   systems: [Respiratory system]
   stages: [Treatment, Follow-up]
   patients: [Adults, Adolescents]

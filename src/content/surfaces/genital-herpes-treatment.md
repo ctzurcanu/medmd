@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Herpes genitalis }]
   specialties: [Gynaecology, General practice, Dermatology]
-  systems: [Reproductive, Skin]
+  systems: [Reproductive system, Skin]
   stages: [Treatment, Follow-up]
   patients: [Adults, Pregnant women]
   boxes:

@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Hepatitis C }]
   specialties: [General practice, Infectious diseases, Hepatology]
-  systems: [Digestive]
+  systems: [Digestive system]
   stages: [Screening, Diagnosis, Treatment]
   patients: [Adults, Adolescents, Older adults]
   boxes:

@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: HIV infections }]
   specialties: [General practice, Infectious diseases, Obstetrics]
-  systems: [Immune]
+  systems: [Immune system]
   stages: [Screening, Diagnosis]
   patients: [Adults, Adolescents, Pregnant women]
   boxes:

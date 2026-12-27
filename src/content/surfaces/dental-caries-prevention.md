@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Dental caries }]
   specialties: [Paediatrics, General practice, Dentistry]
-  systems: [Digestive]
+  systems: [Digestive system]
   stages: [Prevention]
   patients: [Children]
   boxes:

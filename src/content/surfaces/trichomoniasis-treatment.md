@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Trichomonas infections }]
   specialties: [Gynaecology, General practice, Infectious diseases]
-  systems: [Reproductive, Urinary]
+  systems: [Reproductive system, Urinary system]
   stages: [Treatment, Follow-up]
   patients: [Women, Men]
   boxes:

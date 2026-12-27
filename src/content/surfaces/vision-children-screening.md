@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Amblyopia }, { name: Strabismus }]
   specialties: [Paediatrics, Ophthalmology, General practice]
-  systems: [Eyes]
+  systems: [Sense organs]
   stages: [Screening, Diagnosis]
   patients: [Children]
   boxes:

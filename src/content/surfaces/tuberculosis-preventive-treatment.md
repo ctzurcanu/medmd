@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Latent tuberculosis }, { name: Tuberculosis }]
   specialties: [Infectious diseases, Pulmonology, Public health, Paediatrics]
-  systems: [Respiratory, Immune]
+  systems: [Respiratory system, Immune system]
   stages: [Prevention, Screening]
   patients: [Adults, Children, Adolescents]
   boxes:

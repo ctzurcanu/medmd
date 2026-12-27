@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Gestational weight gain }]
   specialties: [Obstetrics, General practice, Nutrition]
-  systems: [Reproductive, Endocrine]
+  systems: [Reproductive system, Endocrine system]
   stages: [Prevention]
   patients: [Pregnant women, Adolescents]
   boxes:

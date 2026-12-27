@@ -7,7 +7,7 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Coeliac disease' }]
-  specialties: [Gastroenterology, Dietetics]
+  specialties: [Gastroenterology, Nutrition]
   systems: [Digestive system]
   stages: [Treatment, Follow-up]
   patients: [Adults]

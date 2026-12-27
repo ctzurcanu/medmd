@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Tetanus }, { name: Wounds and injuries }]
   specialties: [Emergency medicine, General practice, Surgery]
-  systems: [Nervous, Skin]
+  systems: [Nervous system, Skin]
   stages: [Prevention]
   patients: [Adults, Children]
   boxes:

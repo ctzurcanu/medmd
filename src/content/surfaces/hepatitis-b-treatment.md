@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: "Hepatitis B, chronic" }]
   specialties: [Hepatology, Infectious diseases, General practice]
-  systems: [Digestive]
+  systems: [Digestive system]
   stages: [Diagnosis, Treatment]
   patients: [Adults, Adolescents, Pregnant women]
   boxes:

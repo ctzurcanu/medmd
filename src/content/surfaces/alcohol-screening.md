@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Alcohol drinking }, { name: Alcohol-related disorders }]
   specialties: [General practice, Psychiatry]
-  systems: [Nervous, Digestive]
+  systems: [Nervous system, Digestive system]
   stages: [Screening, Treatment]
   patients: [Adults, Adolescents, Pregnant women]
   boxes:

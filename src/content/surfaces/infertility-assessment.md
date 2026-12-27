@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Infertility' }]
   specialties: [Gynaecology, Urology, General practice]
-  systems: [Reproductive]
+  systems: [Reproductive system]
   stages: [Diagnosis, Treatment]
   patients: [Women, Men, Couples]
   boxes:

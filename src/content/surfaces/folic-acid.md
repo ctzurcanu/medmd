@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Neural tube defects }]
   specialties: [Obstetrics, General practice]
-  systems: [Reproductive, Nervous]
+  systems: [Reproductive system, Nervous system]
   stages: [Prevention]
   patients: [Women, Pregnant women]
   boxes:

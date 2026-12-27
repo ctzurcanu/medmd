@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Breast neoplasms }, { name: Ovarian neoplasms }, { name: Hereditary breast and ovarian cancer syndrome }]
   specialties: [General practice, Oncology, Medical genetics]
-  systems: [Reproductive]
+  systems: [Reproductive system]
   stages: [Screening, Prevention]
   patients: [Women]
   boxes:

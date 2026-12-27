@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Bronchitis }, { name: Pneumonia }]
   specialties: [General practice, Pulmonology]
-  systems: [Respiratory]
+  systems: [Respiratory system]
   stages: [Diagnosis, Treatment]
   patients: [Adults]
   boxes:

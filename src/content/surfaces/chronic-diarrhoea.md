@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Diarrhoea' }, { name: 'Irritable bowel syndrome' }]
   specialties: [Gastroenterology, General practice]
-  systems: [Digestive]
+  systems: [Digestive system]
   stages: [Diagnosis]
   patients: [Adults]
   boxes:

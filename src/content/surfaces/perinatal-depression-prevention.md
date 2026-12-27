@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: "Depression, postpartum" }]
   specialties: [Obstetrics, Psychiatry, General practice]
-  systems: [Nervous, Reproductive]
+  systems: [Nervous system, Reproductive system]
   stages: [Prevention]
   patients: [Pregnant women, Postpartum women]
   boxes:

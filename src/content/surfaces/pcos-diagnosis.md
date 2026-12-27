@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Polycystic ovary syndrome' }]
   specialties: [Gynaecology, Endocrinology, General practice]
-  systems: [Reproductive, Endocrine]
+  systems: [Reproductive system, Endocrine system]
   stages: [Diagnosis]
   patients: [Women, Adolescents]
   boxes:

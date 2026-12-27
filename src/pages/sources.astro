@@ -7,6 +7,7 @@ const STATUS = { found: 'Found, licence not checked', allowed: 'Licence allows d
 ---
 
 <StarlightPage frontmatter={{ title: 'Sources', prev: false, next: false }} headings={headings}>
+	<p>See also <a href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/coverage/`}>which sources have been checked</a>, by country and field.</p>
 	<h2 id="authorities">Authorities</h2>
 	<table>
 		<thead><tr><th>Authority</th><th>Region</th><th>Licence</th><th>Use here</th><th>Checked</th></tr></thead>

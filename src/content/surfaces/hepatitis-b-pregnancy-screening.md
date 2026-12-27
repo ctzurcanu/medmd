@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Hepatitis B }, { name: "Pregnancy complications, infectious" }]
   specialties: [Obstetrics, Infectious diseases, Paediatrics]
-  systems: [Digestive, Reproductive]
+  systems: [Digestive system, Reproductive system]
   stages: [Screening, Prevention]
   patients: [Pregnant women, Newborns]
   boxes:

@@ -7,7 +7,7 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Bronchiectasis' }]
-  specialties: [Respiratory medicine, General practice, Physiotherapy]
+  specialties: [Pulmonology, General practice, Physiotherapy]
   systems: [Respiratory system]
   stages: [Diagnosis, Treatment]
   patients: [Adults]

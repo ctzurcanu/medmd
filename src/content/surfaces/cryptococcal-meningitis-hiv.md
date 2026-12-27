@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: "Meningitis, cryptococcal" }, { name: HIV infections }]
   specialties: [Infectious diseases, Neurology]
-  systems: [Nervous, Immune]
+  systems: [Nervous system, Immune system]
   stages: [Diagnosis, Treatment]
   patients: [Adults, Adolescents, Children]
   boxes:

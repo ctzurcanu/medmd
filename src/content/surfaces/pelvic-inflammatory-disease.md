@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Pelvic inflammatory disease }]
   specialties: [Gynaecology, Emergency medicine, General practice]
-  systems: [Reproductive]
+  systems: [Reproductive system]
   stages: [Diagnosis, Treatment, Follow-up]
   patients: [Women]
   boxes:

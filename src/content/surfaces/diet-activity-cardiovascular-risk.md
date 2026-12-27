@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Cardiovascular diseases }, { name: Dyslipidemias }, { name: Metabolic syndrome }]
   specialties: [General practice, Cardiology, Nutrition]
-  systems: [Cardiovascular]
+  systems: [Cardiovascular system]
   stages: [Prevention]
   patients: [Adults]
   boxes:

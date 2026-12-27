@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Dry eye disease' }]
   specialties: [Ophthalmology, Optometry, General practice]
-  systems: [Eyes]
+  systems: [Sense organs]
   stages: [Diagnosis, Treatment]
   patients: [Adults]
   boxes:

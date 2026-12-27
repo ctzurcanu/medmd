@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Bacteriuria }, { name: Urinary tract infections }]
   specialties: [Obstetrics, General practice]
-  systems: [Urinary]
+  systems: [Urinary system]
   stages: [Screening, Treatment]
   patients: [Adults, Pregnant women]
   boxes:

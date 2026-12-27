@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Haemorrhage' }, { name: 'Wounds and injuries' }]
   specialties: [Emergency medicine, Surgery, Traumatology, Intensive care]
-  systems: [Blood and immune, Cardiovascular]
+  systems: [Blood and immune, Cardiovascular system]
   stages: [Treatment]
   patients: [Adults]
   boxes:

@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: "Diabetes mellitus, type 2" }, { name: Prediabetic state }]
   specialties: [General practice, Endocrinology]
-  systems: [Endocrine]
+  systems: [Endocrine system]
   stages: [Screening, Diagnosis]
   patients: [Adults]
   boxes:

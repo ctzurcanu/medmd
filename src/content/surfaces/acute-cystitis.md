@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Cystitis }, { name: Urinary tract infections }]
   specialties: [General practice, Gynaecology, Urology]
-  systems: [Urinary]
+  systems: [Urinary system]
   stages: [Diagnosis, Treatment]
   patients: [Women]
   boxes:

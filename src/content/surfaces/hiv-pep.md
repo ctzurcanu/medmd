@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: HIV infections }, { name: Post-exposure prophylaxis }]
   specialties: [Emergency medicine, Infectious diseases, General practice]
-  systems: [Immune]
+  systems: [Immune system]
   stages: [Prevention, Follow-up]
   patients: [Adults, Adolescents]
   boxes:

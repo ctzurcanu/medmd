@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Mesenteric ischaemia' }]
   specialties: [Surgery, Emergency medicine, Vascular surgery]
-  systems: [Digestive, Cardiovascular]
+  systems: [Digestive system, Cardiovascular system]
   stages: [Diagnosis, Treatment]
   patients: [Adults]
   boxes:

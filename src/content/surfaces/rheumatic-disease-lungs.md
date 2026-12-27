@@ -7,7 +7,7 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Interstitial lung disease' }, { name: 'Rheumatoid arthritis' }]
-  specialties: [Respiratory medicine, Rheumatology]
+  specialties: [Pulmonology, Rheumatology]
   systems: [Respiratory system]
   stages: [Screening, Treatment, Follow-up]
   patients: [Adults]

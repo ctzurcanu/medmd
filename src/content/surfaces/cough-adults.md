@@ -7,7 +7,7 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Cough' }]
-  specialties: [General practice, Respiratory medicine]
+  specialties: [General practice, Pulmonology]
   systems: [Respiratory system]
   stages: [Diagnosis, Treatment]
   patients: [Adults]

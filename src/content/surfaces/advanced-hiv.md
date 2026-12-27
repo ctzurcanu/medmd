@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: HIV infections }, { name: AIDS-related opportunistic infections }]
   specialties: [Infectious diseases, General practice]
-  systems: [Immune]
+  systems: [Immune system]
   stages: [Diagnosis, Treatment]
   patients: [Adults, Adolescents, Children]
   boxes:

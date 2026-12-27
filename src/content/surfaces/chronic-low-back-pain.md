@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Low back pain }, { name: Chronic pain }]
   specialties: [General practice, Physiotherapy, Rheumatology]
-  systems: [Skeletal, Muscular]
+  systems: [Musculoskeletal system]
   stages: [Treatment]
   patients: [Adults, Older adults]
   boxes:

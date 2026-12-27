@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Latent tuberculosis }]
   specialties: [Infectious diseases, Pulmonology, General practice]
-  systems: [Respiratory, Digestive]
+  systems: [Respiratory system, Digestive system]
   stages: [Treatment, Follow-up]
   patients: [Adults, Children]
   boxes:

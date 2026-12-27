@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Abdominal aortic aneurysm }]
   specialties: [General practice, Vascular surgery]
-  systems: [Cardiovascular]
+  systems: [Cardiovascular system]
   stages: [Screening, Follow-up]
   patients: [Adults, Older adults]
   boxes:

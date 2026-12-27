@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Adrenal insufficiency' }]
   specialties: [Endocrinology, General practice, Rheumatology]
-  systems: [Endocrine]
+  systems: [Endocrine system]
   stages: [Treatment, Follow-up]
   patients: [Adults]
   boxes:

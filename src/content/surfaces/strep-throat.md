@@ -7,8 +7,8 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: Pharyngitis }, { name: Streptococcal infections }]
-  specialties: [General practice, Paediatrics, "Ear, nose and throat"]
-  systems: [Respiratory]
+  specialties: [General practice, Paediatrics, Otorhinolaryngology]
+  systems: [Respiratory system]
   stages: [Diagnosis, Treatment]
   patients: [Children, Adults]
   boxes:

@@ -7,7 +7,7 @@ diagram:
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Systemic sclerosis' }, { name: 'Interstitial lung disease' }]
-  specialties: [Rheumatology, Respiratory medicine]
+  specialties: [Rheumatology, Pulmonology]
   systems: [Respiratory system, Immune system]
   stages: [Screening, Treatment, Follow-up]
   patients: [Adults]

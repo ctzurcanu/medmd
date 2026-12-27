@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: "Sarcoma, Kaposi" }, { name: HIV infections }]
   specialties: [Infectious diseases, Oncology, Dermatology]
-  systems: [Skin, Immune]
+  systems: [Skin, Immune system]
   stages: [Treatment]
   patients: [Adults]
   boxes:

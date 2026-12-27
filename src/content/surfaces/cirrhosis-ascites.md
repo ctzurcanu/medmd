@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: 'Ascites' }, { name: 'Liver cirrhosis' }]
   specialties: [Hepatology, Gastroenterology]
-  systems: [Digestive]
+  systems: [Digestive system]
   stages: [Diagnosis, Treatment]
   patients: [Adults]
   boxes:

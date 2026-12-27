@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: "Malaria, falciparum" }]
   specialties: [Infectious diseases, General practice, Emergency medicine, Paediatrics]
-  systems: [Blood, Digestive]
+  systems: [Blood, Digestive system]
   stages: [Diagnosis, Treatment, Follow-up]
   patients: [Adults, Children, Pregnant women]
   boxes:

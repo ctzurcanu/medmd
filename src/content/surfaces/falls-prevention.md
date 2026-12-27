@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Accidental falls }]
   specialties: [General practice, Geriatrics, Physiotherapy]
-  systems: [Skeletal, Muscular]
+  systems: [Musculoskeletal system]
   stages: [Prevention]
   patients: [Older adults]
   boxes:

@@ -8,7 +8,7 @@ diagram:
   drafted: 2026-12-27
   conditions: [{ name: Cryptococcosis }, { name: HIV infections }]
   specialties: [Infectious diseases]
-  systems: [Nervous, Immune]
+  systems: [Nervous system, Immune system]
   stages: [Screening, Prevention]
   patients: [Adults, Adolescents, Children]
   boxes:
