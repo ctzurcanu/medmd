@@ -1,0 +1,13 @@
+---
+/** One page per tool (a study surface that is not a guideline diagram) in src/content/surfaces/, at /tools/<id>. */
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import StudySurface from '../../components/StudySurface.astro';
+import { tools } from '../../lib/library';
+
+export const getStaticPaths = () => tools.map((s) => ({ params: { surface: s.id }, props: { title: s.title } }));
+const { title } = Astro.props;
+---
+
+<StarlightPage frontmatter={{ title, tableOfContents: false, pagefind: true, prev: false, next: false }}>
+	<StudySurface surface={Astro.params.surface} lang="en" />
+</StarlightPage>

@@ -1,0 +1,49 @@
+---
+/** The organisations whose guidelines are followed, and the documents found and taken in so far. */
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { authorities, day, diagrams, documents, license, licenses } from '../lib/library';
+const headings = [{ depth: 2, slug: 'authorities', text: 'Authorities' }, { depth: 2, slug: 'documents', text: 'Documents' }, { depth: 2, slug: 'licences', text: 'Licences' }];
+const STATUS = { found: 'Found, licence not checked', allowed: 'Licence allows diagrams', drafted: 'Draft diagrams made', reviewed: 'Reviewed diagrams published', superseded: 'Replaced by a newer version' };
+---
+
+<StarlightPage frontmatter={{ title: 'Sources', prev: false, next: false }} headings={headings}>
+	<h2 id="authorities">Authorities</h2>
+	<table>
+		<thead><tr><th>Authority</th><th>Region</th><th>Licence</th><th>Use here</th><th>Checked</th></tr></thead>
+		<tbody>
+			{[...authorities.values()].map((a) => (
+				<tr>
+					<td><a href={a.site}>{a.name}</a></td>
+					<td>{a.region}</td>
+					<td><a href={a.terms}>{a.licence}</a></td>
+					<td>{a.use === 'adapt' ? 'Diagrams' : 'Links only'}. {a.conditions}</td>
+					<td class="date">{day(a.checked)}</td>
+				</tr>
+			))}
+		</tbody>
+	</table>
+	<h2 id="documents">Documents</h2>
+	<table>
+		<thead><tr><th>Document</th><th>Published</th><th>Licence</th><th>Status</th><th>Diagrams</th><th>Checked</th></tr></thead>
+		<tbody>
+			{[...documents].map(([, d]) => (
+				<tr>
+					<td><a href={d.url}>{d.title}</a> ({authorities.get(d.authority)!.short}){d.note && <><br /><small>{d.note}</small></>}</td>
+					<td class="date">{day(d.published)}</td>
+					<td><a href={license(d.license.id, d.short).href}>{license(d.license.id, d.short).name}</a></td>
+					<td>{STATUS[d.status]}</td>
+					<td>{diagrams.filter((x) => x.documents.includes(d)).map((x, i) => <>{i > 0 && ', '}<a href={x.href}>{x.title}</a></>)}</td>
+					<td class="date">{day(d.checked)}</td>
+				</tr>
+			))}
+		</tbody>
+	</table>
+	<h2 id="licences">Licences</h2>
+	<ul>{[...licenses.keys()].map((id) => license(id, 'sources')).map((l) => <li><a href={l.href}>{l.name}</a>: {l.summary}</li>)}</ul>
+</StarlightPage>
+
+<style>
+	.date {
+		white-space: nowrap;
+	}
+</style>

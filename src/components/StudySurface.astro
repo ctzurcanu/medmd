@@ -1,0 +1,1868 @@
+---
+/**
+ * A multi-column "linked surface of study": text, evidence, anatomy, picture and time columns, each scrolling
+ * on its own, with semantic links drawn between items and between marked words.
+ */
+import { getCollection, getEntry, render, type CollectionEntry } from 'astro:content';
+import { endOf, formatParts, formatRange, parseWhen } from '../lib/time';
+import { MARK_ID } from '../lib/remark-marks.mjs';
+import DiagramNotice from './DiagramNotice.astro';
+import { ATLAS } from '../lib/atlas';
+import { BOX, boxIds, license, withEvidence } from '../lib/library';
+
+interface Props {
+	/** Id of a surface in src/content/surfaces/ … */
+	surface?: string;
+	/** … or the surface itself. */
+	data?: any;
+	lang?: string;
+}
+const { lang = 'en' } = Astro.props;
+const surface = Astro.props.surface ?? Astro.props.data?.title ?? 'surface';
+const FALLBACK = 'en';
+
+type Localized = string | Record<string, string>;
+const t = (v: Localized | undefined): string =>
+	v === undefined ? '' : typeof v === 'string' ? v : (v[lang] ?? v[FALLBACK] ?? Object.values(v)[0] ?? '');
+
+const entry = Astro.props.data ? undefined : await getEntry('surfaces', surface);
+if (!Astro.props.data && !entry) throw new Error(`Study surface "${surface}" not found in src/content/surfaces/`);
+const data: CollectionEntry<'surfaces'>['data'] = Astro.props.data ?? (await withEvidence(entry!));
+const own = license(data.license.id, surface);
+const relations = await getCollection('relations');
+const relById = new Map(relations.map((r) => [r.id, r.data]));
+
+// ---- Validate ids ----
+/** Ids of `[words]{#id}` marks written in this surface's own Markdown. */
+const mdMarkIds = (md: string | undefined) => [...(md ?? '').matchAll(MARK_ID)].map((m) => m[1]);
+const nodeIds = new Set([
+	...data.columns.flatMap((c) => [...c.items, ...(c.kind === 'time' ? (c.groups ?? []).flatMap((g) => g.items) : [])].map((i) => i.id)),
+	...data.columns.flatMap((c) => (c.kind === 'image' ? c.items.flatMap((i) => i.regions.map((r) => r.id)) : [])),
+	...mdMarkIds(entry?.body),
+	...boxIds(entry?.body).map((b) => BOX + b),
+]);
+for (const l of data.links) {
+	for (const end of [l.from, l.to])
+		if (!nodeIds.has(end)) throw new Error(`[${surface}] link refers to unknown item or mark "${end}"`);
+	if (!relById.get(l.type)?.color) throw new Error(`[${surface}] "${l.type}" is not a relation type with a color`);
+}
+
+for (const c of data.columns)
+	if (c.kind === 'image') for (const i of c.items) if (i.at && !nodeIds.has(i.at)) throw new Error(`[${surface}] picture "${i.id}" is level with an unknown mark "${i.at}"`);
+
+// ---- Tint = color of the first relation that touches the mark ----
+const tintOf = (id: string) => {
+	const l = data.links.find((x) => x.from === id || x.to === id);
+	return l ? relById.get(l.type)!.color! : 'var(--sl-color-accent)';
+};
+// ---- Time columns ----
+type TimeItem = { id: string; label: Localized; start: string | number; end?: string | number; when?: Localized };
+const num = (n: number) => n.toLocaleString(lang === 'ro' ? 'ro' : 'en');
+/** Plain numbered time (Day 3, Year 130): each item lasts one unit unless it has an end. */
+function relativeSpan(i: TimeItem, unit: string) {
+	const s = Number(i.start);
+	const e = i.end === undefined ? s : Number(i.end);
+	return { s, e: e + 1, when: t(i.when) || (e > s ? `${unit} ${num(s)} – ${num(e)}` : `${unit} ${num(s)}`) };
+}
+function layoutTime(items: TimeItem[], scale: 'calendar' | 'relative' = 'calendar', unitL?: Localized, minRem = 60) {
+	const unit = t(unitL);
+	const spans = items.map((i) => {
+		if (scale === 'relative') return { ...i, label: t(i.label), ...relativeSpan(i, unit) };
+		const s = parseWhen(i.start);
+		const e = i.end === undefined ? undefined : parseWhen(i.end);
+		const endMs = e ? endOf(e) : endOf(s);
+		const when =
+			t(i.when) || (e ? formatRange(s.parts, e.parts, lang) : formatParts(s.parts, lang));
+		return { ...i, label: t(i.label), s: s.ms, e: endMs, when };
+	});
+	const min = Math.min(...spans.map((x) => x.s));
+	const max = Math.max(...spans.map((x) => x.e));
+	const pad = (max - min) * 0.06 || (scale === 'relative' ? 0.5 : 1000);
+	const lo = min - pad;
+	const hi = max + pad;
+	const pct = (ms: number) => ((ms - lo) / (hi - lo)) * 100;
+	// Height: about 20rem per typical (median) item, so the timeline is taller than the view and scrolls.
+	const durations = spans.map((x) => x.e - x.s).sort((a, b) => a - b);
+	const median = durations[Math.floor(durations.length / 2)] || hi - lo;
+	const heightRem = Math.min(600, Math.max(minRem, ((hi - lo) / median) * 20));
+	// Each bar carries its label written along it: keep about 7rem of room after its start in its lane.
+	const room = ((hi - lo) * 7) / heightRem;
+	const laneEnds: number[] = [];
+	const bars = [...spans]
+		.sort((a, b) => a.s - b.s)
+		.map((x) => {
+			let lane = laneEnds.findIndex((e) => e <= x.s);
+			if (lane === -1) lane = laneEnds.length;
+			laneEnds[lane] = Math.max(x.e, x.s + room);
+			return { ...x, lane, top: pct(x.s), height: pct(x.e) - pct(x.s) };
+		});
+	return {
+		bars,
+		heightRem,
+		lo,
+		hi,
+		scale,
+		unit,
+		lanes: Math.max(1, laneEnds.length),
+	};
+}
+
+const columns = await Promise.all(
+	data.columns.map(async (c) => {
+		if (c.kind === 'text')
+			return {
+				...c,
+				title: t(c.title),
+				passages: await Promise.all(
+					c.items.map(async (i) => {
+						if (!entry) throw new Error(`[${surface}] item "${i.id}": only a surface written as .md has a body`);
+						return { id: i.id, title: t(i.title), Content: (await render(entry)).Content };
+					}),
+				),
+			};
+		if (c.kind === 'evidence') return { ...c, title: t(c.title), cards: c.items };
+		if (c.kind === 'image') {
+			const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+			return {
+				...c,
+				title: t(c.title),
+				images: c.items.map((i) => ({
+					...i,
+					src: /^(https?:)?\//.test(i.src) ? i.src : base + i.src,
+					caption: t(i.caption),
+					regions: i.regions.map((r) => ({ ...r, label: t(r.label) })),
+				})),
+			};
+		}
+		if (c.kind === 'time')
+			return {
+				...c,
+				title: t(c.title),
+				timelines: c.groups
+					? c.groups.map((g) => ({ title: t(g.title), at: g.at ?? (g.chapter === undefined ? undefined : `c${g.chapter}s`), ...layoutTime(g.items, g.scale, g.unit, 16) }))
+					: [{ title: '', at: undefined, ...layoutTime(c.items, c.scale, c.unit) }],
+			};
+		return { ...c, title: t(c.title) };
+	}),
+);
+const clientData = {
+	relations: Object.fromEntries(
+		relations
+			.filter((r) => r.data.color)
+			.map((r) => [r.id, { label: t(r.data.label), inverse: t(r.data.inverse) || undefined, color: r.data.color, directional: r.data.directional }]),
+	),
+	links: data.links.map((l) => ({ ...l, note: t(l.note) })),
+	atlases: Object.fromEntries(
+		data.columns.filter((c) => c.kind === 'anatomy').map((c) => [c.id, { model: c.model, isolate: c.isolate, controls: c.controls, items: c.items.map((i) => ({ ...i, label: t(i.label) })) }]),
+	),
+};
+const firstText = columns.findIndex((c) => c.kind === 'text');
+const TEXT_WIDTH = 1.2;
+// The anatomy model takes the room of two text columns, and so do pictures that ask for it. Beside a diagram, the diagram does.
+const wide = data.diagram ? 'text' : 'anatomy';
+const width = ({ kind, span }: { kind: string; span?: number }) => (kind === wide || span === 2 ? 2 * TEXT_WIDTH : kind === 'anatomy' ? 1.5 * TEXT_WIDTH : kind === 'evidence' ? 0.8 : kind === 'time' ? 0.6 : kind === 'image' ? 1.1 : TEXT_WIDTH);
+---
+
+<section class="study-surface not-content" data-surface={JSON.stringify(clientData)}>
+	{/* Map labels and word cards use italics. A font that arrives after the text makes the browser lay out the whole book again, so ask for it first. */}
+	<script is:inline>document.fonts.load('italic 1em "Roboto Condensed"');</script>
+	<div class="columns" style={`grid-template-columns:${columns.map((c) => `minmax(0,${width(c)}fr)`).join(' ')}`}>
+		{
+			columns.map((c, ci) => (
+				<div
+					class={`column column-${c.kind}`}
+					data-kind={c.kind}
+					data-col={ci}
+					data-w={width(c)}
+					data-key={ci === firstText ? 'text' : c.kind === 'text' ? `text:${c.id}` : c.kind}
+					data-title={c.title}
+				>
+					<h2 class="sr-only">{c.title}</h2>
+					<button type="button" class="col-tab" data-open title={`Show ${c.title}`} draggable="true">
+						{c.title}
+					</button>
+					<div
+						draggable="true"
+						title="Drag to move this column"
+						class="crumb crumb-top"
+						data-prefix={c.kind === 'evidence' || c.kind === 'time' || c.kind === 'image' || c.kind === 'anatomy' ? c.title : undefined}
+					>
+						<span class="ct">{c.kind === 'anatomy' ? c.title : ''}</span>
+						{(c.kind === 'time' || c.kind === 'image') && (
+							<span class="zoom">
+								<button type="button" data-zoom="-1" aria-label="Zoom out">−</button>
+								<button type="button" data-zoom="1" aria-label="Zoom in">+</button>
+							</span>
+						)}
+						{(c.kind === 'evidence' || c.kind === 'time' || c.kind === 'anatomy') && <span class="cnt" title="Entries for the text shown" />}
+						{c.kind === 'time' && (
+							<button type="button" class="tl-flip" data-flip title="Timeline across the bottom / as a column" aria-label="Switch timeline direction">
+								⇆
+							</button>
+						)}
+						<button type="button" class="col-x" data-close title={`Minimize ${c.title}`} aria-label={`Minimize ${c.title}`}>
+							–
+						</button>
+					</div>
+					<div class="col-body">
+						{c.kind === 'text' && (
+							<div class="col-content">
+								{c.passages.map(({ id, title, Content }) => (
+									<article class="node text-node" data-node={id}>
+										<h3>{title}</h3>
+										{ci === firstText && data.diagram && <DiagramNotice diagram={data.diagram} />}
+										{Content && <Content />}
+										{ci === firstText && <p class="license">Licence of this page: <a href={own.href}>{own.name}</a></p>}
+									</article>
+								))}
+							</div>
+						)}
+						{c.kind === 'evidence' && (
+							<div class="col-content">
+								{c.cards.map((x) => (
+									<article class="node text-node evidence" data-node={x.id} data-crumb={x.source} tabindex="0">
+										<p class="from"><a href={x.url} target="_blank" rel="noopener">{x.source}</a> · {x.number}</p>
+										<p>{x.text}</p>
+										{x.grade && <p class="grade">{x.grade}</p>}
+									</article>
+								))}
+							</div>
+						)}
+						{c.kind === 'image' && (
+							<div class:list={['col-content', 'images', { 'no-boxes': !c.boxes }]}>
+								{c.images.map((im) => (
+									<figure class="node image-node" data-node={im.id} data-crumb={im.caption || im.id} data-at={im.at}>
+										<div class="img-wrap" style={im.size && `max-width:calc(80vh * ${(im.size[0] / im.size[1]).toFixed(4)} * var(--img-zoom, 1))`}>
+											<img src={im.src} alt={im.caption} width={im.size?.[0]} height={im.size?.[1]} loading="lazy" draggable="false" />
+											{im.regions.map((r) => (
+												<span
+													class="node region"
+													data-node={r.id}
+													tabindex="0"
+													title={r.label}
+													style={`--tint:${tintOf(r.id)};left:${r.box[0] * 100}%;top:${r.box[1] * 100}%;width:${r.box[2] * 100}%;height:${r.box[3] * 100}%`}
+												>
+													{r.point && <i class="spot" style={`left:${((r.point[0] - r.box[0]) / r.box[2]) * 100}%;top:${((r.point[1] - r.box[1]) / r.box[3]) * 100}%`} />}
+												</span>
+											))}
+										</div>
+										{(im.caption || im.credit) && (
+											<figcaption>
+												{im.caption}
+												{im.credit && <span class="credit"> · {im.credit}</span>}
+											</figcaption>
+										)}
+									</figure>
+								))}
+							</div>
+						)}
+						{c.kind === 'anatomy' && (
+							<div class="anatomy" data-anatomy={c.id}>
+								<div class="parts">
+									{c.items.map((i) => (
+										<button type="button" class="node part" data-node={i.id} aria-pressed="false" title={i.latin}>
+											{t(i.label)}
+										</button>
+									))}
+								</div>
+								<div class="atlas">
+									<button type="button" class="atlas-load" data-load>
+										Load the 3D model
+										<small>about 220 MB the first time, then kept in the browser</small>
+									</button>
+								</div>
+							</div>
+						)}
+						{c.kind === 'time' &&
+							c.timelines.map((tl) => (
+								<div class="tl-group" data-tgc={tl.at}>
+									{tl.title && (
+										<h4 class="tl-head" data-tg={tl.at}>
+											{tl.title}
+										</h4>
+									)}
+									<div
+										class="timeline"
+										style={`--lanes:${tl.lanes};--h:${tl.heightRem}rem`}
+										data-lo={tl.lo}
+										data-hi={tl.hi}
+										data-scale={tl.scale}
+										data-unit={tl.unit}
+										data-lang={lang}
+									>
+										<div class="ticks" />
+										{tl.bars.map((b) => (
+											<div
+												class="node time-node"
+												data-node={b.id}
+												data-crumb={`${tl.title ? `${tl.title} › ` : ''}${b.label} · ${b.when}`}
+												tabindex="0"
+												style={`--a:${b.top.toFixed(4)};--len:${b.height.toFixed(4)};--lane:${b.lane}`}
+												title={`${b.label} (${b.when})`}
+											>
+												<div class="label">
+													<span>{b.label}</span>
+													{b.when !== b.label && <small> · {b.when}</small>}
+												</div>
+											</div>
+										))}
+									</div>
+								</div>
+							))}
+					</div>
+					<div class="crumb crumb-bottom">
+						{c.kind === 'anatomy' ? (
+							<span class="ct">
+								Model: <a href={ATLAS} target="_blank" rel="noopener">Human Atlas</a>
+							</span>
+						) : (
+							<span class="ct" />
+						)}
+					</div>
+				</div>
+			))
+		}
+	</div>
+	<svg class="links" aria-hidden="true"></svg>
+</section>
+
+<script>
+	import { ATLAS, atlasUrl, type AtlasColumn, type AtlasPart } from '../lib/atlas';
+	import { HIDDEN_EVENT, publishCounts, readHidden } from '../lib/relation-filter';
+	import { relativeTicks, ticks as calendarTicks } from '../lib/time';
+	import { setText } from '../lib/set-text';
+	// The header's Search box spans exactly the first visible column (left edge and width).
+	{
+		const surface = document.querySelector<HTMLElement>('.study-surface');
+		const fit = () => {
+			const btn = document.querySelector<HTMLElement>('site-search button[data-open-modal]');
+			const col = surface?.querySelector<HTMLElement>('.column:not(.closed)');
+			if (!btn || !col || !matchMedia('(min-width: 50rem)').matches) return;
+			btn.style.maxWidth = 'none';
+			btn.style.marginInlineStart = '0px';
+			const shift = col.getBoundingClientRect().left - btn.getBoundingClientRect().left;
+			btn.style.marginInlineStart = `${shift}px`;
+			btn.style.width = `${col.getBoundingClientRect().width}px`;
+		};
+		if (surface) {
+			const ro = new ResizeObserver(fit);
+			ro.observe(surface);
+			surface.querySelectorAll('.column').forEach((c) => ro.observe(c));
+		}
+	}
+
+	type Relation = { label: string; inverse?: string; color: string; directional: boolean };
+	/** types: for a line that stands for links of several types (a card of cross-references) */
+	type Link = { from: string; to: string; type: string; types?: Set<string>; note: string };
+	type ClientData = {
+		relations: Record<string, Relation>;
+		links: Link[];
+		atlases: Record<string, AtlasColumn>;
+	};
+	/** rect: the item on screen; view: the visible area of its column (to clamp to); col: column index. */
+	type Anchor = {
+		rect: () => DOMRect;
+		view: () => DOMRect;
+		col: number;
+		highlight: (on: boolean) => void;
+		hidden?: () => boolean;
+		/** For items inside a scrolling column: lets visibility be checked without asking the browser. */
+		el?: HTMLElement;
+		body?: HTMLElement;
+	};
+
+	const SVG = 'http://www.w3.org/2000/svg';
+	const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+	for (const root of document.querySelectorAll<HTMLElement>('.study-surface')) init(root);
+
+	function init(root: HTMLElement) {
+		const data: ClientData = JSON.parse(root.dataset.surface!);
+		const svg = root.querySelector<SVGSVGElement>('svg.links')!;
+		const anchors = new Map<string, Anchor>();
+		// Pictures kept level with a mark of the text, without a line either.
+		const level = [...root.querySelectorAll<HTMLElement>('[data-at]')].map((el) => ({ from: el.dataset.at!, to: el.dataset.node! }));
+		const allLinks: { from: string; to: string }[] = [...data.links, ...level];
+		const boxAt = (el: Element) => {
+			const id = el.closest<SVGGElement>('.diagram g.node[data-id]')?.dataset.id;
+			return id ? `box:${id}` : undefined;
+		};
+		const colOfEl = (el: Element) => Number(el.closest<HTMLElement>('[data-col]')!.dataset.col);
+		const bodies = [...root.querySelectorAll<HTMLElement>('.col-body')];
+
+		let hidden = readHidden();
+		let active: string | null = null;
+		let frame = 0;
+		const schedule = () => {
+			if (!frame) frame = requestAnimationFrame(() => ((frame = 0), draw()));
+		};
+
+		// ---- Columns can be hidden (×) and shown again (the thin tab left in their place); remembered per kind ----
+		const CLOSED_KEY = 'rfr:closed-columns';
+		const ORDER_KEY = 'rfr:column-order';
+		const HORIZ_KEY = 'rfr:timeline-horizontal';
+		/** Columns laid out sideways (the horizontal timeline): they follow the text by scrolling left/right. */
+		const sideways = new Set<number>();
+		root.addEventListener('click', (e) => {
+			if (!(e.target as HTMLElement).closest('[data-flip]')) return;
+			localStorage.setItem(HORIZ_KEY, localStorage.getItem(HORIZ_KEY) === '1' ? '0' : '1');
+			window.dispatchEvent(new Event('rfr:columns-changed'));
+		});
+		const readClosed = (): Set<string> => {
+			try {
+				return new Set(JSON.parse(localStorage.getItem(CLOSED_KEY) ?? '[]'));
+			} catch {
+				return new Set();
+			}
+		};
+		const closedCols = new Set<number>();
+		const grid = root.querySelector<HTMLElement>('.columns')!;
+		const colEls = [...root.querySelectorAll<HTMLElement>('.columns > .column')];
+		function applyClosed(first = false) {
+			// Widths change, so text re-wraps: keep the heading at the top of the text column where it is.
+			const textBody = root.querySelector<HTMLElement>('.column-text .col-body');
+			let keep: { el: HTMLElement; y: number } | undefined;
+			if (!first && textBody && textBody.offsetParent) {
+				const top = textBody.getBoundingClientRect().top;
+				const el = [...textBody.querySelectorAll<HTMLElement>(':is(h3, p, li)')].find((x) => x.getBoundingClientRect().top >= top);
+				if (el) keep = { el, y: el.getBoundingClientRect().top - top };
+			}
+			const closed = readClosed();
+			if (textBody?.offsetParent && closed.has('text')) textBody.dataset.top = String(textBody.scrollTop);
+			closedCols.clear();
+			for (const el of colEls) {
+				const off = !!el.dataset.key && closed.has(el.dataset.key);
+				el.classList.toggle('closed', off);
+				if (off) closedCols.add(Number(el.dataset.col));
+			}
+			// Saved order (by column key); columns not in it keep their place.
+			const saved: string[] = (() => {
+				try {
+					return JSON.parse(localStorage.getItem(ORDER_KEY) ?? '[]');
+				} catch {
+					return [];
+				}
+			})();
+			const rank = (el: HTMLElement) => {
+				const i = saved.indexOf(el.dataset.key!);
+				return i < 0 ? 1000 + Number(el.dataset.col) : i;
+			};
+			const visual = [...colEls].sort((a, b) => rank(a) - rank(b) || Number(a.dataset.col) - Number(b.dataset.col));
+			visual.forEach((el, i) => (el.style.order = String(i)));
+			// The timeline can run across the bottom of the page instead of being a column.
+			const flat = localStorage.getItem(HORIZ_KEY) === '1';
+			sideways.clear();
+			for (const el of colEls) {
+				const on = flat && el.dataset.kind === 'time';
+				el.classList.toggle('horizontal', on);
+				if (on) sideways.add(Number(el.dataset.col));
+			}
+			const bottom = colEls.find((el) => el.classList.contains('horizontal'));
+			grid.classList.toggle('has-bottom', !!bottom);
+			grid.classList.toggle('bottom-closed', !!bottom?.classList.contains('closed'));
+			grid.style.gridTemplateColumns = visual
+				.filter((el) => !el.classList.contains('horizontal'))
+				.map((el) => (el.classList.contains('closed') ? '1.3rem' : `minmax(0,${el.dataset.w}fr)`))
+				.join(' ');
+			if (bottom && !first) for (const tb of bottom.querySelectorAll<HTMLElement>('.col-body')) ticksSoon(tb);
+			if (!first) {
+				if (keep && textBody) textBody.scrollTop += keep.el.getBoundingClientRect().top - textBody.getBoundingClientRect().top - keep.y;
+				// Coming back after being minimized, the text returns to where it was.
+				if (textBody?.offsetParent && textBody.dataset.top) {
+					textBody.scrollTop = Number(textBody.dataset.top);
+					delete textBody.dataset.top;
+				}
+				align();
+				if (!closed.has('text')) {
+					leader = Number(root.querySelector<HTMLElement>('.column-text')!.dataset.col);
+					leaderDelta = 0;
+					follow();
+				}
+			}
+		}
+		const setClosed = (key: string, off: boolean) => {
+			const closed = readClosed();
+			if (off) closed.add(key);
+			else closed.delete(key);
+			localStorage.setItem(CLOSED_KEY, JSON.stringify([...closed]));
+			window.dispatchEvent(new Event('rfr:columns-changed'));
+		};
+		root.addEventListener('click', (e) => {
+			const b = (e.target as HTMLElement).closest<HTMLElement>('[data-close], [data-open]');
+			const key = b?.closest<HTMLElement>('.column')?.dataset.key;
+			if (b && key) setClosed(key, b.dataset.close !== undefined);
+		});
+		window.addEventListener('rfr:columns-changed', () => applyClosed());
+		applyClosed(true);
+
+		// Drag a column's header (or its minimized tab) onto another column to move it there.
+		let dragKey: string | null = null;
+		root.addEventListener('dragstart', (e) => {
+			const h = (e.target as HTMLElement).closest<HTMLElement>('.crumb-top, .col-tab');
+			const col = h?.closest<HTMLElement>('.column');
+			if (!h || !col) return;
+			dragKey = col.dataset.key!;
+			e.dataTransfer?.setData('text/plain', dragKey);
+			if (e.dataTransfer) e.dataTransfer.effectAllowed = 'move';
+			col.classList.add('moving');
+			grid.classList.add('dragging'); // a frame would keep the drag to itself
+		});
+		root.addEventListener('dragend', () => {
+			dragKey = null;
+			grid.classList.remove('dragging');
+			root.querySelectorAll('.moving, .drop-before, .drop-after').forEach((x) => x.classList.remove('moving', 'drop-before', 'drop-after'));
+		});
+		const dropSide = (e: DragEvent) => {
+			const col = (e.target as HTMLElement).closest<HTMLElement>('.columns > .column');
+			if (!col || !dragKey || col.dataset.key === dragKey) return null;
+			const r = col.getBoundingClientRect();
+			return { col, after: e.clientX > r.left + r.width / 2 };
+		};
+		root.addEventListener('dragover', (e) => {
+			const d = dropSide(e);
+			root.querySelectorAll('.drop-before, .drop-after').forEach((x) => x.classList.remove('drop-before', 'drop-after'));
+			if (!d) return;
+			e.preventDefault();
+			d.col.classList.add(d.after ? 'drop-after' : 'drop-before');
+		});
+		root.addEventListener('drop', (e) => {
+			const d = dropSide(e);
+			if (!d || !dragKey) return;
+			e.preventDefault();
+			const keys = [...colEls].sort((a, b) => Number(a.style.order) - Number(b.style.order)).map((x) => x.dataset.key!).filter((k) => k !== dragKey);
+			keys.splice(keys.indexOf(d.col.dataset.key!) + (d.after ? 1 : 0), 0, dragKey);
+			localStorage.setItem(ORDER_KEY, JSON.stringify(keys));
+			window.dispatchEvent(new Event('rfr:columns-changed'));
+		});
+
+		// Marks written in Markdown carry no tint: take the colour of the first relation that touches them.
+		for (const el of root.querySelectorAll<HTMLElement>('.mark[data-node]')) {
+			if (el.style.getPropertyValue('--tint')) continue;
+			const l = data.links.find((x) => x.from === el.dataset.node || x.to === el.dataset.node);
+			el.style.setProperty('--tint', l ? data.relations[l.type]?.color ?? 'var(--sl-color-accent)' : 'var(--sl-color-accent)');
+		}
+
+		// Boxes of a diagram. Each is drawn twice, for the light and the dark theme: the anchor is the one on screen.
+		const boxes = new Map<string, SVGGElement[]>();
+		for (const g of root.querySelectorAll<SVGGElement>('.diagram g.node[data-id]')) {
+			const id = `box:${g.dataset.id}`;
+			(boxes.get(id) ?? boxes.set(id, []).get(id)!).push(g);
+			if (data.links.some((l) => l.from === id || l.to === id)) g.classList.add('linked');
+		}
+		for (const [id, twins] of boxes) {
+			const body = twins[0].closest<HTMLElement>('.col-body')!;
+			const now = () => (twins.find((g) => g.getClientRects().length) ?? twins[0]) as unknown as HTMLElement;
+			anchors.set(id, {
+				rect: () => now().getBoundingClientRect(),
+				view: () => body.getBoundingClientRect(),
+				col: colOfEl(twins[0]),
+				get el() {
+					return now();
+				},
+				body,
+				highlight: (on) => twins.forEach((g) => g.classList.toggle('active', on)),
+			});
+			for (const g of twins) {
+				if (!g.closest('a')) g.setAttribute('tabindex', '0');
+				bindHover(g, id);
+			}
+		}
+
+		// Text passages, marked words and time bars
+		for (const el of root.querySelectorAll<HTMLElement>('[data-node]')) {
+			const body = el.closest<HTMLElement>('.col-body')!;
+			const col = Number(el.closest<HTMLElement>('[data-col]')!.dataset.col);
+			const isMark = el.classList.contains('mark');
+			// Links to a region that names a point (a mouth) end there.
+			const spot = el.querySelector<HTMLElement>(':scope > .spot');
+			const at = () => spot || el;
+			anchors.set(el.dataset.node!, {
+				rect: () => (isMark ? (el.getClientRects()[0] ?? el.getBoundingClientRect()) : at().getBoundingClientRect()),
+				view: () => body.getBoundingClientRect(),
+				col,
+				get el() {
+					return at();
+				},
+				body,
+				highlight: (on) => el.classList.toggle('active', on),
+			});
+			bindHover(el, el.dataset.node!);
+		}
+
+		// Each timeline's heading follows the passage it starts at: data-tg is that item's id, or the start of it ("c12s": chapter 12's first).
+		for (const h of root.querySelectorAll<HTMLElement>('[data-tg]')) {
+			const first = root.querySelector<HTMLElement>(`.column-text [data-node^="${h.dataset.tg}"]`);
+			if (!first) continue;
+			const body = h.closest<HTMLElement>('.col-body')!;
+			anchors.set(`tg:${h.dataset.tg}`, { rect: () => h.getBoundingClientRect(), view: () => body.getBoundingClientRect(), col: colOfEl(h), highlight: () => {}, el: h, body });
+			allLinks.push({ from: first.dataset.node!, to: `tg:${h.dataset.tg}` });
+		}
+
+		// Anatomy: the 3D model of Human Atlas in a frame. Clicking the name of a part, or words linked to it, turns the model to it.
+		const atlasCols = new Set<number>();
+		for (const el of root.querySelectorAll<HTMLElement>('[data-anatomy]')) {
+			const cfg = data.atlases[el.dataset.anatomy!];
+			const col = el.closest<HTMLElement>('.column')!;
+			atlasCols.add(Number(col.dataset.col));
+			const holder = el.querySelector<HTMLElement>('.atlas')!;
+			// In a low window the list of names scrolls.
+			el.querySelector('.parts')!.addEventListener('scroll', () => (invalidateCrumbs(), schedule()), { passive: true });
+			let frame: HTMLIFrameElement | undefined;
+			let shown: AtlasPart | undefined;
+			const load = () => {
+				frame = document.createElement('iframe');
+				frame.title = 'Human Atlas, interactive anatomy model';
+				frame.allow = 'fullscreen';
+				frame.src = atlasUrl(cfg, shown);
+				holder.replaceChildren(frame);
+			};
+			// Seen from above or below, the model keeps its tilt for the parts that follow.
+			const polar = (part?: AtlasPart) => part?.view === 'superior' || part?.view === 'inferior';
+			const show = (part?: AtlasPart) => {
+				const tilts = polar(shown) || polar(part);
+				shown = part;
+				setText(col.querySelector<HTMLElement>('.crumb-top .ct')!, part ? `${col.dataset.title} › ${part.label}${part.latin ? ` (${part.latin})` : ''}` : col.dataset.title!);
+				for (const b of el.querySelectorAll<HTMLElement>('.part')) b.setAttribute('aria-pressed', String(b.dataset.node === part?.id));
+				if (!frame) return load();
+				const win = frame.contentWindow!;
+				try {
+					// On the same site as the model (GitHub Pages), its address can change in place: the model turns without loading again.
+					if (tilts || (!part && !cfg.isolate) || !win.location.href.startsWith(ATLAS) || win.document.readyState !== 'complete') throw 0;
+					const go = (focus: boolean) => {
+						win.history.replaceState(null, '', atlasUrl(cfg, part, focus));
+						win.dispatchEvent(new PopStateEvent('popstate'));
+					};
+					// It turns to a part when "focus" changes, so take it away first.
+					go(false);
+					setTimeout(() => shown === part && go(true), 60);
+				} catch {
+					win.location.replace(atlasUrl(cfg, part));
+				}
+			};
+			root.addEventListener('click', (e) => {
+				const at = e.target as HTMLElement;
+				if (el.contains(at) && at.closest('[data-load]')) return load();
+				const id = at.closest<HTMLElement>('.part, .mark[data-node], .region[data-node]')?.dataset.node ?? boxAt(at);
+				if (!id) return;
+				const part = cfg.items.find((i) => i.id === id || data.links.some((l) => (l.from === id && l.to === i.id) || (l.to === id && l.from === i.id)));
+				// The name of the part already shown brings back the whole body, or all the parts of a column that isolates.
+				if (part) show(part === shown && el.contains(at) ? undefined : part);
+			});
+			// The model is large: on phones, and where the reader saves data, it waits for a tap. A minimized column waits until it is opened.
+			const saveData = (navigator as { connection?: { saveData?: boolean } }).connection?.saveData;
+			if (!saveData && matchMedia('(min-width: 50rem)').matches)
+				new IntersectionObserver((seen, io) => {
+					if (!seen.some((x) => x.isIntersecting)) return;
+					io.disconnect();
+					if (!frame) load();
+				}).observe(holder);
+		}
+
+		// ---- Breadcrumbs: each column's header shows its first fully visible item, the footer its last ----
+		type Pos = { el: HTMLElement; top: number; bottom: number };
+		const crumbCache = new Map<HTMLElement, Pos[]>();
+		const positions = (body: HTMLElement) => {
+			let list = crumbCache.get(body);
+			if (!list) {
+				const b = body.getBoundingClientRect();
+				list = [...body.querySelectorAll<HTMLElement>('[data-crumb]:not([hidden] [data-crumb])')]
+					.map((el) => {
+						const r = el.getBoundingClientRect();
+						return { el, top: r.top - b.top + body.scrollTop, bottom: r.bottom - b.top + body.scrollTop };
+					})
+					.sort((x, y) => x.top - y.top);
+				crumbCache.set(body, list);
+			}
+			return list;
+		};
+		// Where each anchored element sits inside its column's content (cleared when the layout changes).
+		const offCache = new Map<HTMLElement, [number, number]>();
+		const invalidateCrumbs = () => (crumbCache.clear(), offCache.clear());
+		// How far each column is scrolled and how tall it is, read once per pass over the links.
+		const views = new Map<HTMLElement, { top: number; height: number }>();
+		const viewOf = (body: HTMLElement) => {
+			let v = views.get(body);
+			if (!v) views.set(body, (v = { top: body.scrollTop, height: body.clientHeight }));
+			return v;
+		};
+		/** False only when the anchor is surely outside its column's visible area (with some slack). */
+		function maybeVisible(a: Anchor, slack = 40) {
+			if (!a.el || !a.body) return true;
+			let o = offCache.get(a.el);
+			if (!o) {
+				const b = a.body.getBoundingClientRect();
+				const r = a.el.getBoundingClientRect();
+				o = [r.top - b.top + a.body.scrollTop, r.bottom - b.top + a.body.scrollTop];
+				offCache.set(a.el, o);
+			}
+			const { top, height } = viewOf(a.body);
+			return o[1] >= top - slack && o[0] <= top + height + slack;
+		}
+		/** First and last fully visible crumb elements of a column body. */
+		function visibleRange(body: HTMLElement): [Pos, Pos] | undefined {
+			const list = positions(body);
+			if (!list.length) return undefined;
+			const top = body.scrollTop - 1;
+			const bottom = body.scrollTop + body.clientHeight + 1;
+			let lo = 0;
+			let hi = list.length;
+			while (lo < hi) {
+				const mid = (lo + hi) >> 1;
+				if (list[mid].top < top) lo = mid + 1;
+				else hi = mid;
+			}
+			const first = list[Math.min(lo, list.length - 1)];
+			let last = first;
+			for (let k = lo; k < list.length && list[k].top <= bottom; k++) if (list[k].bottom <= bottom) last = list[k];
+			return [first, last];
+		}
+		// ---- Counts: how many events and parts belong to the text now shown ----
+		const counted = colEls.filter((el) => el.querySelector('.cnt'));
+		function counts() {
+			const textCol = colEls.find((el) => el.dataset.key === 'text');
+			if (!textCol || textCol.classList.contains('closed')) return;
+			const tc = Number(textCol.dataset.col);
+			const seen = new Map<number, Set<string>>(counted.map((el) => [Number(el.dataset.col), new Set()]));
+			// The same per relation type, for the sidebar tree. Links inside the text column count one by one.
+			const byType = new Map<string, number>();
+			const seenOfType = new Map<string, Set<string | Link>>();
+			for (const l of data.links) {
+				for (const [x, y] of [
+					[l.from, l.to],
+					[l.to, l.from],
+				]) {
+					const A = anchors.get(x);
+					if (!A || A.col !== tc) continue;
+					const B = anchors.get(y);
+					if (!B || !strictlyVisible(A)) continue;
+					const set = seen.get(B.col);
+					const ofType = (type: string) => seenOfType.get(type) ?? seenOfType.set(type, new Set()).get(type)!;
+					set?.add(y);
+					ofType(l.type).add(B.col === tc ? l : y);
+				}
+			}
+			for (const [type, set] of seenOfType) byType.set(type, set.size);
+			publishCounts(root, byType);
+			for (const el of counted) {
+				const v = String(seen.get(Number(el.dataset.col))!.size);
+				const c = el.querySelector<HTMLElement>('.cnt')!;
+				if (c.textContent !== v) {
+					setText(c, v);
+					setText(el.querySelector<HTMLElement>('.col-tab')!, `${el.dataset.title} · ${v}`);
+				}
+			}
+		}
+		/** The anchor's centre lies inside its column's visible area (cached offsets, no layout). */
+		function strictlyVisible(a: Anchor) {
+			if (!a.el || !a.body) return true;
+			if (!maybeVisible(a, 0)) return false;
+			const o = offCache.get(a.el);
+			if (!o) return true;
+			const mid = (o[0] + o[1]) / 2;
+			const { top, height } = viewOf(a.body);
+			return mid >= top && mid <= top + height;
+		}
+
+		/** First and last fully visible items of a sideways column, left to right. */
+		function visibleAcross(body: HTMLElement): [Pos, Pos] | undefined {
+			const b = body.getBoundingClientRect();
+			const list = [...body.querySelectorAll<HTMLElement>('[data-crumb]')]
+				.map((el) => ({ el, r: el.getBoundingClientRect() }))
+				.filter(({ r }) => r.left >= b.left - 1 && r.left <= b.right)
+				.sort((x, y) => x.r.left - y.r.left);
+			if (!list.length) return undefined;
+			const p = (x: (typeof list)[number]) => ({ el: x.el, top: x.r.left, bottom: x.r.right });
+			return [p(list[0]), p(list[list.length - 1])];
+		}
+		/** The horizontal timeline scrolls sideways to the first event linked to the text now shown. */
+		let flatTarget = '';
+		function followAcross() {
+			if (!sideways.size) return;
+			const textCol = colEls.find((el) => el.dataset.key === 'text');
+			if (!textCol || textCol.classList.contains('closed')) return;
+			const tc = Number(textCol.dataset.col);
+			let best: { y: number; id: string; a: Anchor } | undefined;
+			for (const l of data.links) {
+				for (const [x, y] of [
+					[l.from, l.to],
+					[l.to, l.from],
+				]) {
+					const A = anchors.get(x);
+					const B = anchors.get(y);
+					if (!A || !B || A.col !== tc || !sideways.has(B.col) || !strictlyVisible(A)) continue;
+					const top = A.el ? (offCache.get(A.el)?.[0] ?? 0) : 0;
+					if (!best || top < best.y) best = { y: top, id: y, a: B };
+				}
+			}
+			if (!best || !best.a.el || !best.a.body) return;
+			// Re-aim when the target or the timeline's layout changes, not while the reader pans it by hand.
+			const key = `${best.id}:${best.a.body.scrollWidth}`;
+			if (key === flatTarget) return;
+			flatTarget = key;
+			const r = best.a.el.getBoundingClientRect();
+			const b = best.a.body.getBoundingClientRect();
+			if (r.left < b.left || r.right > b.right) best.a.body.scrollLeft += r.left - b.left - b.width / 4;
+		}
+
+		function crumbs() {
+			// Read all positions first, then write (each write would otherwise force a re-layout).
+			const texts: [HTMLElement, string][] = [];
+			for (const body of bodies) {
+				const col = body.closest<HTMLElement>('.column')!;
+				if (col.dataset.kind === 'anatomy') continue;
+				const r = sideways.has(Number(col.dataset.col)) ? visibleAcross(body) : visibleRange(body);
+				const { prefix } = col.querySelector<HTMLElement>('.crumb-top')!.dataset;
+				const crumb = (p: Pos) => (prefix ? `${prefix} › ${p.el.dataset.crumb!}` : p.el.dataset.crumb!);
+				texts.push([col.querySelector<HTMLElement>('.crumb-top .ct')!, r ? crumb(r[0]) : (prefix ?? '')]);
+				texts.push([col.querySelector<HTMLElement>('.crumb-bottom .ct')!, r ? (prefix ? r[1].el.dataset.crumb! : crumb(r[1])) : '']);
+			}
+			for (const [el, text] of texts) setText(el, text);
+			counts();
+			followAcross();
+		}
+
+		// ---- Linked scrolling ----
+		// Any column you scroll leads; the other columns (and the map) move so the items
+		// linked to what is visible in the leading column sit level with it.
+		const colOf = (el: Element) => Number(el.closest<HTMLElement>('[data-col]')!.dataset.col);
+		const lockedUntil = new Map<number, number>();
+		const lastTop = new Map<number, number>();
+		/** Where we last put a column: a scroll event that finds it there is ours, however late it comes. */
+		const putAt = new Map<number, number>();
+		let leader: number | null = null;
+		let leaderDelta = 0;
+		let followFrame = 0;
+		for (const body of bodies) {
+			const ci = colOf(body);
+			lastTop.set(ci, body.scrollTop);
+			body.addEventListener(
+				'scroll',
+				() => {
+					schedule();
+					const prev = lastTop.get(ci) ?? 0;
+					lastTop.set(ci, body.scrollTop);
+					if ((lockedUntil.get(ci) ?? 0) > performance.now() || putAt.get(ci) === body.scrollTop) return; // we moved it ourselves
+					putAt.delete(ci); // it has left that place: coming back to it is a scroll like any other
+					if (leader !== ci) leaderDelta = 0;
+					leader = ci;
+					leaderDelta += body.scrollTop - prev;
+					if (!followFrame) followFrame = requestAnimationFrame(() => ((followFrame = 0), follow()));
+				},
+				{ passive: true },
+			);
+		}
+
+		function follow() {
+			if (leader === null) return;
+			// Breadth-first: columns linked to the leader follow it, then columns linked to those follow them.
+			const moved = new Map<number, number>([[leader, leaderDelta]]);
+			leaderDelta = 0;
+			let frontier = [leader];
+			while (frontier.length) {
+				const next: number[] = [];
+				for (const lc of frontier) for (const ci of followOne(lc, moved)) next.push(ci);
+				frontier = next;
+			}
+			schedule();
+		}
+
+		/** With pictures level with marks: how far column `ci` is from its place beside column `lc`, by the pair nearest the middle of the view. */
+		function levelDelta(lc: number, ci: number, mid: number) {
+			let best: { dist: number; delta: number } | undefined;
+			for (const l of level) {
+				const A = anchors.get(l.from);
+				const B = anchors.get(l.to);
+				const [a, b] = A?.col === lc && B?.col === ci ? [A, B] : B?.col === lc && A?.col === ci ? [B, A] : [];
+				if (!a || !b) continue;
+				const y = a.rect().top;
+				const dist = Math.abs(y - mid);
+				if (!best || dist < best.dist) best = { dist, delta: b.rect().top - y };
+			}
+			return best?.delta;
+		}
+
+		/**
+		 * Move every column not yet moved that links to column `lc`:
+		 * - if a linked pair is visible in `lc`, line up the pair nearest the middle of the view;
+		 * - otherwise scroll by the same amount `lc` just scrolled, so items arrive with their links.
+		 */
+		function followOne(lc: number, moved: Map<number, number>): number[] {
+			views.clear();
+			const lead = bodies.find((b) => colOf(b) === lc)!;
+			const view = lead.getBoundingClientRect();
+			const mid = view.top + view.height / 2;
+			const best = new Map<number, { dist: number; delta: number }>();
+			const linked = new Set<number>();
+			for (const l of allLinks) {
+				for (const [x, y] of [
+					[l.from, l.to],
+					[l.to, l.from],
+				]) {
+					const A = anchors.get(x);
+					const B = anchors.get(y);
+					if (!A || !B || A.col !== lc || moved.has(B.col) || A.hidden?.() || B.hidden?.() || closedCols.has(B.col) || sideways.has(B.col) || sideways.has(lc) || atlasCols.has(B.col)) continue;
+					linked.add(B.col);
+					if (!maybeVisible(A, 0)) continue;
+					const ra = A.rect();
+					const ya = ra.top + ra.height / 2;
+					if (ya < view.top || ya > view.bottom) continue;
+					const rb = B.rect();
+					const dist = Math.abs(ya - mid);
+					const cur = best.get(B.col);
+					const delta = rb.top + rb.height / 2 - ya;
+					if (!cur || dist < cur.dist) best.set(B.col, { dist, delta });
+				}
+			}
+			const out: number[] = [];
+			for (const ci of linked) {
+				const body = bodies.find((b) => colOf(b) === ci);
+				const between = level.length ? levelDelta(lc, ci, mid) : undefined;
+				const aligned = between === undefined ? best.get(ci) : { delta: between };
+				const delta = aligned ? aligned.delta : (moved.get(lc) ?? 0);
+				moved.set(ci, delta);
+				out.push(ci);
+				if (Math.abs(delta) < 1) continue;
+				lockedUntil.set(ci, performance.now() + 150);
+				if (body) {
+					const before = body.scrollTop;
+					body.scrollTop += delta;
+					putAt.set(ci, body.scrollTop);
+					moved.set(ci, body.scrollTop - before);
+				}
+			}
+			return out;
+		}
+
+		// Clicking a mark, region or item brings what it links to into view in the other columns (both ways when zoomed).
+		root.addEventListener('click', (e) => {
+			const at = e.target as HTMLElement;
+			const id = at.closest<HTMLElement>('.mark[data-node], .region[data-node]')?.dataset.node ?? boxAt(at);
+			if (!id) return;
+			const own = anchors.get(id)?.col;
+			for (const l of allLinks) {
+				const other = l.from === id ? l.to : l.to === id ? l.from : null;
+				const a = other ? anchors.get(other) : undefined;
+				if (!a?.el || !a.body || a.col === own || closedCols.has(a.col)) continue;
+				const r = a.el.getBoundingClientRect();
+				const b = a.body.getBoundingClientRect();
+				lockedUntil.set(a.col, performance.now() + 400);
+				a.body.scrollBy({ left: r.left + r.width / 2 - (b.left + b.width / 2), top: r.top + r.height / 2 - (b.top + b.height / 2), behavior: 'smooth' });
+			}
+		});
+
+		window.addEventListener(HIDDEN_EVENT, () => {
+			hidden = readHidden();
+			schedule();
+		});
+
+		let tickFrame = 0;
+		const tickBodies = new Set<HTMLElement>();
+		// Timeline zoom
+		for (const btn of root.querySelectorAll<HTMLButtonElement>('[data-zoom]')) {
+			btn.addEventListener('click', () => {
+				const col = btn.closest<HTMLElement>('.column')!;
+				const body = col.querySelector<HTMLElement>('.col-body')!;
+				if (col.dataset.kind === 'image') zoomImages(body, btn.dataset.zoom === '1' ? 1.5 : 1 / 1.5, body.clientWidth / 2, body.clientHeight / 2);
+				else zoomBy(body, btn.dataset.zoom === '1' ? 2 : 1 / 2, isFlat(body) ? body.clientWidth / 2 : body.clientHeight / 2);
+			});
+		}
+		// Images: zoom (buttons, or Ctrl/⌘ + wheel around the pointer) and drag to pan; linked lines follow.
+		function zoomImages(body: HTMLElement, factor: number, x: number, y: number) {
+			const content = body.querySelector<HTMLElement>('.col-content')!;
+			const z0 = Number(content.style.getPropertyValue('--img-zoom') || 1);
+			const z = Math.min(16, Math.max(0.3, z0 * factor));
+			const k = z / z0;
+			const sx = (body.scrollLeft + x) * k - x;
+			const sy = (body.scrollTop + y) * k - y;
+			content.style.setProperty('--img-zoom', String(z));
+			alignLevels();
+			body.scrollLeft = sx;
+			body.scrollTop = sy;
+			invalidateCrumbs();
+			schedule();
+		}
+		for (const body of root.querySelectorAll<HTMLElement>('.column-image .col-body')) {
+			body.addEventListener(
+				'wheel',
+				(e) => {
+					if (!e.ctrlKey && !e.metaKey) return;
+					e.preventDefault();
+					const r = body.getBoundingClientRect();
+					zoomImages(body, Math.exp(-e.deltaY * 0.01), e.clientX - r.left, e.clientY - r.top);
+				},
+				{ passive: false },
+			);
+			let drag: { x: number; y: number; l: number; t: number } | null = null;
+			body.addEventListener('pointerdown', (e) => {
+				if ((e.target as HTMLElement).closest('.region') || e.button !== 0) return;
+				drag = { x: e.clientX, y: e.clientY, l: body.scrollLeft, t: body.scrollTop };
+				body.setPointerCapture(e.pointerId);
+				body.classList.add('dragging');
+			});
+			body.addEventListener('pointermove', (e) => {
+				if (!drag) return;
+				body.scrollLeft = drag.l - (e.clientX - drag.x);
+				body.scrollTop = drag.t - (e.clientY - drag.y);
+			});
+			const end = () => ((drag = null), body.classList.remove('dragging'));
+			body.addEventListener('pointerup', end);
+			body.addEventListener('pointercancel', end);
+			body.addEventListener('scroll', schedule, { passive: true });
+		}
+		// Ctrl/⌘ + wheel (or a pinch) over a timeline zooms around the pointer.
+		for (const body of root.querySelectorAll<HTMLElement>('.column-time .col-body')) {
+			body.addEventListener(
+				'wheel',
+				(e) => {
+					if (!e.ctrlKey && !e.metaKey) return;
+					e.preventDefault();
+					const r = body.getBoundingClientRect();
+					zoomBy(body, Math.exp(-e.deltaY * 0.01), isFlat(body) ? e.clientX - r.left : e.clientY - r.top);
+				},
+				{ passive: false },
+			);
+			body.addEventListener('scroll', () => ticksSoon(body), { passive: true });
+			ticksSoon(body);
+		}
+		/** Zoom a timeline column by `factor`, keeping the point `at` px from its top in place. */
+		function zoomBy(body: HTMLElement, factor: number, at: number) {
+			const z = Number(body.style.getPropertyValue('--zoom') || 1);
+			const next = Math.min(4096, Math.max(1 / 64, z * factor));
+			if (next === z) return;
+			const flat = isFlat(body);
+			const anchorFrac = flat ? (body.scrollLeft + at) / body.scrollWidth : (body.scrollTop + at) / body.scrollHeight;
+			body.style.setProperty('--zoom', String(next));
+			if (flat) body.scrollLeft = anchorFrac * body.scrollWidth - at;
+			else body.scrollTop = anchorFrac * body.scrollHeight - at;
+			invalidateCrumbs();
+			ticksSoon(body);
+			schedule();
+		}
+		// Time ticks are drawn only around the visible part, as finely as the zoom allows (about every 60px).
+		function isFlat(body: HTMLElement) {
+			return !!body.closest('.column.horizontal');
+		}
+		function ticksSoon(body: HTMLElement) {
+			tickBodies.add(body);
+			if (!tickFrame) tickFrame = requestAnimationFrame(() => ((tickFrame = 0), [...tickBodies].forEach(renderTicks), tickBodies.clear()));
+		}
+		function renderTicks(body: HTMLElement) {
+			const flat = isFlat(body);
+			const bb = body.getBoundingClientRect();
+			// Along the time axis: top/height in a column, left/width across the bottom.
+			const b = flat ? { top: bb.left, height: bb.width, bottom: bb.right } : bb;
+			const jobs: [HTMLElement, string][] = [];
+			for (const tl of body.querySelectorAll<HTMLElement>('.timeline')) {
+				const rr = tl.getBoundingClientRect();
+				const r = flat ? { top: rr.left, height: rr.width } : rr;
+				if (!r.height) continue;
+				const from = Math.max(0, b.top - b.height - r.top);
+				const to = Math.min(r.height, b.bottom + b.height - r.top);
+				if (to <= from) {
+					jobs.push([tl, '']);
+					continue;
+				}
+				const lo = Number(tl.dataset.lo);
+				const hi = Number(tl.dataset.hi);
+				const at = (px: number) => lo + (px / r.height) * (hi - lo);
+				const max = Math.max(1, Math.round((to - from) / 60));
+				const list =
+					tl.dataset.scale === 'relative'
+						? relativeTicks(at(from), at(to), tl.dataset.unit ?? '', max, tl.dataset.lang ?? 'en')
+						: calendarTicks(at(from), at(to), tl.dataset.lang ?? 'en', max);
+				jobs.push([tl, list.map((tk) => `<span class="tick" style="--a:${(((tk.ms - lo) / (hi - lo)) * 100).toFixed(4)}">${tk.label}</span>`).join('')]);
+			}
+			for (const [tl, html] of jobs) {
+				const box = tl.querySelector<HTMLElement>(':scope > .ticks')!;
+				if (box.dataset.html !== html) (box.innerHTML = html), (box.dataset.html = html);
+			}
+		}
+
+		function bindHover(el: Element, id: string) {
+			const on = (e: Event) => {
+				e.stopPropagation();
+				active = id;
+				schedule();
+			};
+			const off = () => ((active = null), schedule());
+			el.addEventListener('mouseenter', on);
+			el.addEventListener('mouseleave', off);
+			el.addEventListener('focus', on);
+			el.addEventListener('blur', off);
+		}
+
+		// ---- Place later text columns next to what they link to in earlier text columns ----
+		/** Give each picture and the text that begins at its mark the same room, so both columns scroll as one. */
+		function alignLevels() {
+			const rows = level.flatMap(({ from, to }) => {
+				const mark = anchors.get(from)?.el?.closest<HTMLElement>('.text-node > *');
+				const picture = anchors.get(to)?.el;
+				return mark && picture ? [{ mark, picture }] : [];
+			});
+			if (!rows.length) return;
+			for (const { mark, picture } of rows) mark.style.marginTop = picture.style.marginTop = '';
+			const tops = rows.map(({ mark, picture }) => [mark.getBoundingClientRect().top, picture.getBoundingClientRect().top]);
+			// Text and pictures between one mark and the next: the shorter side gets the difference before its next one.
+			rows.slice(1).forEach(({ mark, picture }, k) => {
+				const diff = tops[k + 1][0] - tops[k][0] - (tops[k + 1][1] - tops[k][1]);
+				const shorter = diff < 0 ? mark : picture;
+				if (Math.abs(diff) > 0.5) shorter.style.marginTop = `${parseFloat(getComputedStyle(shorter).marginTop) + Math.abs(diff)}px`;
+			});
+		}
+		function align() {
+			alignLevels();
+			// With the main text minimized there is nothing to line up against: keep the layout as it is.
+			if (colEls.find((el) => el.dataset.key === 'text')?.classList.contains('closed')) {
+				invalidateCrumbs();
+				schedule();
+				return;
+			}
+			// Chapter timelines: each group is at least as tall as its chapters' text, so scrolling stays in step.
+			const groups = [...root.querySelectorAll<HTMLElement>('.tl-group[data-tgc]')];
+			if (groups.length) {
+				const enBody = root.querySelector<HTMLElement>('.column-text .col-body')!;
+				const eb = enBody.getBoundingClientRect();
+				const yOf = (at: string) => {
+					const el = root.querySelector<HTMLElement>(`.column-text [data-node^="${at}"]`);
+					return el ? el.getBoundingClientRect().top - eb.top + enBody.scrollTop : undefined;
+				};
+				const ys = groups.map((g) => yOf(g.dataset.tgc!));
+				const end = enBody.scrollHeight;
+				groups.forEach((g, k) => {
+					const y = ys[k];
+					const next = ys[k + 1] ?? end;
+					if (y === undefined) return;
+					// The group spans exactly the text of its chapters: its timeline fills what the heading leaves.
+					const span = Math.max(0, next - y);
+					const head = g.querySelector<HTMLElement>('.tl-head')?.offsetHeight ?? 0;
+					g.querySelector<HTMLElement>('.timeline')?.style.setProperty('--hv', `${Math.max(96, span - head - 24)}px`);
+					g.style.height = `calc(${span}px * var(--zoom, 1))`;
+					if (k === 0 && y !== undefined) g.style.marginTop = `${y}px`;
+				});
+			}
+			const textCols = [...root.querySelectorAll<HTMLElement>('.column-text, .column-evidence')];
+			const linked = new Map<string, string[]>();
+			for (const l of allLinks) {
+				(linked.get(l.from) ?? linked.set(l.from, []).get(l.from)!).push(l.to);
+				(linked.get(l.to) ?? linked.set(l.to, []).get(l.to)!).push(l.from);
+			}
+			const textColIdx = new Set(textCols.map((c) => Number(c.dataset.col)));
+			for (const colEl of textCols.slice(1)) {
+				const ci = Number(colEl.dataset.col);
+				const content = colEl.querySelector<HTMLElement>('.col-content')!;
+				const items = [...content.querySelectorAll<HTMLElement>(':scope > .text-node')];
+				const placed = items.map((item, order) => {
+					const ids = [item.dataset.node!, ...[...item.querySelectorAll<HTMLElement>('.mark')].map((m) => m.dataset.node!)];
+					let target = Infinity;
+					for (const mine of ids) {
+						for (const other of linked.get(mine) ?? []) {
+							const a = anchors.get(other);
+							if (!a || a.col >= ci || !textColIdx.has(a.col)) continue;
+							const otherBody = root.querySelector<HTMLElement>(`[data-col="${a.col}"] .col-body`)!;
+							// where the other end sits in its column's content, minus where my end sits inside my item
+							const otherY = a.rect().top - otherBody.getBoundingClientRect().top + otherBody.scrollTop;
+							const mineEl = mine === item.dataset.node ? item : item.querySelector<HTMLElement>(`[data-node="${mine}"]`)!;
+							const offset = mineEl === item ? 0 : mineEl.getBoundingClientRect().top - item.getBoundingClientRect().top;
+							target = Math.min(target, otherY - offset);
+						}
+					}
+					return { item, order, target };
+				});
+				placed.sort((a, b) => a.target - b.target || a.order - b.order);
+				let y = 0;
+				for (const p of placed) {
+					const top = Number.isFinite(p.target) ? Math.max(y, p.target) : y;
+					p.item.style.top = `${top}px`;
+					y = top + p.item.offsetHeight + 16;
+				}
+				// room below so this column can keep moving with the leading column past its last item
+				const lead = root.querySelector<HTMLElement>(`[data-col="${textCols[0].dataset.col}"] .col-body`)!;
+				content.style.height = `${Math.max(y, lead.scrollHeight) + colEl.querySelector<HTMLElement>('.col-body')!.clientHeight / 2}px`;
+				content.classList.add('aligned');
+			}
+			invalidateCrumbs();
+			schedule();
+		}
+
+		let litBefore: Anchor[] = [];
+		// Each link keeps its line while it is on screen: a redraw changes only what moved.
+		type Line = { path: SVGPathElement; d: string; cls: string };
+		let lines = new Map<Link, Line>();
+		const defs = markers();
+		svg.replaceChildren(defs);
+		let viewBox = '';
+		function draw() {
+			const crowded = data.links.length > 200;
+			views.clear();
+			crumbs();
+			const box = root.getBoundingClientRect();
+			for (const a of litBefore) a.highlight(false);
+			// Read every position first, then touch the DOM once: interleaving would re-layout the page per link.
+			const next: [Link, string, string][] = [];
+			const lit: Anchor[] = [];
+			const boxes = new Map<Anchor, ReturnType<typeof clamp>>();
+			const boxOf = (a: Anchor) => boxes.get(a) ?? boxes.set(a, clamp(a, box)).get(a)!;
+
+			for (const link of data.links) {
+				if (link.types ? [...link.types].every((type) => hidden.has(type)) : hidden.has(link.type)) continue;
+				const A = anchors.get(link.from);
+				const B = anchors.get(link.to);
+				if (!A || !B || A.hidden?.() || B.hidden?.() || closedCols.has(A.col) || closedCols.has(B.col)) continue;
+				const seeA = maybeVisible(A);
+				const seeB = maybeVisible(B);
+				// On big surfaces (whole books) draw only links whose two ends are on screen.
+				if (crowded ? !seeA || !seeB : !seeA && !seeB) continue;
+				const a = boxOf(A);
+				const b = boxOf(B);
+				if (a.off && b.off) continue;
+				if (crowded && (a.off || b.off)) continue;
+				const touches = active !== null && (link.from === active || link.to === active);
+				if (touches) lit.push(A, B);
+				next.push([
+					link,
+					link.from === link.to ? loop(a.r) : sideways.has(A.col) || sideways.has(B.col) ? down(a.r, b.r) : curve(a.r, b.r, A.col, B.col),
+					[touches ? 'on' : '', a.off || b.off ? 'off' : ''].join(' ').trim(),
+				]);
+			}
+
+			const vb = `0 0 ${box.width} ${box.height}`;
+			if (vb !== viewBox) svg.setAttribute('viewBox', (viewBox = vb));
+			const kept = new Map<Link, Line>();
+			for (const [link] of next) if (lines.has(link)) kept.set(link, lines.get(link)!);
+			for (const [link, line] of lines) if (!kept.has(link)) line.path.remove();
+			let last: Element = defs;
+			for (const [link, d, cls] of next) {
+				let line = kept.get(link);
+				if (!line) kept.set(link, (line = { path: newLine(link), d: '', cls: '' }));
+				if (line.d !== d) line.path.setAttribute('d', (line.d = d));
+				if (line.cls !== cls) line.path.setAttribute('class', (line.cls = cls));
+				// The same order as the links, so lines cross over each other the same way.
+				if (last.nextSibling !== line.path) last.after(line.path);
+				last = line.path;
+			}
+			lines = kept;
+			for (const a of lit) a.highlight(true);
+			litBefore = lit;
+		}
+
+		function newLine(link: Link) {
+			const rel = data.relations[link.type];
+			const path = document.createElementNS(SVG, 'path');
+			path.setAttribute('stroke', rel.color);
+			if (rel.directional) path.setAttribute('marker-end', `url(#arrow-${link.type})`);
+			const title = document.createElementNS(SVG, 'title');
+			title.textContent = rel.label + (link.note ? ` — ${link.note}` : '');
+			path.append(title);
+			return path;
+		}
+
+		function markers() {
+			const defs = document.createElementNS(SVG, 'defs');
+			for (const [id, rel] of Object.entries(data.relations)) {
+				const m = document.createElementNS(SVG, 'marker');
+				for (const [k, v] of Object.entries({
+					id: `arrow-${id}`,
+					viewBox: '0 0 10 10',
+					refX: '9',
+					refY: '5',
+					markerWidth: '7',
+					markerHeight: '7',
+					orient: 'auto-start-reverse',
+				}))
+					m.setAttribute(k, v);
+				const p = document.createElementNS(SVG, 'path');
+				p.setAttribute('d', 'M0,0 L10,5 L0,10 z');
+				p.setAttribute('fill', rel.color);
+				m.append(p);
+				defs.append(m);
+			}
+			return defs;
+		}
+
+		new ResizeObserver(align).observe(root);
+		document.fonts?.ready.then(() => {
+			align();
+			leader = 0;
+			follow();
+		});
+		window.addEventListener('resize', schedule);
+		window.addEventListener('scroll', schedule, { passive: true });
+		align();
+	}
+
+	/** The anchor's rect relative to the surface, clamped to its column's visible area. */
+	function clamp(a: Anchor, box: DOMRect) {
+		const r = a.rect();
+		const v = a.view();
+		const cy = r.top + r.height / 2;
+		const off = cy < v.top || cy > v.bottom;
+		const y = Math.min(Math.max(cy, v.top), v.bottom);
+		const h = off ? 0 : r.height;
+		return { r: new DOMRect(r.left - box.left, y - h / 2 - box.top, r.width, h), off };
+	}
+
+	/** Bezier between two rects: facing edges across columns, a side bulge within one column. */
+	function curve(a: DOMRect, b: DOMRect, ca: number, cb: number) {
+		const ay = a.top + a.height / 2;
+		const by = b.top + b.height / 2;
+		if (ca === cb) {
+			const x1 = a.right;
+			const x2 = b.right;
+			const bulge = Math.max(x1, x2) + 30 + Math.min(Math.abs(by - ay) * 0.15, 60);
+			return `M${x1},${ay} C${bulge},${ay} ${bulge},${by} ${x2},${by}`;
+		}
+		const forward = a.left + a.width / 2 < b.left + b.width / 2;
+		const x1 = forward ? a.right : a.left;
+		const x2 = forward ? b.left : b.right;
+		const dx = (x2 - x1) / 2;
+		return `M${x1},${ay} C${x1 + dx},${ay} ${x2 - dx},${by} ${x2},${by}`;
+	}
+
+	/** Bezier between an item above and one below (to the timeline across the bottom). */
+	function down(a: DOMRect, b: DOMRect) {
+		const [u, l] = a.top <= b.top ? [a, b] : [b, a];
+		const x1 = u.left + u.width / 2;
+		const y1 = u.bottom;
+		const x2 = l.left + l.width / 2;
+		const y2 = l.top;
+		const dy = (y2 - y1) / 2;
+		return `M${x1},${y1} C${x1},${y1 + dy} ${x2},${y2 - dy} ${x2},${y2}`;
+	}
+
+	/** A self-link: a loop out of the top edge and back into the right edge. */
+	function loop(a: DOMRect) {
+		const x = a.right - 12;
+		const y = a.top + Math.min(10, a.height / 2);
+		return `M${x},${a.top} C${x},${a.top - 40} ${a.right + 40},${y} ${a.right},${y}`;
+	}
+</script>
+
+<style>
+	/* The page around a surface. These styles load only where a surface is, so no :has(): the browser would check it at every change. */
+	:global(:root:root) {
+		/* Full page width and height. */
+		--sl-content-width: 100%;
+		--sl-content-pad-x: 0.75rem;
+		/* The surface fills the window exactly: only its columns scroll, never the page. */
+		--sl-main-pad: 0;
+	}
+	:global(:root:root .content-panel) {
+		padding-block: 0;
+		border-top: 0;
+	}
+	.study-surface {
+		position: relative;
+		height: calc(100dvh - var(--sl-nav-height) - 0.5rem);
+		min-height: 28rem;
+		margin-top: 0.5rem;
+	}
+	.columns {
+		display: grid;
+		gap: 0.9rem;
+		height: 100%;
+	}
+	.column {
+		display: flex;
+		flex-direction: column;
+		min-height: 0;
+	}
+	.column.closed > :not(.col-tab),
+	.column:not(.closed) > .col-tab {
+		display: none;
+	}
+	/* Timeline across the bottom of the page */
+	.columns.has-bottom {
+		grid-template-rows: minmax(0, 1fr) minmax(9rem, 30%);
+	}
+	.columns.has-bottom.bottom-closed {
+		grid-template-rows: minmax(0, 1fr) 1.6rem;
+	}
+	.column.horizontal {
+		grid-row: 2;
+		grid-column: 1 / -1;
+		min-width: 0;
+	}
+	.column.horizontal .col-tab {
+		writing-mode: horizontal-tb;
+		width: 100%;
+		height: 1.5rem;
+		padding: 0 0.5rem;
+	}
+	.column.horizontal .col-body {
+		overflow: auto;
+	}
+	.column-time.horizontal .col-body {
+		display: flex;
+		align-items: flex-start;
+		gap: 1rem;
+	}
+	.column.horizontal .col-content {
+		display: flex;
+		align-items: flex-start;
+		gap: 1rem;
+		width: max-content;
+		min-width: 100%;
+	}
+	.column.horizontal .tl-group {
+		flex: none;
+		height: auto !important;
+		margin-top: 0 !important;
+	}
+	.column.horizontal .tl-head {
+		margin: 0 0 0.25rem;
+	}
+	.column.horizontal .timeline {
+		width: calc(clamp(14rem, var(--h), 40rem) * var(--zoom, 1));
+		min-width: 6rem;
+		height: calc(var(--lanes) * 1.45rem + 0.4rem);
+		margin: 1.4rem 0 0;
+		border-left: none;
+		border-top: 2px solid var(--sl-color-gray-5);
+	}
+	.column.horizontal .ticks :global(.tick) {
+		top: -1.35rem;
+		left: calc(var(--a) * 1%);
+		width: auto;
+		transform: translateX(-50%);
+		text-align: center;
+	}
+	.column.horizontal .time-node {
+		top: calc(0.3rem + var(--lane) * 1.45rem);
+		left: calc(var(--a) * 1%);
+		height: 1.15rem;
+		width: calc(var(--len) * 1%);
+		min-height: 0;
+		min-width: 0.8rem;
+	}
+	.column.horizontal .time-node .label {
+		writing-mode: horizontal-tb;
+		display: inline-block;
+		vertical-align: top;
+		margin: 0 0 0 0.3rem;
+		top: auto;
+		left: 0.3rem;
+		width: auto;
+		max-width: max(calc(100% - 0.6rem), 9rem);
+		max-height: none;
+	}
+	.tl-flip {
+		flex: none;
+		width: 1.3rem;
+		height: 1.3rem;
+		padding: 0;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.35rem;
+		background: var(--sl-color-bg);
+		color: var(--sl-color-text);
+		cursor: pointer;
+		line-height: 1;
+	}
+	.cnt {
+		flex: none;
+		min-width: 1.3rem;
+		padding: 0 0.3rem;
+		border-radius: 0.6rem;
+		background: var(--sl-color-gray-6);
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-xs);
+		text-align: center;
+		line-height: 1.3rem;
+	}
+	.cnt:empty {
+		display: none;
+	}
+	.crumb-top {
+		cursor: grab;
+	}
+	.column.moving {
+		opacity: 0.5;
+	}
+	.column.drop-before {
+		box-shadow: inset 3px 0 0 var(--sl-color-accent);
+	}
+	.column.drop-after {
+		box-shadow: inset -3px 0 0 var(--sl-color-accent);
+	}
+	.col-tab {
+		writing-mode: vertical-rl;
+		height: 100%;
+		width: 1.3rem;
+		padding: 0.5rem 0;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.35rem;
+		background: var(--sl-color-gray-7, var(--sl-color-bg));
+		color: var(--sl-color-gray-2);
+		font: inherit;
+		font-size: var(--sl-text-xs);
+		text-align: start;
+		white-space: nowrap;
+		overflow: hidden;
+		cursor: pointer;
+	}
+	.col-tab:hover,
+	.col-x:hover {
+		color: var(--sl-color-accent);
+	}
+	.col-x {
+		flex: none;
+		width: 1.2rem;
+		height: 1.2rem;
+		padding: 0;
+		border: 0;
+		background: none;
+		color: var(--sl-color-gray-3);
+		font-size: 1rem;
+		line-height: 1;
+		cursor: pointer;
+	}
+	.zoom {
+		float: right;
+		display: inline-flex;
+		gap: 0.25rem;
+	}
+	.zoom button {
+		width: 1.3rem;
+		height: 1.3rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.35rem;
+		background: var(--sl-color-bg);
+		color: var(--sl-color-text);
+		cursor: pointer;
+		line-height: 1;
+	}
+	/* Breadcrumbs: first fully visible item above the column, last one below it. */
+	.crumb {
+		display: flex;
+		align-items: center;
+		gap: 0.25rem;
+		height: 1.6rem;
+		contain: strict;
+		padding: 0 0.25rem;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+	}
+	.crumb .ct {
+		flex: 1;
+		min-width: 0;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+
+	.crumb-bottom {
+		border-top: 1px solid var(--sl-color-gray-6);
+	}
+	.tl-head {
+		margin: 1.25rem 0 0.25rem;
+		font-size: var(--sl-text-xs);
+		font-weight: 600;
+		color: var(--sl-color-gray-2);
+	}
+	.tl-head:first-child {
+		margin-top: 0.5rem;
+	}
+	.col-body {
+		flex: 1;
+		min-height: 0;
+		overflow-y: auto;
+		overscroll-behavior: contain;
+		scrollbar-width: thin;
+		border-top: 1px solid var(--sl-color-gray-6);
+		padding-top: 0.5rem;
+	}
+	.col-content {
+		position: relative;
+	}
+	.col-content.aligned > .text-node {
+		position: absolute;
+		left: 0;
+		right: 0.25rem;
+		margin: 0;
+	}
+	.node {
+		transition: border-color 0.15s, box-shadow 0.15s, background-color 0.15s;
+	}
+	.text-node {
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.5rem;
+		background: var(--sl-color-bg);
+		padding: 0.75rem 1rem;
+		margin: 0 0.25rem 1.5rem 0;
+		font-size: var(--sl-text-sm);
+	}
+	.text-node.active {
+		border-color: var(--sl-color-accent);
+		box-shadow: 0 0 0 2px var(--sl-color-accent-low);
+	}
+	.text-node h3 {
+		font-size: var(--sl-text-base);
+		margin: 0 0 0.2rem;
+	}
+	.text-node p {
+		margin: 0;
+	}
+	.evidence .from a {
+		color: var(--sl-color-text-accent);
+	}
+	.license {
+		margin-top: 0.75rem;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+	.evidence .from {
+		font-size: var(--sl-text-xs);
+	}
+	.evidence .grade {
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+	.text-node :global(.diagram g.linked) {
+		cursor: pointer;
+	}
+	.text-node :global(.diagram g.node:is(.active, :focus-visible)) {
+		outline: 2px solid var(--sl-color-accent);
+		outline-offset: 2px;
+	}
+	/* Tables in a text column: dense, each row read from its top. */
+	.text-node :global(:is(th, td)) {
+		padding: 0.2rem 0.35rem;
+		line-height: 1.35;
+		vertical-align: top;
+		text-align: start;
+	}
+	.text-node :global(:is(th, td):first-child) {
+		padding-inline-start: 0;
+	}
+	/* Images with boxed regions */
+	.column-image .col-body {
+		overflow: auto;
+		cursor: grab;
+	}
+	.column-image .col-body.dragging {
+		cursor: grabbing;
+	}
+	.images {
+		width: calc(100% * var(--img-zoom, 1));
+	}
+	.image-node {
+		margin: 0 0 0.75rem;
+	}
+	/* Regions without their boxes: links end at a point of the picture. */
+	.no-boxes .region:not(:focus-visible) {
+		background: none;
+		border-color: transparent;
+	}
+	.spot {
+		position: absolute;
+		pointer-events: none;
+	}
+	.img-wrap {
+		position: relative;
+		line-height: 0;
+	}
+	.img-wrap img {
+		width: 100%;
+		height: auto;
+		user-select: none;
+		-webkit-user-drag: none;
+	}
+	.region {
+		position: absolute;
+		border: 2px solid color-mix(in srgb, var(--tint, #e67700) 75%, transparent);
+		border-radius: 0.25rem;
+		background: color-mix(in srgb, var(--tint, #e67700) 10%, transparent);
+		cursor: pointer;
+	}
+	.region.active,
+	.region:hover,
+	.region:focus-visible {
+		background: color-mix(in srgb, var(--tint, #e67700) 30%, transparent);
+		border-color: var(--tint, #e67700);
+		outline: none;
+	}
+	.image-node figcaption {
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+		margin-top: 0.2rem;
+	}
+	/* A marked run of words: rounded, tinted with its relation colour. Words and marks are written as plain HTML, so their styles must be global. */
+	.text-node :global(.mark) {
+		background: color-mix(in srgb, var(--tint, var(--sl-color-accent)) 18%, transparent);
+		border-radius: 0.4em;
+		padding: 0.05em 0.3em;
+		box-decoration-break: clone;
+		-webkit-box-decoration-break: clone;
+		cursor: default;
+	}
+	.text-node :global(.mark.active),
+	.text-node :global(.mark:focus-visible) {
+		background: color-mix(in srgb, var(--tint, var(--sl-color-accent)) 35%, transparent);
+		outline: 2px solid var(--tint, var(--sl-color-accent));
+		outline-offset: 0;
+	}
+	/* Anatomy: the names of the parts in a list on the side of the text, so that arrows do not cross the model beside it. */
+	.column-anatomy .col-body {
+		overflow: hidden;
+	}
+	.anatomy {
+		display: flex;
+		gap: 0.4rem;
+		height: 100%;
+	}
+	.parts {
+		flex: none;
+		display: flex;
+		flex-direction: column;
+		gap: 0.1rem;
+		overflow-y: auto;
+		scrollbar-width: thin;
+	}
+	.part {
+		flex: none;
+		padding: 0 0.4rem;
+		text-align: start;
+		white-space: nowrap;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.35rem;
+		background: var(--sl-color-bg);
+		color: var(--sl-color-text);
+		font: inherit;
+		font-size: 0.75rem;
+		line-height: 1.15rem;
+		cursor: pointer;
+	}
+	.part:hover,
+	.part:focus-visible,
+	.part.active {
+		border-color: #a0694b;
+		outline: none;
+	}
+	.part[aria-pressed='true'] {
+		border-color: #a0694b;
+		background: #a0694b;
+		color: #fff;
+	}
+	.atlas {
+		flex: 1;
+		min-width: 0;
+		border-radius: 0.5rem;
+		overflow: hidden;
+		background: var(--sl-color-gray-6);
+	}
+	.atlas :global(iframe) {
+		display: block;
+		width: 100%;
+		height: 100%;
+		border: 0;
+	}
+	.columns.dragging :global(iframe) {
+		pointer-events: none;
+	}
+	.atlas-load {
+		width: 100%;
+		height: 100%;
+		border: 0;
+		background: none;
+		color: var(--sl-color-text);
+		font: inherit;
+		cursor: pointer;
+	}
+	.atlas-load small {
+		display: block;
+		color: var(--sl-color-gray-3);
+	}
+	.timeline {
+		position: relative;
+		height: calc(var(--hv, var(--h)) * var(--zoom, 1));
+		margin: 0.5rem 0 0 4.75rem;
+		border-left: 2px solid var(--sl-color-gray-5);
+	}
+	.ticks {
+		position: absolute;
+		inset: 0;
+		pointer-events: none;
+		contain: layout style;
+	}
+	.ticks :global(.tick) {
+		position: absolute;
+		top: calc(var(--a) * 1%);
+		left: -4.75rem;
+		width: 4.25rem;
+		text-align: right;
+		transform: translateY(-50%);
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+		white-space: nowrap;
+	}
+	/* Each event is a bar on its lane, its label written along it (top to bottom). */
+	.time-node {
+		position: absolute;
+		top: calc(var(--a) * 1%);
+		height: calc(var(--len) * 1%);
+		left: calc(0.3rem + var(--lane) * 1.35rem);
+		width: 1.15rem;
+		min-height: 0.8rem;
+		border: 1px solid var(--sl-color-accent);
+		border-radius: 0.4rem;
+		background: var(--sl-color-accent-low);
+		font-size: var(--sl-text-xs);
+		line-height: 1.1rem;
+	}
+	/* Sticky: a long bar keeps its label in view while it scrolls past. */
+	.time-node .label {
+		position: sticky;
+		top: 0.2rem;
+		display: block;
+		margin-top: 0.2rem;
+		width: 1.1rem;
+		max-height: max(calc(100% - 0.4rem), 6.8rem);
+		writing-mode: vertical-rl;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		pointer-events: none;
+	}
+	.time-node .label span {
+		font-weight: 600;
+	}
+	.time-node small {
+		color: var(--sl-color-gray-3);
+		font-size: 0.65rem;
+	}
+	.time-node.active {
+		background: var(--sl-color-accent);
+	}
+	svg.links {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		pointer-events: none;
+		z-index: 1001;
+		overflow: hidden;
+	}
+	svg.links :global(path[stroke]) {
+		fill: none;
+		stroke-width: 1;
+		opacity: 0.7;
+		pointer-events: stroke;
+	}
+	svg.links :global(path.off) {
+		stroke-dasharray: 4 4;
+		opacity: 0.18;
+	}
+	svg.links :global(path.on) {
+		stroke-width: 2;
+		opacity: 1;
+	}
+	@media (max-width: 50rem) {
+		.study-surface {
+			height: auto;
+		}
+		.columns {
+			grid-template-columns: 1fr !important;
+		}
+		.column {
+			height: 70vh;
+		}
+	}
+</style>

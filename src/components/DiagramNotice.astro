@@ -1,0 +1,32 @@
+---
+/** Above a diagram: whether a clinician has checked it, and what its sources ask to be said. */
+import { day, license, sourcesOf, type Diagram } from '../lib/library';
+interface Props {
+	diagram: Diagram;
+}
+const { diagram: d } = Astro.props;
+const { documents, authorities } = sourcesOf(d);
+const superseded = documents.filter((x) => x.status === 'superseded');
+---
+
+{d.status === 'draft' ? <p class="draft"><strong>Draft, not clinically reviewed.</strong> Do not use it for the care of patients.</p> : <p>Reviewed by {d.reviewedBy} on {day(d.reviewedOn!)}.</p>}
+{superseded.map((x) => <p class="draft">A newer version replaces {x.short}.</p>)}
+<p>{d.summary}</p>
+<p class="small">
+	Adapted from {documents.map((x, i) => <>{i > 0 && ', '}<a href={x.url} target="_blank" rel="noopener">{x.title}</a> ({x.published.getUTCFullYear()}, <a href={license(x.license.id, x.short).href}>{license(x.license.id, x.short).name}</a>)</>)}. {authorities.map((a) => a.disclaimer).join(' ')}
+</p>
+
+<style>
+	p {
+		margin: 0 0 0.4rem;
+	}
+	.draft {
+		padding: 0.3rem 0.5rem;
+		border-inline-start: 3px solid #e8590c;
+		background: color-mix(in srgb, #e8590c 12%, transparent);
+	}
+	.small {
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+</style>

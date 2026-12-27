@@ -1,0 +1,11 @@
+[
+	{"id": "clinical", "label": "Clinical"},
+	{"id": "based-on", "parent": "clinical", "label": "based on", "inverse": "basis of", "color": "#1c7ed6", "directional": true},
+	{"id": "leads-to", "parent": "clinical", "label": "leads to", "color": "#e8590c", "directional": true},
+	{"id": "contrasts", "parent": "clinical", "label": "contrasts", "color": "#9c36b5", "directional": false},
+	{"id": "temporal", "label": "Temporal"},
+	{"id": "happens-at", "parent": "temporal", "label": "happens at", "color": "#2f9e44", "directional": true},
+	{"id": "spatial", "label": "Spatial"},
+	{"id": "shown-on-body", "parent": "spatial", "label": "shown on the body", "color": "#a0694b", "directional": true},
+	{"id": "shown-in-picture", "parent": "spatial", "label": "shown in the picture", "color": "#e8a200", "directional": true}
+]

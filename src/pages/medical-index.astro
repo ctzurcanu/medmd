@@ -1,0 +1,23 @@
+---
+/** Every diagram under every category it belongs to. Made from the front matter of the diagrams. */
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { index } from '../lib/library';
+const headings = index.map((f) => ({ depth: 2, slug: f.id, text: f.title }));
+---
+
+<StarlightPage frontmatter={{ title: 'Medical index', prev: false, next: false }} headings={headings}>
+	{
+		index.map((f) => (
+			<Fragment>
+				<h2 id={f.id}>{f.title}</h2>
+				{f.values.map((v) => (
+					<Fragment>
+						<h3 id={v.id}>{v.name}</h3>
+						<ul>{v.entries.map((d) => <li><a href={d.href}>{d.title}</a>{d.diagram.status === 'draft' && ' (draft)'}</li>)}</ul>
+					</Fragment>
+				))}
+			</Fragment>
+		))
+	}
+	<p>Conditions follow the names of MeSH, from the U.S. National Library of Medicine, which does not endorse this site. This site may not show the most current MeSH data. ICD-11 codes and titles: World Health Organization, CC BY-ND 3.0 IGO, unchanged.</p>
+</StarlightPage>

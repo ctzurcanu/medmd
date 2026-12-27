@@ -1,0 +1,7 @@
+---
+/** Page title, except on study surfaces (the diagrams and the tools), which use the whole page for their columns. */
+import Default from '@astrojs/starlight/components/PageTitle.astro';
+const isStudy = /^(diagrams|tools)\//.test(Astro.locals.starlightRoute.id);
+---
+
+{isStudy ? <h1 class="sr-only" id="_top">{Astro.locals.starlightRoute.entry.data.title}</h1> : <Default />}

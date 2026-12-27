@@ -1,0 +1,31 @@
+---
+title: medmd
+description: A linked library of clinical guideline diagrams.
+tableOfContents: false
+---
+import { base, diagrams, tools, topics } from '../../lib/library';
+
+A linked library of clinical guideline diagrams. Each box of a diagram leads to the recommendation it comes from, and to the anatomy it concerns.
+
+**The diagrams marked as drafts have not been checked by a clinician. Do not use them for the care of patients.**
+
+## Diagrams
+
+<p>{diagrams.length} diagrams, {diagrams.filter((d) => d.diagram.status === 'draft').length} of them drafts.</p>
+
+{topics.map((t) => (
+	<details>
+		<summary>{t.name} ({t.entries.length})</summary>
+		<ul>
+			{t.entries.map((d) => <li><a href={d.href}>{d.title}</a>{d.diagram.status === 'draft' && ' (draft)'}<br />{d.diagram.summary}</li>)}
+		</ul>
+	</details>
+))}
+
+## Find your way
+
+<ul>
+	<li><a href={`${base}medical-index`}>Medical index</a>: by condition, specialty, body system, anatomy, stage of care, patients and authority</li>
+	<li><a href={`${base}sources`}>Sources</a>: the organisations followed, and the documents taken in so far</li>
+	{tools.map((t) => <li><a href={t.href}>{t.title}</a>: anatomy atlas</li>)}
+</ul>

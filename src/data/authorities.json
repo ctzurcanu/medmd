@@ -1,0 +1,65 @@
+[
+	{
+		"id": "who",
+		"name": "World Health Organization",
+		"short": "WHO",
+		"site": "https://www.who.int/publications/who-guidelines",
+		"region": "Worldwide",
+		"licence": "CC BY-NC-SA 3.0 IGO (most publications)",
+		"terms": "https://www.who.int/about/who-we-are/publishing-policies/copyright",
+		"use": "adapt",
+		"conditions": "Not for commercial use; adaptations carry the same licence and a disclaimer.",
+		"disclaimer": "This adaptation was not created by the World Health Organization (WHO). WHO is not responsible for the content or accuracy of this adaptation.",
+		"checked": "2026-12-27"
+	},
+	{
+		"id": "uspstf",
+		"name": "U.S. Preventive Services Task Force",
+		"short": "USPSTF",
+		"site": "https://uspstf.ahrq.gov/uspstf/",
+		"region": "United States",
+		"licence": "USPSTF copyright notice",
+		"terms": "https://uspstf.ahrq.gov/uspstf/recommendation-topics/copyright-notice",
+		"use": "adapt",
+		"conditions": "Not for a fee or for profit without permission; adaptations carry a disclaimer.",
+		"disclaimer": "AHRQ and HHS do not endorse this adaptation and are not liable for it.",
+		"checked": "2026-12-27"
+	},
+	{
+		"id": "cdc",
+		"name": "Centers for Disease Control and Prevention",
+		"short": "CDC",
+		"site": "https://www.cdc.gov/",
+		"region": "United States",
+		"licence": "Public domain (most content)",
+		"terms": "https://cdc.gov/other/agencymaterials.html",
+		"use": "adapt",
+		"conditions": "Credit to CDC and a disclaimer; the substance may not be changed; not for content that CDC took from others.",
+		"disclaimer": "Source: CDC. The material is available on the CDC website free of charge. Its use here does not imply endorsement by CDC, HHS or the United States Government.",
+		"checked": "2026-12-27"
+	},
+	{
+		"id": "nice",
+		"name": "National Institute for Health and Care Excellence",
+		"short": "NICE",
+		"site": "https://www.nice.org.uk/guidance",
+		"region": "United Kingdom",
+		"licence": "NICE licences",
+		"terms": "https://www.nice.org.uk/reusing-our-content/use-of-our-content-for-ai-purposes",
+		"use": "link",
+		"conditions": "Use with AI needs approval and a licence, with a fee outside the UK.",
+		"checked": "2026-12-27"
+	},
+	{
+		"id": "esc",
+		"name": "European Society of Cardiology",
+		"short": "ESC",
+		"site": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/all-esc-practice-guidelines/",
+		"region": "Europe",
+		"licence": "All rights reserved",
+		"terms": "https://www.escardio.org/Guidelines/esc-guidelines-licensing-for-ai-llms-and-cds-tools",
+		"use": "link",
+		"conditions": "Use with AI or in decision support needs a licence.",
+		"checked": "2026-12-27"
+	}
+]

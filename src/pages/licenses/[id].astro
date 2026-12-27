@@ -1,0 +1,23 @@
+---
+/** The licence files of licenses/, one page each. */
+import { getCollection, render } from 'astro:content';
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+
+export const getStaticPaths = async () => (await getCollection('licenses')).map((entry) => ({ params: { id: entry.id }, props: { entry } }));
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+
+<StarlightPage frontmatter={{ title: entry.data.name, tableOfContents: false, prev: false, next: false }}>
+	<p>{entry.data.summary} <a href={entry.data.url}>Official page</a></p>
+	<div class="text"><Content /></div>
+</StarlightPage>
+
+<style>
+	.text :global(pre) {
+		white-space: pre-wrap;
+	}
+	.text :global(pre code) {
+		white-space: inherit;
+	}
+</style>

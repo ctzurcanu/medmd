@@ -1,0 +1,59 @@
+/* Roboto Condensed wherever it has the glyphs. */
+:root {
+	--sl-font: 'Roboto Condensed';
+	/* Narrow sidebar (2/3 of Starlight's default). */
+	--sl-sidebar-width: 12.5rem;
+	--sl-sidebar-pad-x: 0.5rem;
+	/* Header at 2/3 of Starlight's height (3.5rem, 4rem on wider screens). */
+	--sl-nav-height: 2.33rem;
+	--sl-nav-pad-y: 0.4rem;
+}
+@media (min-width: 50em) {
+	:root {
+		--sl-nav-height: 2.66rem;
+	}
+}
+
+/* The (hidden) page title still had its own padded panel: drop it. */
+.content-panel:has(> .sl-container > h1.sr-only) {
+	padding: 0 !important;
+	border: 0 !important;
+}
+/* Sidebar: no gap above the first tree. */
+.sidebar-content {
+	padding-top: 0.5rem !important;
+}
+
+/* Formulas: a wide one scrolls sideways inside its column. */
+.katex-display {
+	overflow: auto hidden;
+	padding-block: 0.4em;
+}
+
+/* Diagrams: drawn in both themes, shown in the page's own. In a narrow column a diagram shrinks to 60% (70% on a small screen), then scrolls sideways. */
+.diagram {
+	--mermaid-fontFamily: var(--sl-font);
+	margin-block: 1em;
+	overflow: auto hidden;
+}
+.diagram svg {
+	display: block;
+	width: max(100%, var(--diagram-shrink, 0.6) * var(--diagram-width));
+	margin-inline: auto;
+}
+@media (max-width: 50rem) {
+	.diagram {
+		--diagram-shrink: 0.7;
+	}
+}
+.diagram-dark,
+[data-theme='dark'] .diagram-light {
+	display: none;
+}
+[data-theme='dark'] .diagram-dark {
+	display: block;
+}
+.diagram-error {
+	color: #cc0000;
+	white-space: pre-wrap;
+}

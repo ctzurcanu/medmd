@@ -1,0 +1,1471 @@
+[
+	{
+		"id": "who-pph-2025",
+		"authority": "who",
+		"title": "Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage",
+		"short": "WHO 2025",
+		"url": "https://www.who.int/publications/i/item/9789240115637",
+		"published": "2025-10-05",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Recommendations 21 to 29 read at https://www.ncbi.nlm.nih.gov/books/NBK619233/.",
+		"recommendations": [
+			{ "id": "21", "text": "Measure blood loss objectively for all births, for example with calibrated drapes at a vaginal birth.", "grade": "Recommended" },
+			{ "id": "22", "text": "Start treatment within 24 hours of birth at a blood loss of 300 mL with an abnormal sign (pulse over 100, shock index over 1, systolic pressure under 100 or diastolic under 60 mmHg), or at 500 mL, whichever comes first.", "grade": "Recommended" },
+			{ "id": "23", "text": "Feel the abdomen to assess the tone of the uterus in all women after birth.", "grade": "Recommended" },
+			{ "id": "24", "text": "Oxytocin by vein is the first medicine: 10 IU slowly over 1 to 2 minutes, or in an infusion over 5 to 10 minutes; then 10 to 20 IU over the next 4 hours.", "grade": "Recommended" },
+			{ "id": "25", "text": "Without oxytocin, or when bleeding goes on: ergometrine by vein, oxytocin with ergometrine, or a prostaglandin such as misoprostol 800 µg under the tongue.", "grade": "Recommended" },
+			{ "id": "26", "text": "Massage the uterus from the diagnosis until bleeding stops or the uterus contracts.", "grade": "Recommended" },
+			{ "id": "27", "text": "Tranexamic acid 1 g by vein over 10 minutes, within 3 hours of birth; a second gram when bleeding goes on after 30 minutes or returns within 24 hours.", "grade": "Recommended" },
+			{ "id": "28", "text": "Isotonic crystalloids rather than colloids for fluids by vein.", "grade": "Recommended" },
+			{ "id": "29", "text": "A standard first response after vaginal birth, all begun within 15 minutes: massage, oxytocic, tranexamic acid, fluids, examination of the genital tract, and escalation of care.", "grade": "Recommended" }
+		]
+	},
+	{
+		"id": "who-htn-2021",
+		"authority": "who",
+		"title": "Guideline for the pharmacological treatment of hypertension in adults",
+		"short": "WHO 2021",
+		"url": "https://www.who.int/publications/i/item/9789240033986",
+		"published": "2021-08-24",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "The WHO page names no newer version. Recommendations read at https://www.ncbi.nlm.nih.gov/books/NBK573629/.",
+		"recommendations": [
+			{ "id": "1a", "text": "Start drug treatment when hypertension is confirmed and systolic pressure is 140 mmHg or more, or diastolic pressure 90 mmHg or more.", "grade": "Strong recommendation, moderate to high certainty" },
+			{ "id": "1b", "text": "Treat people with existing cardiovascular disease and systolic pressure of 130 to 139 mmHg.", "grade": "Strong recommendation, moderate to high certainty" },
+			{ "id": "1c", "text": "Treatment is suggested for people without cardiovascular disease but with high cardiovascular risk, diabetes or chronic kidney disease, and systolic pressure of 130 to 139 mmHg.", "grade": "Conditional recommendation, moderate to high certainty" },
+			{ "id": "1-timing", "text": "Start treatment within four weeks of the diagnosis, and faster if blood pressure is high or there is evidence of end organ damage.", "grade": "Implementation remark" },
+			{ "id": "2", "text": "Tests for comorbidities and secondary hypertension are suggested, but only when they do not delay treatment.", "grade": "Conditional recommendation, low certainty" },
+			{ "id": "3", "text": "Assessment of cardiovascular risk is suggested at or after the start of treatment, where feasible and when it does not delay treatment.", "grade": "Conditional recommendation, low certainty" },
+			{ "id": "4", "text": "Start with a drug of one of three classes: thiazide or thiazide-like agents; ACE inhibitors or angiotensin-receptor blockers; long-acting dihydropyridine calcium channel blockers.", "grade": "Strong recommendation, high certainty" },
+			{ "id": "5", "text": "Combination treatment from the start is suggested, preferably in a single pill, with drugs of those three classes.", "grade": "Conditional recommendation, moderate certainty" },
+			{ "id": "6a", "text": "Aim for less than 140/90 mmHg in people without comorbidities.", "grade": "Strong recommendation, moderate certainty" },
+			{ "id": "6b", "text": "Aim for systolic pressure under 130 mmHg in people with known cardiovascular disease.", "grade": "Strong recommendation, moderate certainty" },
+			{ "id": "6c", "text": "Systolic pressure under 130 mmHg is suggested for people at high risk: high cardiovascular risk, diabetes or chronic kidney disease.", "grade": "Conditional recommendation, moderate certainty" },
+			{ "id": "7a", "text": "Monthly follow-up is suggested after treatment starts or a medicine changes, until the target is reached.", "grade": "Conditional recommendation, low certainty" },
+			{ "id": "7b", "text": "Follow-up every 3 to 6 months is suggested once blood pressure is under control.", "grade": "Conditional recommendation, low certainty" },
+			{ "id": "8", "text": "Pharmacists and nurses may provide drug treatment when they have proper training, authority to prescribe, protocols to follow and oversight by a physician.", "grade": "Conditional recommendation, low certainty" }
+		]
+	},
+	{
+		"id": "who-infertility-2025",
+		"authority": "who",
+		"title": "Guideline for the prevention, diagnosis and treatment of infertility",
+		"short": "WHO 2025",
+		"url": "https://www.who.int/publications/i/item/9789240115774",
+		"published": "2025-11-28",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "allowed",
+		"checked": "2026-12-27",
+		"note": "The text could not be read yet, so no diagram is made from it.",
+		"recommendations": []
+	},
+	{
+		"id": "who-children-2024",
+		"authority": "who",
+		"title": "Guideline on management of pneumonia and diarrhoea in children up to 10 years of age",
+		"short": "WHO 2024",
+		"url": "https://www.who.int/publications/i/item/9789240103412",
+		"published": "2024-12-31",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Read in published records of the recommendations, not in the full guideline.",
+		"recommendations": [
+			{ "id": "fast", "text": "Children of 2 to 59 months with fast breathing only: amoxicillin by mouth, 40 mg/kg or more twice a day, for 5 days; 3 days where HIV is rare.", "grade": "Strong recommendation, moderate certainty" },
+			{ "id": "indrawing", "text": "Children of 2 to 59 months with chest indrawing and no danger sign: the same amoxicillin for 5 days as an outpatient, rather than injections in hospital.", "grade": "Strong recommendation, moderate certainty" },
+			{ "id": "danger", "text": "Danger signs: cannot drink or breastfeed, vomits everything, convulsions, lethargic or unconscious, stridor, hypoxaemia.", "grade": "Definition" },
+			{ "id": "hypox", "text": "Without a pulse oximeter, judge respiratory distress by a combination of signs and symptoms.", "grade": "Conditional recommendation, very low certainty" },
+			{ "id": "ors", "text": "Acute watery diarrhoea with dehydration: low-osmolarity oral rehydration solution.", "grade": "Strong recommendation, moderate certainty" },
+			{ "id": "zinc", "text": "Zinc by mouth for acute watery and persistent diarrhoea.", "grade": "Strong recommendation, moderate certainty" },
+			{ "id": "zinc-dose", "text": "5 mg of zinc a day for up to 14 days.", "grade": "Conditional recommendation, low certainty" },
+			{ "id": "blood", "text": "Antibiotics for diarrhoea with blood in the stools.", "grade": "Strong recommendation, low to moderate certainty" },
+			{ "id": "no-abx", "text": "No antibiotics and no probiotics for acute watery diarrhoea.", "grade": "Conditional recommendation, low certainty" }
+		]
+	},
+	{
+		"id": "who-hbv-2024",
+		"authority": "who",
+		"title": "Guidelines for the prevention, diagnosis, care and treatment for people with chronic hepatitis B infection",
+		"short": "WHO 2024",
+		"url": "https://www.who.int/publications/i/item/9789240090903",
+		"published": "2024-03-29",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Read in a published summary and a WHO recommendation record, not in the full guideline.",
+		"recommendations": [
+			{ "id": "fibrosis", "text": "Treat with significant fibrosis: APRI over 0.5, or transient elastography over 7 kPa, whatever the HBV DNA or ALT.", "grade": "Strength not recorded here" },
+			{ "id": "dna", "text": "Treat with HBV DNA over 2000 IU/mL and ALT above the upper limit of normal.", "grade": "Strength not recorded here" },
+			{ "id": "groups", "text": "Treat, whatever APRI, HBV DNA or ALT, with HIV, hepatitis D or C, a family history of liver cancer or cirrhosis, weak immunity, diabetes or fatty liver disease, or disease outside the liver.", "grade": "Strong recommendation, moderate certainty" },
+			{ "id": "alt", "text": "Where HBV DNA cannot be measured, treat with ALT that stays abnormal.", "grade": "Conditional recommendation" },
+			{ "id": "drugs", "text": "Tenofovir disoproxil or entecavir. Tenofovir alafenamide with, or at risk of, kidney disease or osteoporosis. Tenofovir with lamivudine or emtricitabine when tenofovir alone is not available.", "grade": "Strength not recorded here" },
+			{ "id": "pregnancy", "text": "Tenofovir disoproxil in pregnancy with HBV DNA of 200,000 IU/mL or more, or HBeAg; it may be offered to all with HBsAg (conditional), ideally from the second trimester.", "grade": "Strength not recorded here" },
+			{ "id": "hdv", "text": "Test people with chronic hepatitis B for hepatitis D antibodies, then HDV RNA when positive.", "grade": "Strength not recorded here" }
+		]
+	},
+	{
+		"id": "who-tobacco-2024",
+		"authority": "who",
+		"title": "WHO clinical treatment guideline for tobacco cessation in adults",
+		"short": "WHO 2024",
+		"url": "https://iris.who.int/handle/10665/377825",
+		"published": "2024-07-02",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "1", "text": "Brief advice of 30 seconds to 3 minutes for all tobacco users, in any health-care setting.", "grade": "Strong recommendation, moderate certainty" },
+			{ "id": "2", "text": "More intensive support (individual, group or telephone counselling) for all who want to stop.", "grade": "Strong recommendation, moderate to high certainty" },
+			{ "id": "3", "text": "Digital tools, such as text messages or apps, may be added or used alone.", "grade": "Conditional recommendation, very low to moderate certainty" },
+			{ "id": "4", "text": "For people who smoke: varenicline, nicotine replacement, bupropion or cytisine. The first three come first; nicotine replacement can be combined.", "grade": "Strong recommendation, moderate to high certainty" },
+			{ "id": "5", "text": "Bupropion with nicotine replacement or varenicline when the first treatment is not enough.", "grade": "Conditional recommendation, low to moderate certainty" },
+			{ "id": "6", "text": "Intensive support for users of smokeless tobacco.", "grade": "Strong recommendation, moderate certainty" },
+			{ "id": "7", "text": "Varenicline or nicotine replacement for users of smokeless tobacco.", "grade": "Strong recommendation, low to moderate certainty" },
+			{ "id": "8", "text": "Combine medicine with behavioural support.", "grade": "Strong recommendation, high certainty" },
+			{ "id": "10", "text": "Record tobacco use and treatment in the medical record.", "grade": "Strong recommendation, moderate certainty" }
+		]
+	},
+	{
+		"id": "who-tpt-2024",
+		"authority": "who",
+		"title": "WHO consolidated guidelines on tuberculosis. Module 1: prevention - tuberculosis preventive treatment, second edition",
+		"short": "WHO 2024",
+		"url": "https://www.who.int/publications/i/item/9789240096196",
+		"published": "2024-09-09",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Read at https://tbksp.who.int/en/node/36 and the sections after it.",
+		"recommendations": [
+			{ "id": "1", "text": "Adults and adolescents with HIV who are unlikely to have tuberculosis disease receive preventive treatment.", "grade": "Strong recommendation, high certainty" },
+			{ "id": "2-3", "text": "Infants under 12 months with HIV after contact with tuberculosis; children with HIV of 12 months or older where transmission is high, also without contact.", "grade": "Strong recommendation, low to moderate certainty" },
+			{ "id": "5", "text": "Household contacts under 5 of a person with confirmed pulmonary tuberculosis, also without a test for infection.", "grade": "Strong recommendation, high certainty" },
+			{ "id": "6", "text": "Household contacts of 5 or older may receive it.", "grade": "Conditional recommendation, low certainty" },
+			{ "id": "7", "text": "Test and treat people who start anti-TNF treatment, have dialysis, prepare for a transplant or have silicosis.", "grade": "Strong recommendation, low to very low certainty" },
+			{ "id": "8", "text": "Testing and treatment may be considered for prisoners, health workers, immigrants from countries with much tuberculosis, homeless people and people who use drugs.", "grade": "Conditional recommendation, low to very low certainty" },
+			{ "id": "10", "text": "With HIV: current cough, fever, weight loss or night sweats lead to an evaluation for tuberculosis before preventive treatment.", "grade": "Strong recommendation, moderate certainty" },
+			{ "id": "14", "text": "Without HIV, contacts of 5 or older and other groups: no symptoms and no abnormal chest radiograph may rule out disease.", "grade": "Conditional recommendation, very low certainty" },
+			{ "id": "regimens", "text": "Isoniazid daily for 6 or 9 months; rifapentine and isoniazid weekly for 3 months; or rifampicin and isoniazid daily for 3 months.", "grade": "Strong recommendation, moderate to high certainty" },
+			{ "id": "regimens-alt", "text": "Rifapentine and isoniazid daily for 1 month (13 or older); or rifampicin daily for 4 months.", "grade": "Conditional recommendation, low to moderate certainty" },
+			{ "id": "mdr", "text": "Contacts of tuberculosis resistant to rifampicin or to several drugs: levofloxacin daily for 6 months.", "grade": "Strong recommendation, moderate certainty" }
+		]
+	},
+	{
+		"id": "who-tb-treatment-2026",
+		"authority": "who",
+		"title": "WHO consolidated guidelines on tuberculosis. Module 4: treatment and care, 2nd edition",
+		"short": "WHO 2026",
+		"url": "https://www.who.int/publications/i/item/9789240125124",
+		"published": "2026-09-25",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "allowed",
+		"checked": "2026-12-27",
+		"note": "The text could not be read yet, so no diagram is made from it.",
+		"recommendations": []
+	},
+	{
+		"id": "who-lbp-2023",
+		"authority": "who",
+		"title": "WHO guideline for non-surgical management of chronic primary low back pain in adults",
+		"short": "WHO 2023",
+		"url": "https://www.who.int/publications/i/item/9789240081789",
+		"published": "2023-12-07",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Read in the announcement and the summary leaflet of WHO. Only the treatments that the announcement names are drawn.",
+		"recommendations": [
+			{ "id": "for", "text": "Education on self-care, exercise programmes, spinal manipulative therapy, massage, psychological therapies such as cognitive behavioural therapy, and medicines such as non-steroidal anti-inflammatory drugs.", "grade": "May be offered; very low to moderate certainty" },
+			{ "id": "against", "text": "Lumbar braces, belts and supports, traction, and opioid medicines, among 14 treatments not to be offered routinely.", "grade": "Not for routine use; very low to moderate certainty" }
+		]
+	},
+	{
+		"id": "who-cervical-2026",
+		"authority": "who",
+		"title": "WHO guideline for screening and treatment of cervical pre-cancer lesions: use of HPV DNA genotyping",
+		"short": "WHO 2026",
+		"url": "https://www.who.int/publications/i/item/9789240121744",
+		"published": "2026-05-08",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "allowed",
+		"checked": "2026-12-27",
+		"note": "The text could not be read yet, so no diagram is made from it.",
+		"recommendations": []
+	},
+	{
+		"id": "who-glp1-2025",
+		"authority": "who",
+		"title": "WHO guideline on the use of GLP-1 medicines in treating obesity",
+		"short": "WHO 2025",
+		"url": "https://www.who.int/news/item/01-12-2025-who-issues-global-guideline-on-the-use-of-glp-1-medicines-in-treating-obesity",
+		"published": "2025-12-01",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Recommendations read in the announcement of WHO, not in the full guideline.",
+		"recommendations": [
+			{ "id": "1", "text": "GLP-1 therapies (liraglutide, semaglutide, tirzepatide) may be used by adults with obesity for long-term treatment, but not in pregnancy.", "grade": "Conditional recommendation" },
+			{ "id": "2", "text": "Intensive behavioural interventions, with a structured healthy diet and physical activity, may be offered to adults prescribed these medicines.", "grade": "Conditional recommendation, low certainty" }
+		]
+	},
+	{
+		"id": "who-malaria-2025",
+		"authority": "who",
+		"title": "WHO guidelines for malaria",
+		"short": "WHO 2025",
+		"url": "https://www.who.int/publications/i/item/guidelines-for-malaria",
+		"published": "2025-08-13",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "superseded",
+		"checked": "2026-12-27",
+		"note": "Version of 13 August 2025. A version of 10 September 2026 replaces it and could not be read yet; it changes advice on primaquine, on babies under 5 kg, on pregnancy with HIV and on vaccines, which are not drawn here.",
+		"recommendations": [
+			{ "id": "test", "text": "Confirm malaria with microscopy or a rapid test before treatment. Treat on signs alone only when no test is possible within 2 hours. Treat within 24 hours of the onset of fever.", "grade": "Recommendation" },
+			{ "id": "act", "text": "Uncomplicated falciparum malaria: one of six artemisinin-based combinations: artemether-lumefantrine, artesunate-amodiaquine, artesunate-mefloquine, dihydroartemisinin-piperaquine, artesunate with sulfadoxine-pyrimethamine, or artesunate-pyronaridine.", "grade": "Strong recommendation, high certainty" },
+			{ "id": "first", "text": "Artesunate with sulfadoxine-pyrimethamine and artesunate-pyronaridine are not for the first trimester of pregnancy.", "grade": "Remark" },
+			{ "id": "severe", "text": "Severe malaria at any age and in pregnancy: artesunate by vein or muscle for at least 24 hours and until medicine by mouth is possible, then 3 days of an artemisinin-based combination.", "grade": "Strong recommendation, high certainty" },
+			{ "id": "late", "text": "After very high parasite counts, watch for anaemia that appears more than a week after treatment.", "grade": "Remark" }
+		]
+	},
+	{
+		"id": "who-meningitis-2025",
+		"authority": "who",
+		"title": "WHO guidelines on meningitis diagnosis, treatment and care",
+		"short": "WHO 2025",
+		"url": "https://www.who.int/publications/i/item/9789240108042",
+		"published": "2025-04-10",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Recommendations read at https://www.ncbi.nlm.nih.gov/books/NBK614846/. For people older than 1 month.",
+		"recommendations": [
+			{ "id": "lp", "text": "Lumbar puncture as soon as possible, preferably before antimicrobials, unless there is a reason against it.", "grade": "Good practice statement" },
+			{ "id": "csf", "text": "In the cerebrospinal fluid: Gram stain, white cells, protein, glucose and PCR; also culture and susceptibility.", "grade": "Strong recommendation, low to moderate certainty" },
+			{ "id": "blood", "text": "Blood cultures as soon as possible, ideally before antibiotics.", "grade": "Good practice statement" },
+			{ "id": "imaging", "text": "No routine imaging. Before lumbar puncture, image when the Glasgow Coma Score is under 10, or with focal signs, cranial nerve deficits, papilloedema, new seizures in adults or severely weak immunity.", "grade": "Strong recommendation, very low certainty" },
+			{ "id": "defer", "text": "Without imaging, defer the puncture while such signs last. Never delay treatment for either.", "grade": "Strong recommendation, very low certainty" },
+			{ "id": "admit", "text": "Immediate admission or urgent transfer.", "grade": "Good practice statement" },
+			{ "id": "hour", "text": "Antibiotics by vein as early as possible, ideally within one hour.", "grade": "Strong recommendation, very low certainty" },
+			{ "id": "cef", "text": "Ceftriaxone or cefotaxime by vein.", "grade": "Strong recommendation, very low certainty" },
+			{ "id": "listeria", "text": "Add ampicillin or amoxicillin at risk of Listeria: over 60, pregnancy, weak immunity.", "grade": "Strong recommendation, very low certainty" },
+			{ "id": "vanco", "text": "Add vancomycin where pneumococci are often resistant to penicillin or cephalosporins.", "grade": "Conditional recommendation, very low certainty" },
+			{ "id": "steroid", "text": "Corticosteroids by vein with the first antibiotic dose, outside epidemics, when lumbar puncture can be done; they may be started when it cannot (conditional).", "grade": "Strong recommendation, low certainty" },
+			{ "id": "steroid-epi", "text": "In epidemics: no routine corticosteroids for meningococcal, but corticosteroids for pneumococcal meningitis.", "grade": "Strong recommendation, very low certainty" },
+			{ "id": "stop", "text": "Outside epidemics, stop after 7 days when no pathogen was found and the person has recovered.", "grade": "Conditional recommendation, very low certainty" },
+			{ "id": "five", "text": "Ceftriaxone for 5 days in a meningococcal epidemic.", "grade": "Strong recommendation, very low certainty" },
+			{ "id": "ten", "text": "Ceftriaxone for 10 days in a pneumococcal epidemic.", "grade": "Conditional recommendation, very low certainty" },
+			{ "id": "contacts", "text": "One dose of ceftriaxone or ciprofloxacin for close contacts of meningococcal cases.", "grade": "Strong recommendation, very low certainty" },
+			{ "id": "sequelae", "text": "Review for lasting damage before discharge and within 4 weeks after it.", "grade": "Strong recommendation, very low certainty" },
+			{ "id": "hearing", "text": "Hearing test before discharge, or within 4 weeks. Rehabilitation as soon as possible.", "grade": "Strong recommendation, very low certainty" }
+		]
+	},
+	{
+		"id": "who-obesity-adolescents-2026",
+		"authority": "who",
+		"title": "WHO guidelines on the integrated management of obesity in adolescents",
+		"short": "WHO 2026",
+		"url": "https://www.who.int/publications/i/item/9789240123878",
+		"published": "2026-10-07",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "allowed",
+		"checked": "2026-12-27",
+		"note": "The text could not be read yet, so no diagram is made from it.",
+		"recommendations": []
+	},
+	{
+		"id": "who-ahd-2025",
+		"authority": "who",
+		"title": "WHO guidelines on the management of advanced HIV disease",
+		"short": "WHO 2025",
+		"url": "https://www.who.int/publications/i/item/9789240118164",
+		"published": "2025-12-18",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "The part on tuberculosis and other infections could not be read yet.",
+		"recommendations": [
+			{ "id": "cd4", "text": "A CD4 count is the preferred way to find advanced HIV disease: 200 cells/mm³ or less from the age of 5.", "grade": "Strong recommendation, moderate certainty" },
+			{ "id": "stage", "text": "Clinical stage only where CD4 tests are not available.", "grade": "Conditional recommendation, very low certainty" },
+			{ "id": "package", "text": "Offer a package: screening, treatment or prevention of the main opportunistic infections, rapid antiretroviral treatment and support with adherence.", "grade": "Strong recommendation, moderate certainty" },
+			{ "id": "art-rapid", "text": "Start antiretrovirals rapidly, also on the same day, without signs of tuberculosis. With suspected tuberculosis, start while it is investigated, with a visit within 7 days.", "grade": "Guidance on timing" },
+			{ "id": "art-tb", "text": "With tuberculosis disease, start within 2 weeks of its treatment. With tuberculous meningitis, wait at least 4 weeks and start within 8.", "grade": "Guidance on timing" },
+			{ "id": "art-crypto", "text": "With cryptococcal meningitis, wait 4 to 6 weeks from the start of antifungal treatment.", "grade": "Strong recommendation, very low to low certainty" },
+			{ "id": "crag", "text": "Screen for cryptococcal antigen before starting or restarting antiretrovirals with CD4 under 100; consider it under 200 (conditional). When positive, give fluconazole early.", "grade": "Strong recommendation, moderate certainty" },
+			{ "id": "prophylaxis", "text": "Where screening is not available, preventive fluconazole with CD4 under 100; consider it under 200 (conditional).", "grade": "Strong recommendation" },
+			{ "id": "lp", "text": "For suspected cryptococcal meningitis: lumbar puncture with opening pressure and a rapid antigen test.", "grade": "Strong recommendation, low to moderate certainty" },
+			{ "id": "induction", "text": "One dose of liposomal amphotericin B 10 mg/kg, with 14 days of flucytosine 100 mg/kg a day and fluconazole 1200 mg a day (children 12 mg/kg, at most 800 mg).", "grade": "Strong recommendation" },
+			{ "id": "induction-alt", "text": "Other combinations when one of these drugs is not available.", "grade": "Strong recommendation" },
+			{ "id": "steroids", "text": "No routine corticosteroids during induction.", "grade": "Strong recommendation" },
+			{ "id": "consolidation", "text": "Fluconazole 800 mg a day for 8 weeks.", "grade": "Strong recommendation, low certainty" },
+			{ "id": "maintenance", "text": "Fluconazole 200 mg a day until CD4 is over 200 and the virus is suppressed.", "grade": "Strong recommendation, high certainty" },
+			{ "id": "histo-dx", "text": "Diagnose disseminated histoplasmosis by its antigen.", "grade": "Conditional recommendation, low certainty" },
+			{ "id": "histo-severe", "text": "Severe or moderately severe: liposomal amphotericin B 3 mg/kg for 2 weeks; deoxycholate amphotericin B 0.7 to 1 mg/kg when it is not available.", "grade": "Conditional recommendation, very low certainty" },
+			{ "id": "histo-mild", "text": "Mild to moderate: itraconazole 200 mg three times a day for 3 days, then twice a day.", "grade": "Conditional recommendation, very low certainty" },
+			{ "id": "histo-keep", "text": "Itraconazole 200 mg twice a day for 12 months; less when stable, on antiretrovirals and suppressed.", "grade": "Conditional recommendation, very low certainty" },
+			{ "id": "histo-art", "text": "Start antiretrovirals as soon as possible when the nervous system is not involved.", "grade": "Conditional recommendation, very low certainty" },
+			{ "id": "ks-mild", "text": "Mild to moderate Kaposi sarcoma: antiretrovirals at once.", "grade": "Strong recommendation, low certainty" },
+			{ "id": "ks-severe", "text": "Severe or symptomatic Kaposi sarcoma: antiretrovirals at once with chemotherapy.", "grade": "Strong recommendation, low certainty" },
+			{ "id": "ks-drugs", "text": "Paclitaxel or pegylated liposomal doxorubicin is suggested.", "grade": "Conditional recommendation, low certainty" }
+		]
+	},
+	{
+		"id": "uspstf-aaa-2019",
+		"authority": "uspstf",
+		"title": "Abdominal Aortic Aneurysm: Screening",
+		"short": "USPSTF 2019",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
+		"published": "2019-12-10",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "smoked", "text": "Screen men of 65 to 75 who have ever smoked (100 cigarettes or more) once, with abdominal ultrasound.", "grade": "Grade B" },
+			{ "id": "never", "text": "Offer screening selectively to men of 65 to 75 who have never smoked.", "grade": "Grade C" },
+			{ "id": "women-low", "text": "Do not screen women who have never smoked and have no family history of abdominal aortic aneurysm.", "grade": "Grade D" },
+			{ "id": "women-risk", "text": "The evidence is insufficient for women of 65 to 75 who have ever smoked or have a family history.", "grade": "I statement" },
+			{ "id": "size", "text": "An aneurysm is an aorta of 3.0 cm or more. Repair is standard at 5.5 cm or more, or above 4.0 cm when it has grown by 1.0 cm or more in a year; smaller ones are watched with ultrasound.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-anxiety-adults-2023",
+		"authority": "uspstf",
+		"title": "Anxiety Disorders in Adults: Screening",
+		"short": "USPSTF 2023",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/anxiety-adults-screening",
+		"published": "2023-06-20",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "adults", "text": "Screen adults of 64 or younger for anxiety disorders, including pregnant and postpartum persons.", "grade": "Grade B" },
+			{ "id": "older", "text": "The evidence on screening adults of 65 or older is insufficient.", "grade": "I statement" },
+			{ "id": "tools", "text": "Brief questionnaires exist, such as the GAD-2, the GAD-7 and the anxiety part of the Edinburgh scale. The best interval is not known; those not screened before come first.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "A positive screen needs a diagnostic assessment, then evidence-based care.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-anxiety-children-2022",
+		"authority": "uspstf",
+		"title": "Anxiety in Children and Adolescents: Screening",
+		"short": "USPSTF 2022",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/screening-anxiety-children-adolescents",
+		"published": "2022-10-11",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "older", "text": "Screen children and adolescents of 8 to 18 for anxiety.", "grade": "Grade B" },
+			{ "id": "younger", "text": "The evidence on screening children of 7 or younger is insufficient.", "grade": "I statement" },
+			{ "id": "tools", "text": "Questionnaires include SCARED and the Social Phobia Inventory. The best interval is not known.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "A positive screen needs a confirming assessment. Treatment is psychotherapy, medication, both, or collaborative care.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-preeclampsia-aspirin-2021",
+		"authority": "uspstf",
+		"title": "Aspirin Use to Prevent Preeclampsia: Preventive Medication",
+		"short": "USPSTF 2021",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication",
+		"published": "2021-09-28",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "aspirin", "text": "Low-dose aspirin (81 mg a day) after 12 weeks of pregnancy for persons at high risk of preeclampsia.", "grade": "Grade B" },
+			{ "id": "high", "text": "High risk, one is enough: previous preeclampsia, more than one fetus, chronic hypertension, type 1 or 2 diabetes from before pregnancy, kidney disease, autoimmune disease (lupus, antiphospholipid syndrome), or a combination of moderate factors.", "grade": "Practice considerations" },
+			{ "id": "moderate", "text": "Moderate factors, two or more: first birth, BMI over 30, mother or sister with preeclampsia, Black persons (because of social factors), lower income, age of 35 or more, personal history (small or low-weight baby, previous adverse outcome, more than 10 years since the last pregnancy), in vitro conception.", "grade": "Practice considerations" },
+			{ "id": "low", "text": "Not recommended at low risk: a previous uncomplicated term delivery and no risk factors.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-bacteriuria-2019",
+		"authority": "uspstf",
+		"title": "Asymptomatic Bacteriuria in Adults: Screening",
+		"short": "USPSTF 2019",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/asymptomatic-bacteriuria-in-adults-screening",
+		"published": "2019-09-24",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "pregnant", "text": "Screen pregnant persons with a urine culture.", "grade": "Grade B" },
+			{ "id": "others", "text": "Do not screen adults who are not pregnant.", "grade": "Grade D" },
+			{ "id": "timing", "text": "One midstream, clean-catch urine culture at the first prenatal visit or at 12 to 16 weeks, whichever comes first.", "grade": "Practice considerations" },
+			{ "id": "cutoff", "text": "Treatment generally follows more than 100,000 CFU/mL of a single uropathogen, or more than 10,000 CFU/mL of group B streptococcus.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-brca-2019",
+		"authority": "uspstf",
+		"title": "BRCA-Related Cancer: Risk Assessment, Genetic Counseling, and Genetic Testing",
+		"short": "USPSTF 2019",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/brca-related-cancer-risk-assessment-genetic-counseling-and-genetic-testing",
+		"published": "2019-08-20",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "An update is in progress.",
+		"recommendations": [
+			{ "id": "assess", "text": "Assess women with a personal or family history of breast, ovarian, tubal or peritoneal cancer, or an ancestry linked to BRCA1/2 mutations, with a brief familial risk tool. A positive result leads to genetic counselling and, if indicated after it, genetic testing.", "grade": "Grade B" },
+			{ "id": "others", "text": "No routine risk assessment, counselling or testing for women whose history or ancestry is not linked to harmful BRCA1/2 mutations.", "grade": "Grade D" },
+			{ "id": "tools", "text": "Tools include the Ontario Family History Assessment Tool, the Manchester Scoring System and Tyrer-Cuzick.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-breast-meds-2019",
+		"authority": "uspstf",
+		"title": "Breast Cancer: Medication Use to Reduce Risk",
+		"short": "USPSTF 2019",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/breast-cancer-medications-for-risk-reduction",
+		"published": "2019-09-03",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "An update is in progress.",
+		"recommendations": [
+			{ "id": "offer", "text": "Offer risk-reducing medicines (tamoxifen, raloxifene or an aromatase inhibitor) to women of 35 or older at increased risk of breast cancer and low risk of adverse effects.", "grade": "Grade B" },
+			{ "id": "others", "text": "No routine use in women who are not at increased risk.", "grade": "Grade D" },
+			{ "id": "risk", "text": "No single cut-off defines increased risk. Risk tools can be used, or combinations such as: 65 or older with one first-degree relative; 45 or older with more than one relative, or one diagnosed before 50; 40 or older with a relative with cancer in both breasts; atypical hyperplasia or lobular carcinoma in situ.", "grade": "Practice considerations" },
+			{ "id": "harms", "text": "Harms include blood clots and, with tamoxifen, endometrial cancer.", "grade": "Practice considerations" },
+			{ "id": "excluded", "text": "Does not apply to women with current or previous breast cancer or ductal carcinoma in situ.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-breast-screening-2024",
+		"authority": "uspstf",
+		"title": "Breast Cancer: Screening",
+		"short": "USPSTF 2024",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/breast-cancer-screening",
+		"published": "2024-04-30",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "screen", "text": "Mammography every two years for women of 40 to 74.", "grade": "Grade B" },
+			{ "id": "older", "text": "The evidence on screening at 75 or older is insufficient.", "grade": "I statement" },
+			{ "id": "dense", "text": "The evidence on extra ultrasound or MRI for women with dense breasts and a negative mammogram is insufficient.", "grade": "I statement" },
+			{ "id": "excluded", "text": "Does not apply to women with a BRCA mutation or another high-risk syndrome, chest radiation at a young age, or previous breast cancer or a high-risk lesion.", "grade": "Practice considerations" },
+			{ "id": "abnormal", "text": "An abnormal mammogram needs timely follow-up: more tests, and a biopsy when indicated.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-breastfeeding-2025",
+		"authority": "uspstf",
+		"title": "Breastfeeding: Primary Care Behavioral Counseling Interventions",
+		"short": "USPSTF 2025",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/breastfeeding-primary-care-interventions",
+		"published": "2025-04-11",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "counsel", "text": "Provide or refer for interventions that support breastfeeding, during pregnancy and after birth.", "grade": "Grade B" },
+			{ "id": "content", "text": "Interventions are behavioural counselling: education and support.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-cervical-2018",
+		"authority": "uspstf",
+		"title": "Cervical Cancer: Screening",
+		"short": "USPSTF 2018",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/cervical-cancer-screening",
+		"published": "2018-08-21",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "An update is in progress.",
+		"recommendations": [
+			{ "id": "young", "text": "From 21 to 29: cervical cytology every 3 years.", "grade": "Grade A" },
+			{ "id": "older", "text": "From 30 to 65: cytology every 3 years, a high-risk HPV test every 5 years, or both together every 5 years.", "grade": "Grade A" },
+			{ "id": "under21", "text": "Do not screen under 21.", "grade": "Grade D" },
+			{ "id": "hyst", "text": "Do not screen after a hysterectomy with removal of the cervix, without a history of a high-grade lesion or cervical cancer.", "grade": "Grade D" },
+			{ "id": "over65", "text": "Do not screen over 65 after adequate screening, when not otherwise at high risk.", "grade": "Grade D" },
+			{ "id": "adequate", "text": "Adequate screening: 3 negative cytologies or 2 negative combined tests in a row within 10 years, the latest within 5 years.", "grade": "Practice considerations" },
+			{ "id": "excluded", "text": "Does not apply with HIV, a weakened immune system, exposure to diethylstilbestrol before birth, or treatment of a high-grade lesion or cervical cancer.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-chlamydia-gonorrhoea-2021",
+		"authority": "uspstf",
+		"title": "Chlamydia and Gonorrhea: Screening",
+		"short": "USPSTF 2021",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/chlamydia-and-gonorrhea-screening",
+		"published": "2021-09-14",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "women", "text": "Screen sexually active women, pregnant persons included, for both infections: all of 24 or younger, and those of 25 or older at increased risk.", "grade": "Grade B" },
+			{ "id": "men", "text": "The evidence on screening men is insufficient.", "grade": "I statement" },
+			{ "id": "risk", "text": "Increased risk: new or several partners, a partner with other partners or an infection, inconsistent condom use outside a mutually monogamous relationship, a previous or current infection, sex for money or drugs, a history of incarceration.", "grade": "Practice considerations" },
+			{ "id": "test", "text": "Nucleic acid amplification tests find both infections in the same specimen. Screen again when risk is new or persists.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-colorectal-2021",
+		"authority": "uspstf",
+		"title": "Colorectal Cancer: Screening",
+		"short": "USPSTF 2021",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/colorectal-cancer-screening",
+		"published": "2021-05-18",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "main", "text": "Screen all adults of 50 to 75.", "grade": "Grade A" },
+			{ "id": "early", "text": "Screen adults of 45 to 49.", "grade": "Grade B" },
+			{ "id": "late", "text": "Offer screening selectively from 76 to 85, by health, earlier screening and preference.", "grade": "Grade C" },
+			{ "id": "tests", "text": "Choices: high-sensitivity stool blood test (HSgFOBT) or FIT every year; stool DNA-FIT every 1 to 3 years; CT colonography every 5 years; flexible sigmoidoscopy every 5 years, or every 10 years with FIT every year; colonoscopy every 10 years.", "grade": "Practice considerations" },
+			{ "id": "average", "text": "For average risk: no previous colorectal cancer or adenomatous polyps, no inflammatory bowel disease, no inherited syndrome such as Lynch or familial adenomatous polyposis.", "grade": "Practice considerations" },
+			{ "id": "abnormal", "text": "An abnormal result of any other test is followed by colonoscopy.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-caries-2021",
+		"authority": "uspstf",
+		"title": "Dental Caries in Children Younger Than 5 Years: Screening and Interventions",
+		"short": "USPSTF 2021",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/prevention-of-dental-caries-in-children-younger-than-age-5-years-screening-and-interventions1",
+		"published": "2021-12-07",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "oral", "text": "Prescribe oral fluoride from 6 months of age when the water supply lacks fluoride (under 0.6 ppm).", "grade": "Grade B" },
+			{ "id": "varnish", "text": "Apply fluoride varnish to the primary teeth of all infants and children, from their eruption.", "grade": "Grade B" },
+			{ "id": "screen", "text": "The evidence on routine screening for caries in primary care under 5 is insufficient.", "grade": "I statement" },
+			{ "id": "how", "text": "Varnish is typically 5% sodium fluoride, about every 6 months.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-depression-adults-2023",
+		"authority": "uspstf",
+		"title": "Depression and Suicide Risk in Adults: Screening",
+		"short": "USPSTF 2023",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/screening-depression-suicide-risk-adults",
+		"published": "2023-06-20",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "depression", "text": "Screen all adults for major depressive disorder, including pregnant and postpartum persons and those of 65 or older.", "grade": "Grade B" },
+			{ "id": "suicide", "text": "The evidence on screening adults for suicide risk is insufficient.", "grade": "I statement" },
+			{ "id": "tools", "text": "Tools include the PHQ, CES-D, the Geriatric Depression Scale and the Edinburgh scale. The best interval is not known.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "A positive screen needs an assessment that confirms the diagnosis, its severity and other conditions. Treatment is psychotherapy or medication.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-depression-children-2022",
+		"authority": "uspstf",
+		"title": "Depression and Suicide Risk in Children and Adolescents: Screening",
+		"short": "USPSTF 2022",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/screening-depression-suicide-risk-children-adolescents",
+		"published": "2022-10-11",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "teens", "text": "Screen adolescents of 12 to 18 for major depressive disorder.", "grade": "Grade B" },
+			{ "id": "younger", "text": "The evidence on screening children of 11 or younger is insufficient.", "grade": "I statement" },
+			{ "id": "suicide", "text": "The evidence on screening children and adolescents for suicide risk is insufficient.", "grade": "I statement" },
+			{ "id": "tools", "text": "Tools include the PHQ-9 for adolescents (PHQ-A) and the CES-D.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "A positive screen needs further questions or a diagnostic interview before treatment. Antidepressants carry a boxed warning of the FDA and need close monitoring.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-falls-2024",
+		"authority": "uspstf",
+		"title": "Falls Prevention in Community-Dwelling Older Adults: Interventions",
+		"short": "USPSTF 2024",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/falls-prevention-community-dwelling-older-adults-interventions",
+		"published": "2024-06-04",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "exercise", "text": "Exercise interventions for adults of 65 or older who live at home and are at increased risk of falls.", "grade": "Grade B" },
+			{ "id": "multi", "text": "Offer multifactorial interventions individually, by the person's circumstances.", "grade": "Grade C" },
+			{ "id": "risk", "text": "Increased risk: a history of falls, or problems with physical function or mobility.", "grade": "Practice considerations" },
+			{ "id": "kind", "text": "Effective exercise includes gait, balance and functional training, commonly 2 to 3 sessions a week for 12 months.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-folic-acid-2023",
+		"authority": "uspstf",
+		"title": "Folic Acid Supplementation to Prevent Neural Tube Defects",
+		"short": "USPSTF 2023",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication",
+		"published": "2023-08-01",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "take", "text": "A daily supplement with 0.4 to 0.8 mg of folic acid for all who plan to, or could, become pregnant.", "grade": "Grade A" },
+			{ "id": "when", "text": "From at least one month before conception through the first 2 to 3 months of pregnancy.", "grade": "Practice considerations" },
+			{ "id": "special", "text": "Does not apply after a pregnancy with a neural tube defect, or at very high risk (family history, medicines that block folate): they may need higher doses and should talk to their clinician.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-gestational-diabetes-2021",
+		"authority": "uspstf",
+		"title": "Gestational Diabetes: Screening",
+		"short": "USPSTF 2021",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/gestational-diabetes-screening",
+		"published": "2021-08-10",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "screen", "text": "Screen pregnant persons without symptoms at 24 weeks or later.", "grade": "Grade B" },
+			{ "id": "early", "text": "The evidence on screening before 24 weeks is insufficient.", "grade": "I statement" },
+			{ "id": "tests", "text": "Two steps (50 g glucose challenge, then a 100 g tolerance test), one step (75 g tolerance test), or fasting glucose. Once, usually before 28 weeks; those who enter care later, as soon as possible.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "First activity, diet, support from educators and glucose monitoring; medication and closer surveillance of the pregnancy may follow.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-diet-cvd-2020",
+		"authority": "uspstf",
+		"title": "Healthy Diet and Physical Activity for Cardiovascular Disease Prevention in Adults With Risk Factors",
+		"short": "USPSTF 2020",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/healthy-diet-and-physical-activity-counseling-adults-with-high-risk-of-cvd",
+		"published": "2020-11-24",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "A related update is in progress.",
+		"recommendations": [
+			{ "id": "counsel", "text": "Offer or refer adults with cardiovascular risk factors to behavioural counselling on a healthy diet and physical activity.", "grade": "Grade B" },
+			{ "id": "risk", "text": "Risk factors: hypertension or raised blood pressure, dyslipidaemia, metabolic syndrome, or a 10-year cardiovascular risk of 7.5% or more.", "grade": "Practice considerations" },
+			{ "id": "dose", "text": "Effective programmes had a median of 12 contacts, about 6 hours in all, over 6 to 18 months.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-weight-pregnancy-2021",
+		"authority": "uspstf",
+		"title": "Healthy Weight and Weight Gain in Pregnancy: Behavioral Counseling Interventions",
+		"short": "USPSTF 2021",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/healthy-weight-and-weight-gain-during-pregnancy-behavioral-counseling-interventions",
+		"published": "2021-05-25",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "counsel", "text": "Offer pregnant persons effective behavioural counselling for healthy weight gain and to prevent excess weight gain.", "grade": "Grade B" },
+			{ "id": "when", "text": "Counselling usually starts at the end of the first or the start of the second trimester, and ends before delivery.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-hepatitis-b-2020",
+		"authority": "uspstf",
+		"title": "Hepatitis B Virus Infection in Adolescents and Adults: Screening",
+		"short": "USPSTF 2020",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/hepatitis-b-virus-infection-screening",
+		"published": "2020-12-15",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "screen", "text": "Screen adolescents and adults at increased risk of infection.", "grade": "Grade B" },
+			{ "id": "risk", "text": "Increased risk: born in a country where 2% or more are infected; born in the United States, not vaccinated as an infant, with parents from a region of 8% or more; HIV; injection drug use; men who have sex with men; household, sex or needle-sharing contacts of an infected person.", "grade": "Practice considerations" },
+			{ "id": "test", "text": "Test for HBsAg, with a confirming test when it is reactive. Repeat now and then while risk continues in those without a full vaccine series.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-hepatitis-b-pregnancy-2019",
+		"authority": "uspstf",
+		"title": "Hepatitis B Virus Infection in Pregnant Women: Screening",
+		"short": "USPSTF 2019",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/hepatitis-b-virus-infection-in-pregnant-women-screening",
+		"published": "2019-07-23",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "screen", "text": "Test all pregnant women for hepatitis B at the first prenatal visit.", "grade": "Grade A" },
+			{ "id": "timing", "text": "HBsAg in every pregnancy, whatever earlier tests or vaccination. With unknown status, or new or continuing risk, test on admission for delivery.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "When positive: measure HBV DNA and refer to specialist care.", "grade": "Practice considerations" },
+			{ "id": "infant", "text": "The infant gets hepatitis B vaccine and immune globulin within 12 hours of birth, completes the vaccine series, and has blood tests at 9 to 12 months.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-hepatitis-c-2020",
+		"authority": "uspstf",
+		"title": "Hepatitis C Virus Infection in Adolescents and Adults: Screening",
+		"short": "USPSTF 2020",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/hepatitis-c-screening",
+		"published": "2020-03-02",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "screen", "text": "Screen adults of 18 to 79.", "grade": "Grade B" },
+			{ "id": "others", "text": "Consider screening people under 18 or over 79 at high risk.", "grade": "Practice considerations" },
+			{ "id": "test", "text": "Test for antibodies, then for HCV RNA by PCR when they are found. Once for most adults; periodically while risk continues.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "People with infection are evaluated and treated with direct-acting antivirals, for 8 to 12 weeks.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-obesity-children-2024",
+		"authority": "uspstf",
+		"title": "High Body Mass Index in Children and Adolescents: Interventions",
+		"short": "USPSTF 2024",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/obesity-in-children-and-adolescents-screening",
+		"published": "2024-06-18",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "intervene", "text": "Provide or refer children of 6 or older with a BMI at or above the 95th percentile for age and sex to comprehensive, intensive behavioural interventions.", "grade": "Grade B" },
+			{ "id": "dose", "text": "Effective interventions had 26 contact hours or more.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-hiv-screening-2019",
+		"authority": "uspstf",
+		"title": "Human Immunodeficiency Virus (HIV) Infection: Screening",
+		"short": "USPSTF 2019",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/human-immunodeficiency-virus-hiv-infection-screening",
+		"published": "2019-06-11",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "An update is in progress.",
+		"recommendations": [
+			{ "id": "general", "text": "Screen adolescents and adults of 15 to 65, and younger or older people at increased risk.", "grade": "Grade A" },
+			{ "id": "pregnant", "text": "Screen all pregnant persons, also those who come in labour with unknown status.", "grade": "Grade A" },
+			{ "id": "test", "text": "Antigen/antibody immunoassay, then a supplemental test when reactive; a test for HIV-1 nucleic acid when that is nonreactive or indeterminate, or when acute infection is suspected. Rapid tests in labour.", "grade": "Practice considerations" },
+			{ "id": "repeat", "text": "Repeat screening is reasonable at increased risk, and in the third trimester with risk or high local incidence.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "After a confirmed diagnosis: link to care and antiretroviral treatment.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-htn-2021",
+		"authority": "uspstf",
+		"title": "Hypertension in Adults: Screening",
+		"short": "USPSTF 2021",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/hypertension-in-adults-screening",
+		"published": "2021-04-27",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Reaffirms the recommendation of 2015. The page names no update in progress.",
+		"recommendations": [
+			{ "id": "screen", "text": "Screen adults 18 or older without known hypertension, by measuring blood pressure in the office.", "grade": "Grade A" },
+			{ "id": "interval", "text": "Every year from the age of 40 and for adults at increased risk (such as Black persons, persons with high-normal blood pressure, or persons who are overweight or obese). Every 3 to 5 years for adults of 18 to 39 who are not at increased risk and had a normal reading before.", "grade": "Practice considerations" },
+			{ "id": "confirm", "text": "Confirm the diagnosis with measurements outside the office before starting treatment: ambulatory monitoring, or monitoring at home.", "grade": "Grade A" }
+		]
+	},
+	{
+		"id": "uspstf-htn-pregnancy-2023",
+		"authority": "uspstf",
+		"title": "Hypertensive Disorders of Pregnancy: Screening",
+		"short": "USPSTF 2023",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/hypertensive-disorders-pregnancy-screening",
+		"published": "2023-09-19",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "screen", "text": "Screen for hypertensive disorders of pregnancy by measuring blood pressure throughout pregnancy.", "grade": "Grade B" },
+			{ "id": "how", "text": "Measure at every prenatal visit, with proper technique, a device validated for pregnancy and a cuff of the right size.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "A reading of 140 systolic or 90 diastolic or more, confirmed at least 4 hours later in a person without chronic hypertension, leads to further diagnostic evaluation, monitoring and management.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-ipv-2025",
+		"authority": "uspstf",
+		"title": "Intimate Partner Violence and Caregiver Abuse of Older or Vulnerable Adults: Screening",
+		"short": "USPSTF 2025",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/intimate-partner-violence-and-abuse-of-elderly-and-vulnerable-adults-screening",
+		"published": "2025-06-24",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "women", "text": "Screen women of reproductive age for intimate partner violence, also during and after pregnancy.", "grade": "Grade B" },
+			{ "id": "older", "text": "The evidence on screening older or vulnerable adults for abuse by caregivers is insufficient.", "grade": "I statement" },
+			{ "id": "tools", "text": "Brief questionnaires on current or recent abuse include HARK, HITS and WAST. The best interval is not known.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "After a positive screen: evaluate, then provide or refer to interventions with several components and ongoing support. Brief counselling alone generally showed no benefit.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-ltbi-2023",
+		"authority": "uspstf",
+		"title": "Latent Tuberculosis Infection in Adults: Screening",
+		"short": "USPSTF 2023",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/latent-tuberculosis-infection-screening",
+		"published": "2023-05-02",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "screen", "text": "Screen adults at increased risk of tuberculosis infection.", "grade": "Grade B" },
+			{ "id": "risk", "text": "Increased risk: born in, or former resident of, a country with much tuberculosis; lives or lived in a high-risk group setting, such as a homeless shelter or correctional facility.", "grade": "Practice considerations" },
+			{ "id": "test", "text": "Skin test or interferon-gamma release assay (IGRA). IGRA may be preferable after BCG vaccination, or when a return for reading is unlikely.", "grade": "Practice considerations" },
+			{ "id": "interval", "text": "No evidence on the best interval: from once at low continuing risk to every year with continued exposure.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "After a positive test: history, examination, chest radiograph and other tests to rule out active tuberculosis; treatment follows CDC.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-lung-2021",
+		"authority": "uspstf",
+		"title": "Lung Cancer: Screening",
+		"short": "USPSTF 2021",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/lung-cancer-screening",
+		"published": "2021-03-09",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "screen", "text": "Low-dose CT every year for adults of 50 to 80 with a smoking history of 20 pack-years who smoke or stopped within the past 15 years.", "grade": "Grade B" },
+			{ "id": "stop", "text": "Stop once a person has not smoked for 15 years, or has a health problem that limits life expectancy or the ability or willingness to have lung surgery.", "grade": "Grade B" },
+			{ "id": "nodules", "text": "Lung-RADS guides which findings are suspicious and how nodules are managed.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-ocular-2019",
+		"authority": "uspstf",
+		"title": "Ocular Prophylaxis for Gonococcal Ophthalmia Neonatorum: Preventive Medication",
+		"short": "USPSTF 2019",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/ocular-prophylaxis-for-gonococcal-ophthalmia-neonatorum-preventive-medication",
+		"published": "2019-01-29",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "give", "text": "Give all newborns a preventive medicine on the eyes against gonococcal ophthalmia neonatorum, whatever their gestational age.", "grade": "Grade A" },
+			{ "id": "drug", "text": "Erythromycin 0.5% eye ointment is the only drug approved by the FDA for this use.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-osteoporosis-2025",
+		"authority": "uspstf",
+		"title": "Osteoporosis to Prevent Fractures: Screening",
+		"short": "USPSTF 2025",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/osteoporosis-screening",
+		"published": "2025-01-14",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "women65", "text": "Screen women of 65 or older.", "grade": "Grade B" },
+			{ "id": "younger", "text": "Screen postmenopausal women under 65 who are at increased risk, estimated by a clinical risk tool.", "grade": "Grade B" },
+			{ "id": "men", "text": "The evidence on screening men is insufficient.", "grade": "I statement" },
+			{ "id": "test", "text": "Bone density by central DXA, with or without a fracture risk assessment. No interval is recommended.", "grade": "Practice considerations" },
+			{ "id": "risk", "text": "Risk factors: low body weight, a parent with a hip fracture, smoking, excess alcohol. With one or more, use a tool such as ORAI (9 or more), OST (under 2) or FRAX.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "Women found to have osteoporosis are evaluated further, counselled and offered treatment when appropriate.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-perinatal-depression-2019",
+		"authority": "uspstf",
+		"title": "Perinatal Depression: Preventive Interventions",
+		"short": "USPSTF 2019",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/perinatal-depression-preventive-interventions",
+		"published": "2019-02-12",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "An update is in progress.",
+		"recommendations": [
+			{ "id": "counsel", "text": "Provide or refer pregnant and postpartum persons at increased risk of perinatal depression to counselling.", "grade": "Grade B" },
+			{ "id": "risk", "text": "No accurate tool exists. Risk factors: history of depression, symptoms below the threshold, low income, adolescent or single parenthood, recent partner violence, raised anxiety, significant negative life events.", "grade": "Practice considerations" },
+			{ "id": "kind", "text": "Mainly cognitive behavioural therapy and interpersonal therapy. Most programmes began in the second trimester; the ideal time is not known.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-diabetes-2021",
+		"authority": "uspstf",
+		"title": "Prediabetes and Type 2 Diabetes: Screening",
+		"short": "USPSTF 2021",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes",
+		"published": "2021-08-24",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "screen", "text": "Screen adults of 35 to 70 with overweight or obesity, and offer or refer those with prediabetes to effective preventive interventions.", "grade": "Grade B" },
+			{ "id": "earlier", "text": "Consider earlier screening in groups with more diabetes, with a family history, previous gestational diabetes or polycystic ovary syndrome. For Asian American adults, from a BMI of 23.", "grade": "Practice considerations" },
+			{ "id": "cutoffs", "text": "Diabetes: fasting glucose of 126 mg/dL or more, HbA1c of 6.5% or more, or 2-hour glucose of 200 mg/dL or more. Prediabetes: 100 to 125 mg/dL, 5.7 to 6.4%, or 140 to 199 mg/dL.", "grade": "Practice considerations" },
+			{ "id": "interval", "text": "Every 3 years may be reasonable after a normal result.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "Confirm diabetes with a repeated test. For prediabetes, lifestyle programmes or metformin.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-prep-2023",
+		"authority": "uspstf",
+		"title": "Prevention of Acquisition of HIV: Preexposure Prophylaxis",
+		"short": "USPSTF 2023",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/prevention-of-human-immunodeficiency-virus-hiv-infection-pre-exposure-prophylaxis",
+		"published": "2023-08-22",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "prescribe", "text": "Prescribe preexposure prophylaxis (PrEP) to adolescents and adults at increased risk of HIV.", "grade": "Grade A" },
+			{ "id": "risk", "text": "Sex in the past 6 months with a partner with HIV, a bacterial STI in the past 6 months, or inconsistent condom use with a partner of unknown status; shared injection equipment or an injecting partner with HIV. Sex workers, transgender women and people who ask for PrEP are considered. Body weight of 35 kg or more.", "grade": "Practice considerations" },
+			{ "id": "before", "text": "Before starting: a negative antigen/antibody test, and an HIV-1 RNA test after recent oral prophylaxis (3 months) or cabotegravir (12 months). Also kidney function, hepatitis B, other STIs, pregnancy when relevant, and lipids for TAF/FTC.", "grade": "Practice considerations" },
+			{ "id": "drugs", "text": "Oral TDF/FTC, oral TAF/FTC (not for receptive vaginal sex), or injected cabotegravir.", "grade": "Practice considerations" },
+			{ "id": "follow", "text": "HIV test every 2 to 3 months, depending on the drug, with regular STI screening.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-rhd-2004",
+		"authority": "uspstf",
+		"title": "Rh(D) Incompatibility: Screening",
+		"short": "USPSTF 2004",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/rh-d-incompatibility-screening",
+		"published": "2004-02-15",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "The oldest document here; the page shows no update in progress.",
+		"recommendations": [
+			{ "id": "first", "text": "Rh(D) blood typing and antibody testing for all pregnant women at the first prenatal visit.", "grade": "Grade A" },
+			{ "id": "repeat", "text": "Repeat antibody testing at 24 to 28 weeks for unsensitised Rh(D)-negative women, unless the biological father is known to be Rh(D)-negative.", "grade": "Grade B" },
+			{ "id": "dose", "text": "A full dose (300 µg) of Rh(D) immunoglobulin after the repeated test at 24 to 28 weeks.", "grade": "Practice considerations" },
+			{ "id": "birth", "text": "When the infant is Rh(D)-positive or weakly positive, repeat the dose after birth, preferably within 72 hours.", "grade": "Practice considerations" },
+			{ "id": "events", "text": "After amniocentesis or abortion, a full dose, unless the father is known to be Rh(D)-negative; 50 µg is enough before 13 weeks.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-sti-counselling-2020",
+		"authority": "uspstf",
+		"title": "Sexually Transmitted Infections: Behavioral Counseling",
+		"short": "USPSTF 2020",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/sexually-transmitted-infections-behavioral-counseling",
+		"published": "2020-08-18",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "An update is in progress.",
+		"recommendations": [
+			{ "id": "counsel", "text": "Behavioural counselling for all sexually active adolescents, and for adults at increased risk.", "grade": "Grade B" },
+			{ "id": "risk", "text": "Adults at increased risk: an STI now or in the past year, inconsistent condom use, several partners or partners at high risk, or a group where STIs are common.", "grade": "Practice considerations" },
+			{ "id": "how", "text": "In person, by media or by referral. Group counselling and more than 120 minutes over several sessions had the strongest effects; sessions under 30 minutes may also work.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-skin-2018",
+		"authority": "uspstf",
+		"title": "Skin Cancer Prevention: Behavioral Counseling",
+		"short": "USPSTF 2018",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/skin-cancer-counseling",
+		"published": "2018-03-20",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "young", "text": "Counsel people of 6 months to 24 years with fair skin, and parents of young children, to minimise exposure to ultraviolet light.", "grade": "Grade B" },
+			{ "id": "adults", "text": "Offer this counselling selectively to adults over 24 with fair skin.", "grade": "Grade C" },
+			{ "id": "self", "text": "The evidence on counselling adults about examining their own skin is insufficient.", "grade": "I statement" },
+			{ "id": "fair", "text": "Fair skin: ivory or pale skin, light hair and eyes, freckles, or skin that burns easily.", "grade": "Practice considerations" },
+			{ "id": "advice", "text": "Sunscreen of SPF 15 or higher, hats, sunglasses, protective clothing, shade from 10 am to 4 pm, no indoor tanning.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-statin-2022",
+		"authority": "uspstf",
+		"title": "Statin Use for the Primary Prevention of Cardiovascular Disease in Adults",
+		"short": "USPSTF 2022",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/statin-use-in-adults-preventive-medication",
+		"published": "2022-08-23",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "prescribe", "text": "Prescribe a statin to adults of 40 to 75 with one or more risk factors and a 10-year cardiovascular risk of 10% or more.", "grade": "Grade B" },
+			{ "id": "offer", "text": "Offer a statin selectively when the 10-year risk is 7.5% to under 10%.", "grade": "Grade C" },
+			{ "id": "older", "text": "The evidence on starting a statin at 76 or older is insufficient.", "grade": "I statement" },
+			{ "id": "factors", "text": "Risk factors: dyslipidaemia, diabetes, hypertension or smoking. Risk is estimated with the ACC/AHA Pooled Cohort Equations, which may overestimate it.", "grade": "Practice considerations" },
+			{ "id": "dose", "text": "Moderate intensity seems reasonable for most people.", "grade": "Practice considerations" },
+			{ "id": "excluded", "text": "Does not apply with known cardiovascular disease, LDL cholesterol above 190 mg/dL (4.92 mmol/L) or familial hypercholesterolaemia.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-syphilis-pregnancy-2025",
+		"authority": "uspstf",
+		"title": "Syphilis Infection During Pregnancy: Screening",
+		"short": "USPSTF 2025",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/syphilis-infection-in-pregnancy-screening",
+		"published": "2025-05-13",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "screen", "text": "Screen all pregnant women early for syphilis; if that was missed, at the first opportunity.", "grade": "Grade A" },
+			{ "id": "test", "text": "Traditional order: nontreponemal test, then treponemal test. Reverse order: treponemal test, then nontreponemal test.", "grade": "Practice considerations" },
+			{ "id": "late", "text": "Screening can still happen on admission for delivery. The evidence on repeated screening is limited; other bodies, such as CDC and ACOG, recommend it.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "Penicillin G by injection is the only treatment with documented efficacy in pregnancy; with an allergy, desensitise first. Ultrasound of the fetus when found in the second half of pregnancy.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-syphilis-2022",
+		"authority": "uspstf",
+		"title": "Syphilis Infection in Nonpregnant Adolescents and Adults: Screening",
+		"short": "USPSTF 2022",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/syphilis-infection-nonpregnant-adults-adolescents-screening",
+		"published": "2022-09-27",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "screen", "text": "Screen adolescents and adults at increased risk of infection.", "grade": "Grade A" },
+			{ "id": "risk", "text": "Higher risk: men who have sex with men, people with HIV or another STI, people who use illicit drugs, and people with a history of incarceration, sex work or military service. Local prevalence also counts.", "grade": "Practice considerations" },
+			{ "id": "test", "text": "Traditional order: VDRL or RPR, then a treponemal test such as TP-PA. Reverse order: automated treponemal test, then a nontreponemal test.", "grade": "Practice considerations" },
+			{ "id": "interval", "text": "The best interval is not established. Men who have sex with men and people with HIV may benefit from a test at least every year, or every 3 to 6 months at high risk.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "After confirmation: penicillin G by injection, by stage, following CDC.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-tobacco-adults-2021",
+		"authority": "uspstf",
+		"title": "Tobacco Smoking Cessation in Adults, Including Pregnant Persons: Interventions",
+		"short": "USPSTF 2021",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/tobacco-use-in-adults-and-pregnant-women-counseling-and-interventions",
+		"published": "2021-01-19",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "An update is in progress.",
+		"recommendations": [
+			{ "id": "adults", "text": "Ask all adults about tobacco, advise them to stop, and provide behavioural interventions and medicines approved by the FDA to those who use it.", "grade": "Grade A" },
+			{ "id": "pregnant", "text": "Ask all pregnant persons, advise them to stop, and provide behavioural interventions.", "grade": "Grade A" },
+			{ "id": "pregnant-drugs", "text": "The evidence on medicines to stop smoking in pregnancy is insufficient.", "grade": "I statement" },
+			{ "id": "ecig", "text": "The evidence on e-cigarettes for stopping is insufficient: direct people to methods that are proven.", "grade": "I statement" },
+			{ "id": "how", "text": "Medicines: nicotine replacement, bupropion or varenicline. With counselling: 4 sessions or more, 90 to 300 minutes in all.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-tobacco-youth-2020",
+		"authority": "uspstf",
+		"title": "Tobacco Use in Children and Adolescents: Primary Care Interventions",
+		"short": "USPSTF 2020",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/tobacco-and-nicotine-use-prevention-in-children-and-adolescents-primary-care-interventions",
+		"published": "2020-04-28",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "An update is in progress.",
+		"recommendations": [
+			{ "id": "prevent", "text": "Provide education or brief counselling to prevent children and adolescents from starting tobacco.", "grade": "Grade B" },
+			{ "id": "stop", "text": "The evidence on helping those who already use tobacco to stop, in primary care, is insufficient. No medicine is approved by the FDA at this age.", "grade": "I statement" },
+			{ "id": "how", "text": "Face to face, by telephone, by computer or in print.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-alcohol-2018",
+		"authority": "uspstf",
+		"title": "Unhealthy Alcohol Use in Adolescents and Adults: Screening and Behavioral Counseling",
+		"short": "USPSTF 2018",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/unhealthy-alcohol-use-in-adolescents-and-adults-screening-and-behavioral-counseling-interventions",
+		"published": "2018-11-13",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "An update is in progress.",
+		"recommendations": [
+			{ "id": "adults", "text": "Screen adults of 18 or older, pregnant women included, and offer brief behavioural counselling to those with risky or hazardous drinking.", "grade": "Grade B" },
+			{ "id": "teens", "text": "The evidence on screening adolescents of 12 to 17 is insufficient.", "grade": "I statement" },
+			{ "id": "tools", "text": "AUDIT-C or the Single Alcohol Screening Question first; then a longer assessment such as AUDIT. The best interval is not known.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-drugs-2020",
+		"authority": "uspstf",
+		"title": "Unhealthy Drug Use: Screening",
+		"short": "USPSTF 2020",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/drug-use-illicit-screening",
+		"published": "2020-06-09",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "adults", "text": "Screen adults by asking about unhealthy drug use, when accurate diagnosis, effective treatment and appropriate care can be offered or referred to.", "grade": "Grade B" },
+			{ "id": "teens", "text": "The evidence on screening adolescents is insufficient.", "grade": "I statement" },
+			{ "id": "tools", "text": "Questions, not tests of urine or blood: NIDA Quick Screen, ASSIST, TAPS. The best interval is not known.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "Tools do not diagnose: offer or refer for a diagnostic assessment. Care may include tests for blood-borne infections, and assessment of alcohol, tobacco, mental health and pain.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-vision-2017",
+		"authority": "uspstf",
+		"title": "Vision in Children Ages 6 Months to 5 Years: Screening",
+		"short": "USPSTF 2017",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/vision-in-children-ages-6-months-to-5-years-screening",
+		"published": "2017-09-05",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "An update is in progress.",
+		"recommendations": [
+			{ "id": "older", "text": "Screen all children of 3 to 5 at least once for amblyopia or its risk factors.", "grade": "Grade B" },
+			{ "id": "younger", "text": "The evidence on screening children under 3 is insufficient.", "grade": "I statement" },
+			{ "id": "tests", "text": "Red reflex, cover-uncover and corneal light reflex tests, visual acuity charts, photoscreeners and autorefractors, stereoacuity tests.", "grade": "Practice considerations" },
+			{ "id": "positive", "text": "After a positive screen: a complete eye examination, then treatment.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "uspstf-obesity-adults-2018",
+		"authority": "uspstf",
+		"title": "Weight Loss to Prevent Obesity-Related Morbidity and Mortality in Adults: Behavioral Interventions",
+		"short": "USPSTF 2018",
+		"url": "https://uspstf.ahrq.gov/uspstf/recommendation/obesity-in-adults-interventions",
+		"published": "2018-09-18",
+		"license": "uspstf",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "An update is in progress.",
+		"recommendations": [
+			{ "id": "offer", "text": "Offer or refer adults with a BMI of 30 or more to intensive behavioural interventions with several components.", "grade": "Grade B" },
+			{ "id": "how", "text": "Diet and activity together, aiming at a loss of 5% or more. Most programmes lasted 1 to 2 years, with 12 sessions or more in the first.", "grade": "Practice considerations" }
+		]
+	},
+	{
+		"id": "cdc-npep-2025",
+		"authority": "cdc",
+		"title": "Antiretroviral Postexposure Prophylaxis After Sexual, Injection Drug Use, or Other Nonoccupational Exposure to HIV",
+		"short": "CDC 2025",
+		"url": "https://www.cdc.gov/mmwr/volumes/74/rr/rr7401a1.htm",
+		"published": "2025-05-08",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "when", "text": "Recommended within 72 hours of an exposure with substantial risk, when the source has HIV without lasting viral suppression.", "grade": "Recommendation" },
+			{ "id": "case", "text": "Decide case by case when the status of the source is not known. Do not wait for it to be found out.", "grade": "Recommendation" },
+			{ "id": "not", "text": "Not recommended when the exposure poses no substantial risk.", "grade": "Recommendation" },
+			{ "id": "start", "text": "Start as soon as possible, best within 24 hours. Do not wait for results. Test first with an antigen/antibody test, and a nucleic acid test after long-acting injected antiretrovirals.", "grade": "Recommendation" },
+			{ "id": "drugs", "text": "28 days of bictegravir/emtricitabine/tenofovir alafenamide, or dolutegravir with tenofovir and emtricitabine or lamivudine.", "grade": "Preferred regimens" },
+			{ "id": "follow", "text": "Contact within 24 hours. Antigen/antibody and nucleic acid tests at 4 to 6 weeks and at 12 weeks.", "grade": "Follow-up" },
+			{ "id": "prep", "text": "Offer PrEP to people with continuing risk.", "grade": "Recommendation" }
+		]
+	},
+	{
+		"id": "cdc-strep-2025",
+		"authority": "cdc",
+		"title": "Clinical Guidance for Group A Streptococcal Pharyngitis",
+		"short": "CDC 2025",
+		"url": "https://cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html",
+		"published": "2025-11-18",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "viral", "text": "With clear viral symptoms no test is needed.", "grade": "Diagnosis" },
+			{ "id": "test", "text": "Otherwise use a rapid antigen test or a throat culture. Symptoms alone cannot tell.", "grade": "Diagnosis" },
+			{ "id": "culture", "text": "After a negative rapid test, take a culture in children over 3. It is not routine in adults or children under 3.", "grade": "Diagnosis" },
+			{ "id": "drugs", "text": "For 10 days. Penicillin V: children 250 mg two or three times a day, adolescents and adults 250 mg four times or 500 mg twice a day. Or amoxicillin 50 mg/kg once a day, at most 1 g. Or one injection of benzathine penicillin G: 600,000 units under 27 kg, 1,200,000 from 27 kg.", "grade": "Treatment" },
+			{ "id": "allergy", "text": "Cephalexin or cefadroxil (not after an immediate reaction), clindamycin or clarithromycin for 10 days, or azithromycin for 5 days. Resistance to the last three varies.", "grade": "Treatment with penicillin allergy" }
+		]
+	},
+	{
+		"id": "cdc-tetanus-2026",
+		"authority": "cdc",
+		"title": "Clinical Guidance for Wound Management to Prevent Tetanus",
+		"short": "CDC 2026",
+		"url": "https://cdc.gov/tetanus/hcp/clinical-guidance/index.html",
+		"published": "2026-09-08",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "unknown", "text": "Vaccine for any wound, and tetanus immune globulin for dirty or major wounds.", "grade": "Unknown or incomplete vaccination" },
+			{ "id": "dirty", "text": "Vaccine when the last dose was 5 years ago or more. Immune globulin only with HIV or severe immunodeficiency.", "grade": "Complete vaccination, dirty or major wound" },
+			{ "id": "clean", "text": "Vaccine when the last dose was 10 years ago or more. Never immune globulin.", "grade": "Complete vaccination, clean and minor wound" },
+			{ "id": "tig", "text": "Tetanus immune globulin: 250 international units into a muscle.", "grade": "Dose" }
+		]
+	},
+	{
+		"id": "cdc-opioids-2022",
+		"authority": "cdc",
+		"title": "Clinical Practice Guideline for Prescribing Opioids for Pain",
+		"short": "CDC 2022",
+		"url": "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm",
+		"published": "2022-11-04",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "1", "text": "For acute pain, make the most of treatments without opioids; discuss benefits and risks before any opioid.", "grade": "Category B, evidence type 3" },
+			{ "id": "2", "text": "For subacute and chronic pain, treatments without opioids are preferred. Start opioids only when expected benefits outweigh risks, with goals and a plan to stop.", "grade": "Category A, evidence type 2" },
+			{ "id": "3", "text": "Start with immediate-release opioids, not extended-release or long-acting ones.", "grade": "Recommendation 3" },
+			{ "id": "4", "text": "Use the lowest effective dose; avoid raising it to where benefit no longer grows.", "grade": "Recommendation 4" },
+			{ "id": "5", "text": "For people already on opioids, weigh benefits and risks. Taper gradually when risks outweigh benefits; do not stop abruptly.", "grade": "Recommendation 5" },
+			{ "id": "6", "text": "For acute pain, prescribe no more than the expected duration of pain needs.", "grade": "Recommendation 6" },
+			{ "id": "7", "text": "Review benefits and risks within 1 to 4 weeks of starting or raising the dose, then regularly.", "grade": "Recommendation 7" },
+			{ "id": "8", "text": "Assess the risk of harm before and during treatment, and reduce it, for example by offering naloxone.", "grade": "Recommendation 8" },
+			{ "id": "9", "text": "Check the data of the state prescription monitoring programme.", "grade": "Recommendation 9" },
+			{ "id": "10", "text": "Consider toxicology tests for subacute or chronic pain.", "grade": "Recommendation 10" },
+			{ "id": "11", "text": "Take particular care when combining opioids with benzodiazepines or other depressants of the nervous system.", "grade": "Recommendation 11" },
+			{ "id": "12", "text": "Offer or arrange evidence-based treatment for opioid use disorder. Detoxification alone is not recommended.", "grade": "Recommendation 12" }
+		]
+	},
+	{
+		"id": "cdc-doxypep-2024",
+		"authority": "cdc",
+		"title": "Doxy PEP for Bacterial STI Prevention",
+		"short": "CDC 2024",
+		"url": "https://cdc.gov/sti/hcp/doxy-pep/index.html",
+		"published": "2024-06-06",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "who", "text": "Counsel men who have sex with men and transgender women with gonorrhoea, chlamydia or syphilis in the past 12 months on doxycycline after sex, and offer it.", "grade": "Recommendation" },
+			{ "id": "others", "text": "It may be discussed with others at increased risk, although the studies did not assess them.", "grade": "Practice considerations" },
+			{ "id": "dose", "text": "Doxycycline 200 mg as soon as possible within 72 hours after oral, vaginal or anal sex; at most 200 mg in 24 hours.", "grade": "Recommendation" },
+			{ "id": "follow", "text": "Every 3 to 6 months: STI and HIV tests, side effects, and whether it is still needed.", "grade": "Follow-up" }
+		]
+	},
+	{
+		"id": "cdc-outpatient-2024",
+		"authority": "cdc",
+		"title": "Outpatient Clinical Care for Adults (antibiotic use)",
+		"short": "CDC 2024",
+		"url": "https://cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html",
+		"published": "2024-04-16",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "CDC draws here on guidelines of IDSA and other societies.",
+		"recommendations": [
+			{ "id": "sinus", "text": "Bacterial when severe for more than 3 to 4 days (fever of 39 °C or more with purulent discharge or facial pain), when it lasts over 10 days without improvement, or when it worsens after improving at first. No routine radiographs.", "grade": "Acute rhinosinusitis, diagnosis" },
+			{ "id": "sinus-treat", "text": "Watchful waiting for uncomplicated cases with reliable follow-up. First antibiotic: amoxicillin or amoxicillin/clavulanate. No macrolides. With penicillin allergy: doxycycline, levofloxacin or moxifloxacin.", "grade": "Acute rhinosinusitis, management" },
+			{ "id": "bronchitis", "text": "Rule out pneumonia: heart rate of 100 or more, breathing rate of 24 or more, 38 °C or more, or signs in the lungs. Coloured sputum does not mean a bacterial infection.", "grade": "Acute uncomplicated bronchitis, diagnosis" },
+			{ "id": "bronchitis-treat", "text": "No routine antibiotics, however long the cough. Medicines for symptoms, with limited evidence.", "grade": "Acute uncomplicated bronchitis, management" },
+			{ "id": "cystitis", "text": "Painful, frequent and urgent urination. Nitrites and leukocyte esterase are the most accurate signs in urine.", "grade": "Acute uncomplicated cystitis, diagnosis" },
+			{ "id": "cystitis-treat", "text": "Healthy women before menopause, not pregnant: nitrofurantoin, trimethoprim/sulfamethoxazole (local resistance under 20%) or fosfomycin. Fluoroquinolones only when the others do not fit.", "grade": "Acute uncomplicated cystitis, management" }
+		]
+	},
+	{
+		"id": "cdc-rabies-2026",
+		"authority": "cdc",
+		"title": "Rabies Post-exposure Prophylaxis Guidance",
+		"short": "CDC 2026",
+		"url": "https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html",
+		"published": "2026-11-30",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "wound", "text": "Clean all wounds at once and thoroughly with soap and water, and irrigate with povidone-iodine or similar when available.", "grade": "Wound care" },
+			{ "id": "hrig", "text": "Rabies immune globulin once, 20 IU/kg: all of it around the wounds if possible, the rest into a muscle away from the vaccine. If missed on day 0, up to day 7.", "grade": "Not vaccinated before" },
+			{ "id": "vaccine", "text": "Vaccine, 1 mL into the deltoid (outer thigh for children, never the buttock) on days 0, 3, 7 and 14.", "grade": "Not vaccinated before" },
+			{ "id": "immune", "text": "A fifth dose on day 28.", "grade": "Weak immunity" },
+			{ "id": "before", "text": "No immune globulin. Vaccine on days 0 and 3.", "grade": "Vaccinated before" },
+			{ "id": "late", "text": "Treat however long after the exposure, as long as there are no signs of rabies.", "grade": "Timing" }
+		]
+	},
+	{
+		"id": "cdc-bv-2021",
+		"authority": "cdc",
+		"title": "STI Treatment Guidelines: Bacterial Vaginosis",
+		"short": "CDC 2021",
+		"url": "https://www.cdc.gov/std/treatment-guidelines/bv.htm",
+		"published": "2021-07-23",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "diagnosis", "text": "Amsel criteria, three of four: thin homogeneous discharge, clue cells, vaginal pH over 4.5, positive whiff test. Amplification tests only for women with symptoms.", "grade": "Diagnosis" },
+			{ "id": "treat", "text": "Treat women with symptoms, pregnant women included.", "grade": "Treatment" },
+			{ "id": "regimen", "text": "Metronidazole 500 mg by mouth twice a day for 7 days; or metronidazole gel 0.75%, one applicator once a day for 5 days; or clindamycin cream 2%, one applicator at bedtime for 7 days.", "grade": "Recommended regimens" },
+			{ "id": "alternative", "text": "Clindamycin 300 mg by mouth twice a day for 7 days; clindamycin ovules 100 mg at bedtime for 3 days; secnidazole 2 g once; tinidazole 2 g a day for 2 days or 1 g a day for 5 days.", "grade": "Alternative regimens" },
+			{ "id": "pregnancy", "text": "Metronidazole by mouth is acceptable in pregnancy. Avoid tinidazole. No routine screening without symptoms.", "grade": "Special considerations" },
+			{ "id": "follow", "text": "No visit when symptoms go. No routine treatment of partners. The same course can be repeated at a first recurrence.", "grade": "Follow-up" }
+		]
+	},
+	{
+		"id": "cdc-chlamydia-2021",
+		"authority": "cdc",
+		"title": "STI Treatment Guidelines: Chlamydial Infections",
+		"short": "CDC 2021",
+		"url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
+		"published": "2021-07-23",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "regimen", "text": "Doxycycline 100 mg by mouth twice a day for 7 days.", "grade": "Recommended regimen" },
+			{ "id": "alternative", "text": "Azithromycin 1 g by mouth once, or levofloxacin 500 mg by mouth once a day for 7 days.", "grade": "Alternative regimens" },
+			{ "id": "pregnancy", "text": "Azithromycin 1 g by mouth once. Alternative: amoxicillin 500 mg three times a day for 7 days. Doxycycline is contraindicated in the second and third trimesters.", "grade": "Recommended regimen in pregnancy" },
+			{ "id": "partners", "text": "Partners of the 60 days before symptoms or diagnosis are evaluated, tested and presumptively treated; the latest partner also when longer ago. No sex for 7 days after a single dose or until a 7-day course ends, symptoms are gone and partners are treated.", "grade": "Management of partners" },
+			{ "id": "cure", "text": "Test of cure about 4 weeks after treatment in pregnancy only, unless adherence is in doubt, symptoms persist or reinfection is suspected.", "grade": "Follow-up" },
+			{ "id": "retest", "text": "Test everyone again about 3 months after treatment, or at the next visit within 12 months.", "grade": "Follow-up" }
+		]
+	},
+	{
+		"id": "cdc-herpes-2021",
+		"authority": "cdc",
+		"title": "STI Treatment Guidelines: Genital Herpes",
+		"short": "CDC 2021",
+		"url": "https://www.cdc.gov/std/treatment-guidelines/herpes.htm",
+		"published": "2021-07-23",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "first", "text": "Treat everyone, for 7 to 10 days: aciclovir 400 mg three times a day, famciclovir 250 mg three times a day, or valaciclovir 1 g twice a day.", "grade": "First episode" },
+			{ "id": "suppress", "text": "Aciclovir 400 mg twice a day, valaciclovir 500 mg or 1 g once a day, or famciclovir 250 mg twice a day.", "grade": "Suppressive treatment of recurrent HSV-2" },
+			{ "id": "episodic", "text": "Start within one day of the first sores or at the warning signs. For example aciclovir 800 mg twice a day for 5 days, or valaciclovir 500 mg twice a day for 3 days.", "grade": "Episodic treatment of recurrent HSV-2" },
+			{ "id": "severe", "text": "Aciclovir 5 to 10 mg/kg IV every 8 hours for illness that needs hospital care or involves the nervous system. Adjust to kidney function.", "grade": "Severe disease" },
+			{ "id": "pregnancy", "text": "Suppression from 36 weeks: aciclovir 400 mg three times a day or valaciclovir 500 mg twice a day. Caesarean delivery when there are sores at the onset of labour.", "grade": "Pregnancy" }
+		]
+	},
+	{
+		"id": "cdc-gonorrhoea-2021",
+		"authority": "cdc",
+		"title": "STI Treatment Guidelines: Gonococcal Infections Among Adolescents and Adults",
+		"short": "CDC 2021",
+		"url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm",
+		"published": "2021-07-23",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "regimen", "text": "Uncomplicated infection of the cervix, urethra, rectum or throat: ceftriaxone 500 mg into a muscle, once; 1 g from a body weight of 150 kg.", "grade": "Recommended regimen" },
+			{ "id": "chlamydia", "text": "When chlamydia has not been excluded, add doxycycline 100 mg by mouth twice a day for 7 days.", "grade": "Recommended regimen" },
+			{ "id": "allergy", "text": "With a cephalosporin allergy, for urogenital and rectal infection: gentamicin 240 mg into a muscle and azithromycin 2 g by mouth, once each. No reliable alternative exists for the throat: consult a specialist.", "grade": "Alternative regimen" },
+			{ "id": "cure", "text": "Test of cure 7 to 14 days after treatment for infection of the throat; not needed for urogenital or rectal infection.", "grade": "Follow-up" },
+			{ "id": "retest", "text": "Test again 3 months after treatment, or at the next visit within 12 months.", "grade": "Follow-up" },
+			{ "id": "partners", "text": "Evaluate and presumptively treat partners of the past 60 days, or the latest partner when longer ago.", "grade": "Management of partners" },
+			{ "id": "failure", "text": "Suspect it when symptoms persist 3 to 5 days after treatment, or a test of cure is positive, without new sexual contact. Culture and susceptibility tests; report within 24 hours.", "grade": "Suspected treatment failure" }
+		]
+	},
+	{
+		"id": "cdc-syphilis-latent-2021",
+		"authority": "cdc",
+		"title": "STI Treatment Guidelines: Latent Syphilis",
+		"short": "CDC 2021",
+		"url": "https://www.cdc.gov/std/treatment-guidelines/latent-syphilis.htm",
+		"published": "2021-07-23",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "early", "text": "Early latent (caught within the past year): benzathine penicillin G 2.4 million units into a muscle, once.", "grade": "Recommended regimen" },
+			{ "id": "late", "text": "Late latent or unknown duration: 7.2 million units in all, as 3 doses of 2.4 million units one week apart.", "grade": "Recommended regimen" },
+			{ "id": "allergy", "text": "Late latent with penicillin allergy, not pregnant: doxycycline 100 mg twice a day or tetracycline 500 mg four times a day for 28 days. Pregnant: desensitise and give penicillin.", "grade": "Alternative regimens" },
+			{ "id": "follow", "text": "Nontreponemal titres at 6, 12 and 24 months. A lasting fourfold rise means reinfection or failure: treat again.", "grade": "Follow-up" }
+		]
+	},
+	{
+		"id": "cdc-pid-2021",
+		"authority": "cdc",
+		"title": "STI Treatment Guidelines: Pelvic Inflammatory Disease",
+		"short": "CDC 2021",
+		"url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm",
+		"published": "2021-07-23",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "diagnosis", "text": "Treat presumptively sexually active young women, and others at risk of STIs, with pelvic or lower abdominal pain without another cause and tenderness of the cervix on motion, the uterus or the adnexa.", "grade": "Diagnosis" },
+			{ "id": "hospital", "text": "A surgical emergency cannot be excluded, tubo-ovarian abscess, pregnancy, severe illness, vomiting, fever above 38.5 °C, oral treatment not possible or not working.", "grade": "Hospital admission" },
+			{ "id": "parenteral", "text": "Ceftriaxone 1 g IV every 24 hours, with doxycycline 100 mg and metronidazole 500 mg every 12 hours; or cefotetan 2 g IV every 12 hours, or cefoxitin 2 g IV every 6 hours, with doxycycline.", "grade": "Recommended regimens" },
+			{ "id": "oral", "text": "Ceftriaxone 500 mg into a muscle once, with doxycycline 100 mg and metronidazole 500 mg by mouth twice a day for 14 days. Cefoxitin 2 g with probenecid 1 g can replace ceftriaxone.", "grade": "Recommended regimens" },
+			{ "id": "reassess", "text": "Improvement is expected within 3 days. Without it after 72 hours: reassess, change to IV treatment, consider admission and more tests.", "grade": "Follow-up" },
+			{ "id": "partners", "text": "Evaluate, test and presumptively treat partners of the 60 days before symptoms, for chlamydia and gonorrhoea.", "grade": "Management of partners" }
+		]
+	},
+	{
+		"id": "cdc-syphilis-primary-2021",
+		"authority": "cdc",
+		"title": "STI Treatment Guidelines: Primary and Secondary Syphilis",
+		"short": "CDC 2021",
+		"url": "https://www.cdc.gov/std/treatment-guidelines/p-and-s-syphilis.htm",
+		"published": "2021-07-23",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "regimen", "text": "Benzathine penicillin G 2.4 million units into a muscle, once.", "grade": "Recommended regimen" },
+			{ "id": "allergy", "text": "Penicillin allergy, not pregnant: doxycycline 100 mg twice a day, or tetracycline 500 mg four times a day, for 14 days. Pregnant, or follow-up not certain: desensitise and give penicillin.", "grade": "Alternative regimens" },
+			{ "id": "follow", "text": "Clinical and blood test evaluation at 6 and 12 months. The nontreponemal titre should fall at least fourfold. Symptoms that persist or return, or a fourfold rise for over 2 weeks, suggest reinfection or failure.", "grade": "Follow-up" },
+			{ "id": "hiv", "text": "Test everyone for HIV at diagnosis; offer PrEP when negative.", "grade": "Other considerations" },
+			{ "id": "csf", "text": "Examine cerebrospinal fluid with neurological or eye signs; not as a routine.", "grade": "Other considerations" }
+		]
+	},
+	{
+		"id": "cdc-trichomoniasis-2021",
+		"authority": "cdc",
+		"title": "STI Treatment Guidelines: Trichomoniasis",
+		"short": "CDC 2021",
+		"url": "https://www.cdc.gov/std/treatment-guidelines/trichomoniasis.htm",
+		"published": "2021-07-23",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "women", "text": "Metronidazole 500 mg by mouth twice a day for 7 days.", "grade": "Recommended regimen for women" },
+			{ "id": "men", "text": "Metronidazole 2 g by mouth, once.", "grade": "Recommended regimen for men" },
+			{ "id": "alternative", "text": "Tinidazole 2 g by mouth, once, for women and men.", "grade": "Alternative regimen" },
+			{ "id": "partners", "text": "Presumptive treatment of current partners; no sex until all are treated and without symptoms.", "grade": "Management of partners" },
+			{ "id": "retest", "text": "Test sexually active women again about 3 months after treatment. Too little is known to support this for men.", "grade": "Follow-up" },
+			{ "id": "persistent", "text": "After new exposure: women repeat the 7-day course, men the single dose. Without it: women take metronidazole or tinidazole 2 g a day for 7 days, men metronidazole 500 mg twice a day for 7 days. After that, resistance tests by CDC.", "grade": "Persistent or recurrent infection" }
+		]
+	},
+	{
+		"id": "cdc-urethritis-2021",
+		"authority": "cdc",
+		"title": "STI Treatment Guidelines: Urethritis and Cervicitis",
+		"short": "CDC 2021",
+		"url": "https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm",
+		"published": "2021-07-23",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "diagnosis", "text": "Objective signs: discharge, white cells on a stain of the secretion, positive leukocyte esterase in first urine, or 10 or more white cells per field in its sediment. Test for chlamydia and gonorrhoea.", "grade": "Diagnosis of urethritis" },
+			{ "id": "empiric", "text": "Without tests at the visit, treat for both gonorrhoea and chlamydia.", "grade": "Treatment" },
+			{ "id": "ngu", "text": "Doxycycline 100 mg twice a day for 7 days. Alternatives: azithromycin 1 g once, or 500 mg and then 250 mg a day for 4 days.", "grade": "Nongonococcal urethritis" },
+			{ "id": "persistent", "text": "Confirm inflammation, adherence and new exposure. Test for Trichomonas vaginalis where it is common (metronidazole or tinidazole 2 g once), and for Mycoplasma genitalium: doxycycline for 7 days, then moxifloxacin 400 mg a day for 7 days, or by resistance.", "grade": "Persistent or recurrent urethritis" },
+			{ "id": "refer", "text": "Refer to infectious diseases or urology when symptoms persist.", "grade": "Persistent or recurrent urethritis" },
+			{ "id": "cervicitis", "text": "Doxycycline 100 mg twice a day for 7 days; alternative azithromycin 1 g once. Consider treating gonorrhoea too when at risk.", "grade": "Cervicitis" },
+			{ "id": "follow", "text": "Partners of the past 60 days are evaluated and treated. Test again after 3 months when chlamydia, gonorrhoea or trichomonas was found. HIV and syphilis tests.", "grade": "Follow-up" }
+		]
+	},
+	{
+		"id": "cdc-candidiasis-2021",
+		"authority": "cdc",
+		"title": "STI Treatment Guidelines: Vulvovaginal Candidiasis",
+		"short": "CDC 2021",
+		"url": "https://www.cdc.gov/std/treatment-guidelines/candidiasis.htm",
+		"published": "2021-07-23",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "kinds", "text": "Uncomplicated: sporadic, mild to moderate, likely Candida albicans, normal immunity. Complicated: recurrent, severe, another species, diabetes, or weak immunity.", "grade": "Classification" },
+			{ "id": "simple", "text": "A vaginal azole for 1 to 14 days, depending on the product, or fluconazole 150 mg by mouth once.", "grade": "Regimens, uncomplicated" },
+			{ "id": "severe", "text": "A vaginal azole for 7 to 14 days, or fluconazole 150 mg twice, 72 hours apart.", "grade": "Regimens, severe" },
+			{ "id": "recurrent", "text": "A vaginal azole for 7 to 14 days, or fluconazole every third day for 3 doses; then fluconazole by mouth every week for 6 months.", "grade": "Regimens, recurrent (3 or more episodes in a year)" },
+			{ "id": "other", "text": "An azole other than fluconazole for 7 to 14 days. On recurrence, boric acid 600 mg in the vagina every day for 3 weeks.", "grade": "Regimens, other species" },
+			{ "id": "pregnancy", "text": "Only vaginal azoles, for 7 days. No fluconazole.", "grade": "Pregnancy" }
+		]
+	},
+	{
+		"id": "cdc-ltbi-2025",
+		"authority": "cdc",
+		"title": "Treatment for Latent Tuberculosis Infection",
+		"short": "CDC 2025",
+		"url": "https://cdc.gov/tb/hcp/treatment/latent-tuberculosis-infection.html",
+		"published": "2025-04-17",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"recommendations": [
+			{ "id": "short", "text": "Isoniazid and rifapentine once a week for 3 months (3HP); rifampin every day for 4 months (4R); or isoniazid and rifampin every day for 3 months (3HR).", "grade": "Preferred regimens" },
+			{ "id": "3hp-not", "text": "3HP is not for children under 2, pregnancy (or expecting it during treatment), presumed resistance to isoniazid or rifampin, or HIV treatment that interacts.", "grade": "Regimen details" },
+			{ "id": "4r", "text": "4R suits people without HIV who cannot take isoniazid or were exposed to isoniazid-resistant tuberculosis.", "grade": "Regimen details" },
+			{ "id": "long", "text": "Isoniazid every day for 6 or 9 months, when a short course is not possible, for example because of interactions with rifamycins.", "grade": "Alternative regimens" },
+			{ "id": "base", "text": "Liver tests at the start with liver disease, regular alcohol, injection drug use, HIV, pregnancy or the 3 months after it.", "grade": "Monitoring" },
+			{ "id": "monitor", "text": "See the person every month. Generally stop when transaminases pass 3 times the upper limit with symptoms, or 5 times without.", "grade": "Monitoring" }
+		]
+	}
+]

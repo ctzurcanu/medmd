@@ -1,0 +1,163 @@
+---
+/**
+ * Sidebar override: the diagrams, the medical index, the tools and the sources, then the tree of relation types
+ * (checkboxes show/hide them on study surfaces).
+ */
+import MobileMenuFooter from 'virtual:starlight/components/MobileMenuFooter';
+import { base, index, tools, topics } from '../lib/library';
+import { relationTree } from '../lib/relation-tree';
+import RelationNode from './RelationNode.astro';
+
+const roots = await relationTree('en');
+const here = Astro.url.pathname.replace(/\/$/, '');
+const current = (href: string) => (here === href ? 'page' : undefined);
+const pages = [
+	{ href: `${base}sources`, title: 'Sources' },
+	{ href: `${base}guide`, title: 'Adding a diagram' },
+];
+---
+
+<div class="rfr-trees">
+	<details open class="tree">
+		<summary>Diagrams</summary>
+		<ul class="texts-tree wrap">
+			{topics.map((t) => (
+				<li>
+					<details open={t.entries.some((d) => current(d.href))}>
+						<summary>{t.name} ({t.entries.length})</summary>
+						<ul>{t.entries.map((d) => <li><a href={d.href} title={d.title} aria-current={current(d.href)}>{d.title}</a></li>)}</ul>
+					</details>
+				</li>
+			))}
+		</ul>
+	</details>
+	<details open class="tree">
+		<summary><a href={`${base}medical-index`} aria-current={current(`${base}medical-index`)}>Medical index</a></summary>
+		<ul class="texts-tree">
+			{index.map((f) => (
+				<li>
+					<details>
+						<summary>{f.title}</summary>
+						<ul>{f.values.map((v) => <li><a href={`${base}medical-index#${v.id}`} title={v.name}>{v.name}</a></li>)}</ul>
+					</details>
+				</li>
+			))}
+		</ul>
+	</details>
+	<details open class="tree">
+		<summary>Tools and sources</summary>
+		<ul class="texts-tree">
+			{[...tools, ...pages].map((x) => <li><a href={x.href} aria-current={current(x.href)}>{x.title}</a></li>)}
+		</ul>
+	</details>
+	<div class="rel-tree">
+		<RelationNode node={{ id: '', label: 'Links shown', directional: false, children: roots }} />
+	</div>
+</div>
+
+<div class="md:sl-hidden"><MobileMenuFooter /></div>
+
+<script>
+	import { COUNTS_EVENT, readCount, readHidden, writeHidden } from '../lib/relation-filter';
+	import { setText } from '../lib/set-text';
+
+	// ---- Relation tree: checkboxes hide/show relation types everywhere ----
+	// A parent (any level) stands for the types below it: its checkbox sets them all, its count is their sum.
+	const nodes = [...document.querySelectorAll<HTMLElement>('.rel-tree .rel-node')].map((el) => ({
+		box: el.querySelector<HTMLInputElement>('input')!,
+		count: el.querySelector<HTMLElement>('.n')!,
+		types: [...el.querySelectorAll<HTMLInputElement>('input[data-rel]')].map((b) => b.dataset.rel!),
+	}));
+	const sync = () => {
+		const hidden = readHidden();
+		for (const { box, types } of nodes) {
+			const off = types.filter((k) => hidden.has(k)).length;
+			box.checked = off === 0;
+			box.indeterminate = off > 0 && off < types.length;
+		}
+	};
+	for (const { box, types } of nodes)
+		box.addEventListener('change', () => {
+			const hidden = readHidden();
+			for (const id of types) (box.checked ? hidden.delete(id) : hidden.add(id));
+			writeHidden(hidden);
+			sync();
+		});
+	sync();
+	const showCounts = () => {
+		for (const { count, types } of nodes) setText(count, String(types.reduce((n, k) => n + readCount(k), 0)));
+	};
+	window.addEventListener(COUNTS_EVENT, showCounts);
+	showCounts();
+</script>
+
+<style>
+	.rfr-trees {
+		font-size: var(--sl-text-sm);
+	}
+	.tree > summary {
+		font-weight: 600;
+		color: var(--sl-color-white);
+		cursor: pointer;
+		padding: 0.25rem 0;
+	}
+	.tree ul {
+		list-style: none;
+		padding-left: 0.55rem;
+		margin: 0;
+	}
+	.rel-tree {
+		color: var(--sl-color-white);
+	}
+	.texts-tree ul {
+		list-style: none;
+		margin: 0;
+		padding-left: 0.55rem;
+	}
+	/* Long names end in an ellipsis instead of wrapping. */
+	.tree :global(summary),
+	.tree :global(a) {
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+	.tree :global(a) {
+		display: block;
+	}
+	.tree :global(summary > a) {
+		display: inline;
+	}
+	/* The names of diagrams on one topic begin alike: show them whole. */
+	.wrap :global(a) {
+		white-space: normal;
+		line-height: 1.3;
+		padding-block: 0.15rem;
+	}
+	.tree > summary > :global(a) {
+		color: inherit;
+		text-decoration: none;
+	}
+	/* Entries without an arrow leave its room, so every level steps in by the same amount. */
+	.tree :global(li > a) {
+		padding-inline-start: 0.75rem;
+	}
+	.texts-tree :global(summary) {
+		cursor: pointer;
+		padding: 0.05rem 0;
+		color: var(--sl-color-gray-2);
+	}
+	.texts-tree :global(a) {
+		color: var(--sl-color-gray-2);
+		text-decoration: none;
+	}
+	.texts-tree :global(a:hover) {
+		color: var(--sl-color-white);
+	}
+	.texts-tree :global(a[aria-current='page']) {
+		color: var(--sl-color-text-accent);
+		font-weight: 600;
+	}
+	.texts-tree :global(details ul a) {
+		font-size: var(--sl-text-xs);
+	}
+</style>
