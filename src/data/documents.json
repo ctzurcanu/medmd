@@ -10876,5 +10876,2638 @@
 				"grade": "Conditional"
 			}
 		]
+	},
+	{
+		"id": "ukhsa-uti-2025",
+		"authority": "ukhsa",
+		"title": "Diagnosis of urinary tract infections: quick reference tools for primary care",
+		"short": "UKHSA urine infection 2025",
+		"url": "https://www.gov.uk/government/publications/urinary-tract-infection-diagnosis/diagnosis-of-urinary-tract-infections-quick-reference-tools-for-primary-care",
+		"published": "2025-07-07",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "sep",
+				"text": "Check first for sepsis and pyelonephritis. If present, take a urine culture, then start antibiotics at once."
+			},
+			{
+				"id": "old",
+				"text": "Over 65: a urine infection is likely with new pain on passing urine alone, or with two or more of fever, new frequency or urgency, new incontinence, new delirium or decline, pain above the pubic bone, visible blood in the urine."
+			},
+			{
+				"id": "dip",
+				"text": "No dipstick over 65 or with a catheter: bacteria without infection are common."
+			},
+			{
+				"id": "cul",
+				"text": "Take a culture before antibiotics, and consider the risk of resistance."
+			},
+			{
+				"id": "oth",
+				"text": "Look for other infections and other causes of delirium."
+			},
+			{
+				"id": "net",
+				"text": "Give self-care and safety advice; review when there is no improvement."
+			},
+			{
+				"id": "cat",
+				"text": "With a catheter, look for fever, new or worse delirium or decline, new pain above the pubic bone, or visible blood."
+			},
+			{
+				"id": "chg",
+				"text": "Consider changing or removing a catheter in place over 7 days, without delaying antibiotics. Check for blockage and constipation."
+			}
+		]
+	},
+	{
+		"id": "ukhsa-varicella-pep-2026",
+		"authority": "ukhsa",
+		"title": "Guidelines on post-exposure prophylaxis (PEP) for varicella or shingles",
+		"short": "UKHSA chickenpox contact 2026",
+		"url": "https://www.gov.uk/government/publications/post-exposure-prophylaxis-for-chickenpox-and-shingles/guidelines-on-post-exposure-prophylaxis-pep-for-varicella-or-shingles-january-2023",
+		"published": "2026-03-19",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "exp",
+				"text": "Significant exposure: chickenpox, disseminated or uncovered shingles, or any shingles in an immunosuppressed person, with 15 minutes or more in the same small room, face-to-face contact, or household contact."
+			},
+			{
+				"id": "risk",
+				"text": "Assess people at risk: immunosuppressed people, susceptible pregnant women, and some newborns and infants."
+			},
+			{
+				"id": "preg",
+				"text": "Pregnant: past chickenpox or shingles, or two vaccine doses, is enough. Otherwise test, and treat when VZV IgG is below 100 mIU/ml."
+			},
+			{
+				"id": "imm",
+				"text": "Immunosuppressed: history is not reliable. Test, and treat when VZV IgG is below 150 mIU/ml."
+			},
+			{
+				"id": "av",
+				"text": "Aciclovir 800 mg four times a day or valaciclovir 1,000 mg three times a day for adults, from day 7 to day 14 after exposure."
+			},
+			{
+				"id": "late",
+				"text": "Seen late: a 7-day course can start up to day 14."
+			},
+			{
+				"id": "ivig",
+				"text": "Immunoglobulin by vein, 0.2 g/kg, when antivirals cannot be used, ideally within 10 days."
+			},
+			{
+				"id": "ill",
+				"text": "Chickenpox despite this: switch to a treatment dose from the start of the rash; severe illness needs hospital care and aciclovir by vein."
+			},
+			{
+				"id": "n1",
+				"text": "Mother has chickenpox from 7 days before to 7 days after the birth: aciclovir by vein 20 mg/kg every 8 hours at once for at least 48 hours, then by mouth if preferred, until day 21, with immunoglobulin."
+			},
+			{
+				"id": "n2",
+				"text": "Other contact in the first 7 days of life, or infants in hospital since a very early birth: test the mother or the infant unless the mother is known to be immune."
+			},
+			{
+				"id": "n3",
+				"text": "If not immune: antiviral by mouth from day 7 after exposure, for 14 days."
+			}
+		]
+	},
+	{
+		"id": "ukhsa-measles-2026",
+		"authority": "ukhsa",
+		"title": "National measles guidelines, version 8",
+		"short": "UKHSA measles 2026",
+		"url": "https://assets.publishing.service.gov.uk/media/6a69d8c64dda8076771a4313/UKHSA-national-measles-guidelines-version-8.pdf",
+		"published": "2026-07-01",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "pri",
+				"text": "Order of urgency for contacts: immunosuppressed; pregnant women and infants under 12 months; healthcare workers; healthy contacts."
+			},
+			{
+				"id": "imm",
+				"text": "Immunosuppressed: test IgG quickly unless known to be positive; the most severe group is treated without testing. Immunoglobulin by vein 0.4 g/kg, ideally within 72 hours and up to 6 days."
+			},
+			{
+				"id": "preg",
+				"text": "Pregnant: immune with 2 vaccine doses, or born before 1990 with past measles. Otherwise test; if negative, about 3,000 mg immunoglobulin into muscle within 6 days."
+			},
+			{
+				"id": "u6",
+				"text": "Under 6 months: immunoglobulin into muscle, ideally within 72 hours and up to 6 days."
+			},
+			{
+				"id": "six",
+				"text": "6 to 8 months: immunoglobulin after contact at home; otherwise MMR within 72 hours."
+			},
+			{
+				"id": "nine",
+				"text": "9 months and older: MMR or MMRV within 72 hours."
+			},
+			{
+				"id": "hea",
+				"text": "Healthy contacts: vaccination still protects against later exposure."
+			},
+			{
+				"id": "hcw",
+				"text": "Healthcare workers without evidence of protection stay off work from day 5 after first exposure to day 21 after the last."
+			},
+			{
+				"id": "oral",
+				"text": "Always take an oral fluid sample, up to 6 weeks after the rash starts."
+			},
+			{
+				"id": "pcr",
+				"text": "Mouth or throat swabs for PCR are valid within 6 days of the rash. Test urgently when the result would change what is done for contacts."
+			},
+			{
+				"id": "iso",
+				"text": "Keep likely and confirmed cases away from others from 4 days before to 4 full days after the start of the rash."
+			}
+		]
+	},
+	{
+		"id": "ukhsa-pertussis-2024",
+		"authority": "ukhsa",
+		"title": "Guidance on the management of cases of pertussis in England during high activity",
+		"short": "UKHSA whooping cough 2024",
+		"url": "https://assets.publishing.service.gov.uk/media/66c4a642808b8c0aa08fa7e7/UKHSA-guidance-on-the-management-of-cases-of-pertussis-during-high-activity-august-2024.pdf",
+		"published": "2024-08-01",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "pcr",
+				"text": "Cough under 21 days: culture or PCR from a nasopharyngeal swab."
+			},
+			{
+				"id": "ser",
+				"text": "Cough over 14 days in older children and adults: serology, at least 1 year after the last vaccine dose."
+			},
+			{
+				"id": "abx",
+				"text": "Antibiotics as soon as possible, up to 21 days from the start of the cough; no benefit is expected later."
+			},
+			{
+				"id": "which",
+				"text": "Clarithromycin under 1 month; azithromycin or clarithromycin at older ages; erythromycin in the last month of pregnancy; co-trimoxazole when macrolides cannot be used, not in pregnancy."
+			},
+			{
+				"id": "exc",
+				"text": "Away from work or school for 48 hours after starting antibiotics, or 21 days from the start of the cough if untreated."
+			},
+			{
+				"id": "g1",
+				"text": "Vulnerable contacts: infants under 1 year who are too young for, or have not had, all their vaccine doses."
+			},
+			{
+				"id": "g2",
+				"text": "Contacts who could pass it to them: women at 32 weeks of pregnancy or more, healthcare and nursery staff, and the infant's household, if not vaccinated in the past 5 years."
+			},
+			{
+				"id": "pro",
+				"text": "When there is such a contact, offer antibiotics to all close contacts within 21 days of exposure. Otherwise not needed."
+			}
+		]
+	},
+	{
+		"id": "ukhsa-igas-2023",
+		"authority": "ukhsa",
+		"title": "UK guidelines for the management of contacts of invasive group A streptococcus (iGAS) infection in community settings, version 2.0",
+		"short": "UKHSA invasive strep 2023",
+		"url": "https://assets.publishing.service.gov.uk/media/64071ec5d3bf7f25fa417a91/Management-of-contacts-of-invasive-group-a-streptococcus.pdf",
+		"published": "2023-03-01",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. The month of publication is taken from the file.",
+		"recommendations": [
+			{
+				"id": "con",
+				"text": "Close contact: household-type contact in the 7 days before the diagnosis and until 24 hours after antibiotics start. Classmates, colleagues and friends usually are not."
+			},
+			{
+				"id": "high",
+				"text": "Antibiotics for high-risk close contacts: 75 and over, 37 weeks of pregnancy or more, within 28 days of giving birth, newborns up to 28 days, and people with active chickenpox."
+			},
+			{
+				"id": "two",
+				"text": "Two or more cases in one household: antibiotics for the whole household."
+			},
+			{
+				"id": "when",
+				"text": "Give as soon as possible, ideally within 24 hours, not later than 10 days after the diagnosis."
+			},
+			{
+				"id": "drug",
+				"text": "Penicillin V for 10 days. With penicillin allergy: clarithromycin 10 days, azithromycin 5 days from 6 months of age, or erythromycin 10 days in pregnancy and after birth."
+			},
+			{
+				"id": "warn",
+				"text": "Other close contacts: explain the signs of illness, and watch for 30 days."
+			}
+		]
+	},
+	{
+		"id": "ukhsa-scabies-2026",
+		"authority": "ukhsa",
+		"title": "UKHSA guidance on the management of scabies cases and outbreaks in long-term care facilities and other closed settings",
+		"short": "UKHSA scabies outbreaks 2026",
+		"url": "https://www.gov.uk/government/publications/scabies-management-advice-for-health-professionals/ukhsa-guidance-on-the-management-of-scabies-cases-and-outbreaks-in-long-term-care-facilities-and-other-closed-settings",
+		"published": "2026-04-29",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "dx",
+				"text": "Diagnosis by history and full skin examination; older people may have few signs. A negative scraping does not rule it out."
+			},
+			{
+				"id": "tx",
+				"text": "Permethrin 5% or malathion 0.5% on the skin; ivermectin by mouth only when scabies is confirmed. Two treatments, one week apart."
+			},
+			{
+				"id": "case",
+				"text": "Treat the ill person promptly, without waiting for everyone else."
+			},
+			{
+				"id": "con",
+				"text": "Contacts: skin-to-skin contact in the past 8 weeks. Treat them all together."
+			},
+			{
+				"id": "cr",
+				"text": "Crusted scabies is very contagious: specialist advice, often permethrin with ivermectin."
+			},
+			{
+				"id": "laun",
+				"text": "Hot-wash clothes and bedding, or seal them for 4 days."
+			},
+			{
+				"id": "itch",
+				"text": "Itch can last up to 6 weeks. Later itch or new burrows: check how treatment was done and consider repeating it."
+			},
+			{
+				"id": "out",
+				"text": "An outbreak is 2 or more linked cases within 8 weeks; it is over after 12 weeks without a new case."
+			}
+		]
+	},
+	{
+		"id": "ukhsa-flu-2026",
+		"authority": "ukhsa",
+		"title": "Guidance on use of antiviral agents for the treatment and prophylaxis of seasonal influenza",
+		"short": "UKHSA flu antivirals 2026",
+		"url": "https://www.gov.uk/government/publications/influenza-treatment-and-prophylaxis-using-anti-viral-agents/guidance-on-use-of-antiviral-agents-for-the-treatment-and-prophylaxis-of-seasonal-influenza",
+		"published": "2026-10-23",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "when",
+				"text": "After contact, consider prophylaxis for people in a risk group who are not well protected: not vaccinated this season, vaccinated less than 14 days ago, or a poor vaccine match."
+			},
+			{
+				"id": "no",
+				"text": "Previously healthy people: no prophylaxis."
+			},
+			{
+				"id": "risk",
+				"text": "Risk groups: chronic neurological, liver, kidney, lung or heart disease, diabetes, immunosuppression, BMI 40 or more, over 65, pregnancy and 2 weeks after, under 6 months."
+			},
+			{
+				"id": "os",
+				"text": "Oseltamivir 75 mg once a day for 10 days for adults, started within 48 hours."
+			},
+			{
+				"id": "za",
+				"text": "Second choice: inhaled zanamivir 10 mg once a day for 10 days, within 36 hours, from 5 years."
+			},
+			{
+				"id": "res",
+				"text": "Contact with a resistant strain: zanamivir first."
+			},
+			{
+				"id": "late",
+				"text": "A later start is off-label and needs specialist advice."
+			}
+		]
+	},
+	{
+		"id": "ukhsa-mening-2025",
+		"authority": "ukhsa",
+		"title": "Guidance for public health management of meningococcal disease in the UK",
+		"short": "UKHSA meningococcal 2025",
+		"url": "https://assets.publishing.service.gov.uk/media/69c25a5bbb0dfe55b83e4c2a/UKHSA-meningo-disease-guidelines-dec2025.pdf",
+		"published": "2025-12-01",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "pen",
+				"text": "Before hospital: benzylpenicillin 1.2 g from 10 years, 600 mg at 1 to 9 years, 300 mg under 1 year."
+			},
+			{
+				"id": "def",
+				"text": "Act on confirmed and probable cases. A possible case needs no public health action."
+			},
+			{
+				"id": "con",
+				"text": "Antibiotics for prolonged close contact, household type, in the 7 days before the illness, and for direct exposure to large droplets from the airway. Not for classmates, colleagues or friends."
+			},
+			{
+				"id": "time",
+				"text": "Ideally within 24 hours of the diagnosis; up to 28 days after onset if notified late."
+			},
+			{
+				"id": "cip",
+				"text": "Ciprofloxacin, one dose: 500 mg from 12 years, 250 mg at 5 to 11, 125 mg at 1 to 4, 30 mg/kg up to 125 mg under 1 year. Also in pregnancy."
+			},
+			{
+				"id": "rif",
+				"text": "Rifampicin twice a day for 2 days when resistance to ciprofloxacin is confirmed or likely."
+			},
+			{
+				"id": "vac",
+				"text": "MenACWY vaccine for close contacts of confirmed group A, C, W or Y, unless vaccinated against it within 12 months. No MenB vaccine after a single case."
+			}
+		]
+	},
+	{
+		"id": "ukhsa-hepa-2024",
+		"authority": "ukhsa",
+		"title": "Public health control and management of hepatitis A",
+		"short": "UKHSA hepatitis A 2024",
+		"url": "https://assets.publishing.service.gov.uk/media/65ccdbbd1d93950012946677/Hepatitis-A-guidance-13-february-2024.pdf",
+		"published": "2024-02-13",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "con",
+				"text": "Close contact: household, shared food or toilet, nappy changing, sexual contact, same room in pre-school care."
+			},
+			{
+				"id": "imm",
+				"text": "Immune: full vaccine course within 10 years, one dose within 12 months, or past infection. Nothing needed."
+			},
+			{
+				"id": "vac",
+				"text": "Within 14 days, healthy and 1 to 59 years: one dose of vaccine, second dose after 6 to 12 months."
+			},
+			{
+				"id": "ig",
+				"text": "Within 14 days and never vaccinated: vaccine and immunoglobulin from 60 years, with chronic liver disease or hepatitis B or C, with immunosuppression, or HIV with CD4 under 200."
+			},
+			{
+				"id": "inf",
+				"text": "Under 12 months: no prophylaxis if not in childcare and those who change nappies are vaccinated."
+			},
+			{
+				"id": "late",
+				"text": "After 14 days: vaccine for households with more than one contact within 8 weeks; immunoglobulin may be considered up to 28 days in chronic liver disease."
+			},
+			{
+				"id": "exc",
+				"text": "The ill person stays off work, school or nursery until 7 days after jaundice starts."
+			}
+		]
+	},
+	{
+		"id": "ukhsa-scarlet-2023",
+		"authority": "ukhsa",
+		"title": "Guidelines for the public health management of scarlet fever outbreaks in schools, nurseries and other childcare settings",
+		"short": "UKHSA scarlet fever 2023",
+		"url": "https://assets.publishing.service.gov.uk/media/6426e4f1fbe620000c17da7e/guidelines-for-public-health-management-scarlet-fever-outbreaks-january-2023_.pdf",
+		"published": "2023-01-01",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "dx",
+				"text": "A clinical diagnosis: sore throat, fever, then a sandpaper-like rash, often with a strawberry tongue."
+			},
+			{
+				"id": "swab",
+				"text": "Throat swab when the diagnosis is unsure, in a possible outbreak, with penicillin allergy, or with contact with vulnerable people. A negative swab does not rule it out."
+			},
+			{
+				"id": "pen",
+				"text": "Penicillin V for 10 days."
+			},
+			{
+				"id": "all",
+				"text": "Penicillin allergy: clarithromycin 10 days; or azithromycin 5 days from 6 months of age; erythromycin 10 days in pregnancy and after birth."
+			},
+			{
+				"id": "exc",
+				"text": "Away from nursery, school or work for at least 24 hours after starting antibiotics."
+			},
+			{
+				"id": "not",
+				"text": "Notify every suspected case. Two or more linked cases within 10 days are an outbreak."
+			},
+			{
+				"id": "pro",
+				"text": "Contacts do not routinely get antibiotics."
+			}
+		]
+	},
+	{
+		"id": "ukhsa-rash-pregnancy-2024",
+		"authority": "ukhsa",
+		"title": "Viral rash in pregnancy",
+		"short": "UKHSA rash in pregnancy 2024",
+		"url": "https://assets.publishing.service.gov.uk/media/66a90597a3c2a28abb50d9f6/viral-rash-in-pregnancy-guidance-syphilis-august-2024.pdf",
+		"published": "2024-08-01",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "ves",
+				"text": "Rash with blisters: chickenpox is likely; assess urgently. Aciclovir by mouth within 24 hours of the rash."
+			},
+			{
+				"id": "mac",
+				"text": "Rash without blisters: test for rubella, parvovirus B19 and syphilis unless another cause is certain, also after 20 weeks."
+			},
+			{
+				"id": "mea",
+				"text": "Consider measles: blood for IgM and IgG, and oral fluid through the health protection team."
+			},
+			{
+				"id": "ref",
+				"text": "An infection before 20 weeks that can harm the baby is best managed by a fetal medicine unit."
+			},
+			{
+				"id": "asap",
+				"text": "Contact with a rash: assess for chickenpox, measles, rubella and parvovirus B19; test as soon as possible."
+			},
+			{
+				"id": "rub",
+				"text": "Rubella: 2 documented MMR doses or a past positive IgG is enough. Otherwise test, and repeat after 4 weeks if susceptible. MMR after the birth."
+			},
+			{
+				"id": "par",
+				"text": "Parvovirus B19: IgG positive and IgM negative means past infection. Both negative: repeat one month after the last contact."
+			},
+			{
+				"id": "igm",
+				"text": "IgM positive: repeat at once and manage as suspected infection."
+			},
+			{
+				"id": "chk",
+				"text": "Measles or chickenpox contact: follow the guidance on prophylaxis."
+			}
+		]
+	},
+	{
+		"id": "ukhsa-start-smart-2023",
+		"authority": "ukhsa",
+		"title": "Start smart then focus: antimicrobial stewardship toolkit for inpatient care settings",
+		"short": "UKHSA Start smart then focus",
+		"url": "https://www.gov.uk/government/publications/antimicrobial-stewardship-start-smart-then-focus/start-smart-then-focus-antimicrobial-stewardship-toolkit-for-inpatient-care-settings",
+		"published": "2023-09-12",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "ev",
+				"text": "Start only with clear evidence of infection; assess severity and the risk of resistance."
+			},
+			{
+				"id": "inv",
+				"text": "Take cultures before treatment where possible, without delay in severe sepsis; control the source."
+			},
+			{
+				"id": "pre",
+				"text": "Follow local guidance, take an allergy history, avoid broad-spectrum drugs that are not needed."
+			},
+			{
+				"id": "doc",
+				"text": "Write down the reason, drug, dose, route and the review date."
+			},
+			{
+				"id": "rev",
+				"text": "Review at 48 to 72 hours: cease, amend, refer, extend or switch to tablets."
+			}
+		]
+	},
+	{
+		"id": "ukhsa-ivos-2023",
+		"authority": "ukhsa",
+		"title": "IV to oral switch decision aid based on the national criteria",
+		"short": "UKHSA drip to tablets",
+		"url": "https://assets.publishing.service.gov.uk/media/63da4c5de90e0773d99d59d0/Final_IV_to_Oral_Switch_Decision_Aid_based_on_NationalCriteria_UKHSA.pdf",
+		"published": "2023-02-01",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. The month of publication is taken from the file.",
+		"recommendations": [
+			{
+				"id": "spec",
+				"text": "Special infections need a clear plan or specialist advice: bloodstream, empyema, endocarditis, meningitis, bone or joint, severe soft tissue, undrained abscess."
+			},
+			{
+				"id": "gut",
+				"text": "The gut works, swallowing or a feeding tube is safe, no vomiting in 24 hours, and tablets will be taken."
+			},
+			{
+				"id": "better",
+				"text": "Signs of infection are improving."
+			},
+			{
+				"id": "mark",
+				"text": "Temperature 36 to 38 °C for 24 hours, early warning score falling, white cells and CRP improving. If only these are not met, a switch may still be considered."
+			},
+			{
+				"id": "sw",
+				"text": "Choose a suitable drug by mouth: absorption, interactions, allergies."
+			},
+			{
+				"id": "re",
+				"text": "Criteria not met: assess again in 24 hours. Formal review within 48 hours of starting, then daily."
+			}
+		]
+	},
+	{
+		"id": "ukhsa-vhf-2026",
+		"authority": "ukhsa",
+		"title": "Viral haemorrhagic fevers risk assessment algorithm",
+		"short": "UKHSA haemorrhagic fever 2026",
+		"url": "https://assets.publishing.service.gov.uk/media/6aa2833e92e72b8ac437f0b8/viral-haemorrhagic-fevers-risk-assessment-algorithm-september-2026.pdf",
+		"published": "2026-09-01",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "exp",
+				"text": "Fever and, in the past 21 days, contact with a case or its samples, or travel to an area with these fevers or an outbreak, with risks such as tick bites, slaughter, caves or bats."
+			},
+			{
+				"id": "iso",
+				"text": "Side room, call the infection specialist, warn the laboratory."
+			},
+			{
+				"id": "mal",
+				"text": "Urgent malaria test. A positive test does not rule out a second infection."
+			},
+			{
+				"id": "low",
+				"text": "No risk factors: standard precautions, malaria test, blood cultures and other tests."
+			},
+			{
+				"id": "ifs",
+				"text": "Discuss testing with the Imported Fever Service."
+			},
+			{
+				"id": "home",
+				"text": "Decide if care outside hospital is possible, with self-isolation and daily review."
+			},
+			{
+				"id": "late",
+				"text": "No other diagnosis, or no improvement after 72 hours: test for haemorrhagic fever."
+			},
+			{
+				"id": "pos",
+				"text": "Confirmed: high-level isolation unit and urgent public health action."
+			}
+		]
+	},
+	{
+		"id": "ukhsa-mpox-2025",
+		"authority": "ukhsa",
+		"title": "Mpox contact tracing guidance: clade I and clade II",
+		"short": "UKHSA mpox contacts 2025",
+		"url": "https://assets.publishing.service.gov.uk/media/67f7ad9449d2ffceecef300b/UKHSA-mpox-contact-tracing-guidance-clade-1-and-II.pdf",
+		"published": "2025-04-01",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "hi",
+				"text": "High: unprotected contact with skin, lesions or body fluids, sexual or household contact, sharps injury."
+			},
+			{
+				"id": "med",
+				"text": "Medium: contact without lesions, brief contact with contaminated surfaces, or face to face within 1 metre for 15 minutes."
+			},
+			{
+				"id": "low",
+				"text": "Low: protective equipment worn, or no physical contact. No follow-up."
+			},
+			{
+				"id": "vac",
+				"text": "High: vaccine as soon as possible, within 4 days; up to 14 days for immunosuppressed or pregnant people and children under 5."
+			},
+			{
+				"id": "vmed",
+				"text": "Medium: vaccine not routine; consider it at higher risk."
+			},
+			{
+				"id": "adv",
+				"text": "For 21 days: watch for symptoms, no sexual or skin contact, avoid people at high risk and travel abroad."
+			},
+			{
+				"id": "sym",
+				"text": "Symptoms within 21 days: assess."
+			}
+		]
+	},
+	{
+		"id": "cdc-lyme-em-2026",
+		"authority": "cdc",
+		"title": "Erythema Migrans Rash: clinical care of Lyme disease",
+		"short": "CDC Lyme 2026",
+		"url": "https://www.cdc.gov/lyme/hcp/clinical-care/erythema-migrans-rash.html",
+		"published": "2026-03-27",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "now",
+				"text": "Treat promptly when the rash is likely erythema migrans and tick exposure was possible. Blood tests can be falsely negative in the first weeks."
+			},
+			{
+				"id": "dox",
+				"text": "Doxycycline 100 mg twice a day for 10–14 days; children 4.4 mg/kg a day in 2 doses."
+			},
+			{
+				"id": "amo",
+				"text": "Amoxicillin 500 mg 3 times a day for 14 days; children 50 mg/kg a day in 3 doses."
+			},
+			{
+				"id": "cef",
+				"text": "Cefuroxime 500 mg twice a day for 14 days; children 30 mg/kg a day in 2 doses."
+			},
+			{
+				"id": "azi",
+				"text": "When none of these can be taken, azithromycin; it works less well, so follow closely."
+			},
+			{
+				"id": "sho",
+				"text": "When several durations work, the shorter is preferred."
+			}
+		]
+	},
+	{
+		"id": "cdc-rmsf-2025",
+		"authority": "cdc",
+		"title": "Clinical Care of Rocky Mountain Spotted Fever",
+		"short": "CDC spotted fever 2025",
+		"url": "https://www.cdc.gov/rocky-mountain-spotted-fever/hcp/clinical-care/index.html",
+		"published": "2025-03-06",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "now",
+				"text": "Give doxycycline on suspicion, at every age. It works best in the first 5 days of illness."
+			},
+			{
+				"id": "dose",
+				"text": "Adults 100 mg every 12 hours; children under 45 kg 2.2 mg/kg twice a day."
+			},
+			{
+				"id": "dur",
+				"text": "At least 3 days after the fever is gone and the patient is better; 5 to 7 days or more in all."
+			},
+			{
+				"id": "preg",
+				"text": "Still recommended in pregnancy, with advice about risks and benefits."
+			},
+			{
+				"id": "all",
+				"text": "Severe allergy: consider rapid desensitisation in hospital with a specialist. Chloramphenicol is the only alternative and has a higher risk of death."
+			},
+			{
+				"id": "sul",
+				"text": "Avoid sulfa drugs; they can make the illness worse."
+			},
+			{
+				"id": "pro",
+				"text": "No antibiotics after a tick bite without symptoms; seek care for fever or rash within 2 weeks."
+			}
+		]
+	},
+	{
+		"id": "cdc-anaplasmosis-2026",
+		"authority": "cdc",
+		"title": "Clinical Care of Anaplasmosis",
+		"short": "CDC anaplasmosis 2026",
+		"url": "https://www.cdc.gov/anaplasmosis/hcp/clinical-care/index.html",
+		"published": "2026-10-30",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "dox",
+				"text": "Doxycycline at every age, on suspicion: adults 100 mg every 12 hours, children under 45 kg 2.2 mg/kg twice a day."
+			},
+			{
+				"id": "dur",
+				"text": "10–14 days, to cover possible Lyme infection."
+			},
+			{
+				"id": "resp",
+				"text": "Fever usually falls within 24–48 hours. If not, think of another illness."
+			},
+			{
+				"id": "alt",
+				"text": "Severe allergy or mild illness in pregnancy: ask a specialist. Rifampin has been used; it does not treat spotted fever or Lyme."
+			},
+			{
+				"id": "pro",
+				"text": "No antibiotics to prevent it after a tick bite."
+			}
+		]
+	},
+	{
+		"id": "cdc-spr-chc-2024",
+		"authority": "cdc",
+		"title": "U.S. Selected Practice Recommendations: Combined Hormonal Contraceptives",
+		"short": "CDC combined contraceptives 2024",
+		"url": "https://www.cdc.gov/contraception/hcp/usspr/combined-hormonal-contraceptives.html",
+		"published": "2024-11-19",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "one",
+				"text": "One pill late or missed, under 48 hours: take it as soon as possible, go on as usual. No extra protection needed."
+			},
+			{
+				"id": "two",
+				"text": "Two or more missed, 48 hours or more: take the latest missed pill, discard the others, go on daily, and use condoms or abstain until 7 days of pills in a row."
+			},
+			{
+				"id": "last",
+				"text": "Missed in the last hormone week: finish the active pills and start a new pack the next day."
+			},
+			{
+				"id": "ec",
+				"text": "Missed in the first week and unprotected sex in the past 5 days: consider emergency contraception, not ulipristal."
+			},
+			{
+				"id": "vom",
+				"text": "Vomiting or severe diarrhoea for 48 hours or more: as for missed pills. Shorter: go on as usual."
+			},
+			{
+				"id": "bp",
+				"text": "Measure blood pressure before starting. 160/100 or more, or vascular disease: should not use. 140–159 / 90–99, or controlled hypertension: generally should not use."
+			},
+			{
+				"id": "start",
+				"text": "Start at any time when reasonably certain that the patient is not pregnant."
+			},
+			{
+				"id": "five",
+				"text": "Within 5 days of the start of bleeding: no extra protection. Later: 7 days of condoms or abstaining."
+			},
+			{
+				"id": "unc",
+				"text": "Not certain: starting is still generally favoured, with a pregnancy test after 2–4 weeks."
+			},
+			{
+				"id": "post",
+				"text": "Not in the first 21 days after a birth; later depends on clot risk and breastfeeding."
+			}
+		]
+	},
+	{
+		"id": "cdc-spr-notpreg-2024",
+		"authority": "cdc",
+		"title": "U.S. Selected Practice Recommendations: How To Be Reasonably Certain That a Patient Is Not Pregnant",
+		"short": "CDC not pregnant 2024",
+		"url": "https://www.cdc.gov/contraception/hcp/usspr/not-pregnant.html",
+		"published": "2024-11-19",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "crit",
+				"text": "No symptoms or signs of pregnancy, and any one of: 7 days or less after the start of a normal period; no sex since then; reliable contraception used correctly; 7 days or less after an abortion or miscarriage; within 4 weeks after a birth; nearly fully breastfeeding, no periods and under 6 months after a birth."
+			},
+			{
+				"id": "unc",
+				"text": "Otherwise not certain, even with a negative test."
+			},
+			{
+				"id": "non",
+				"text": "Methods other than an IUD can start anytime, with a pregnancy test after 2–4 weeks."
+			},
+			{
+				"id": "iud",
+				"text": "IUD: use another method until reasonably certain."
+			}
+		]
+	},
+	{
+		"id": "cdc-spr-pop-2024",
+		"authority": "cdc",
+		"title": "U.S. Selected Practice Recommendations: Progestin-Only Pills",
+		"short": "CDC progestin-only pills 2024",
+		"url": "https://www.cdc.gov/contraception/hcp/usspr/progestin-only-pills.html",
+		"published": "2024-11-19",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "net",
+				"text": "Norethindrone or norgestrel: missed when more than 3 hours late. Take one now, go on daily, condoms or abstain until 2 days of pills on time."
+			},
+			{
+				"id": "dr1",
+				"text": "Drospirenone, under 48 hours: take it now; no extra protection."
+			},
+			{
+				"id": "dr2",
+				"text": "Drospirenone, 48 hours or more: take the last missed pill, go on daily, condoms or abstain for 7 days."
+			},
+			{
+				"id": "ec",
+				"text": "Unprotected sex: consider emergency contraception, not ulipristal; for drospirenone, when pills were missed in the first week."
+			},
+			{
+				"id": "vom",
+				"text": "Vomiting or diarrhoea within 3 hours of a pill: take another."
+			}
+		]
+	},
+	{
+		"id": "cdc-spr-ec-2024",
+		"authority": "cdc",
+		"title": "U.S. Selected Practice Recommendations: Emergency Contraception",
+		"short": "CDC emergency contraception 2024",
+		"url": "https://www.cdc.gov/contraception/hcp/usspr/emergency-contraception.html",
+		"published": "2024-11-19",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "iud",
+				"text": "Copper IUD within 5 days of sex: highly effective, and stays as regular contraception."
+			},
+			{
+				"id": "pill",
+				"text": "Pills as soon as possible within 5 days: ulipristal 30 mg or levonorgestrel 1.5 mg, one dose."
+			},
+			{
+				"id": "cmp",
+				"text": "They work about equally up to 3 days; ulipristal works better at 3 to 5 days and may work better in obesity."
+			},
+			{
+				"id": "vom",
+				"text": "Vomiting within 3 hours: another dose as soon as possible."
+			},
+			{
+				"id": "upa",
+				"text": "After ulipristal: hormonal contraception no sooner than 5 days later, with condoms for 7 days after that."
+			},
+			{
+				"id": "lng",
+				"text": "After levonorgestrel: regular contraception at once, with condoms for 7 days."
+			},
+			{
+				"id": "test",
+				"text": "No bleed within 3 weeks: pregnancy test."
+			}
+		]
+	},
+	{
+		"id": "cdc-spr-iud-2024",
+		"authority": "cdc",
+		"title": "U.S. Selected Practice Recommendations: Intrauterine Contraception",
+		"short": "CDC intrauterine contraception 2024",
+		"url": "https://www.cdc.gov/contraception/hcp/usspr/intrauterine-contraception.html",
+		"published": "2024-11-19",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "pid",
+				"text": "Pelvic infection: antibiotics by the CDC STI guideline. The IUD need not be removed at once."
+			},
+			{
+				"id": "r",
+				"text": "Check after 48–72 hours. No improvement: go on with antibiotics and consider removal."
+			},
+			{
+				"id": "want",
+				"text": "Removal wanted: after antibiotics have started; consider emergency contraception and offer another method."
+			},
+			{
+				"id": "ect",
+				"text": "Pregnant with an IUD: look for a pregnancy outside the womb."
+			},
+			{
+				"id": "risk",
+				"text": "Explain the higher risk of miscarriage, infection and early birth when it stays; removal lowers but does not end the risk."
+			},
+			{
+				"id": "rem",
+				"text": "Strings visible, or safely retrievable: remove as soon as possible."
+			},
+			{
+				"id": "us",
+				"text": "Strings not visible: consider ultrasound."
+			}
+		]
+	},
+	{
+		"id": "cdc-spr-bleed-2024",
+		"authority": "cdc",
+		"title": "U.S. Selected Practice Recommendations: Management of Bleeding Irregularities While Using Contraception",
+		"short": "CDC bleeding on contraception 2024",
+		"url": "https://www.cdc.gov/contraception/hcp/usspr/bleeding-irregularities-contraception.html",
+		"published": "2024-11-19",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "cause",
+				"text": "If clinically indicated, look for a cause: drug interactions, infection, pregnancy, thyroid disease, polyps, fibroids."
+			},
+			{
+				"id": "goal",
+				"text": "Ask what the patient wants: continue without treatment, treatment, or another method. Reassure."
+			},
+			{
+				"id": "cu",
+				"text": "Copper IUD: an anti-inflammatory drug for 5–7 days."
+			},
+			{
+				"id": "lng",
+				"text": "Hormonal IUD: no treatment has been found to help."
+			},
+			{
+				"id": "imp",
+				"text": "Implant: anti-inflammatory drug 5–7 days, tamoxifen 7–10 days, a low-dose combined pill or oestrogen, or tranexamic acid 5 days."
+			},
+			{
+				"id": "inj",
+				"text": "Injection: anti-inflammatory drug 5–7 days; if heavy, also a low-dose combined pill or oestrogen for 10–20 days."
+			},
+			{
+				"id": "stop",
+				"text": "Stop the method at any time on request, and offer another."
+			}
+		]
+	},
+	{
+		"id": "cdc-spr-dmpa-2024",
+		"authority": "cdc",
+		"title": "U.S. Selected Practice Recommendations: Injectables",
+		"short": "CDC injections 2024",
+		"url": "https://www.cdc.gov/contraception/hcp/usspr/injectables.html",
+		"published": "2024-11-19",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "int",
+				"text": "Repeat every 3 months (13 weeks). It can be given early when needed."
+			},
+			{
+				"id": "two",
+				"text": "Up to 2 weeks late (15 weeks from the last): give it; no extra protection."
+			},
+			{
+				"id": "late",
+				"text": "Later: give it if reasonably certain that the patient is not pregnant, with condoms or abstaining for 7 days. Emergency contraception, not ulipristal, may be considered."
+			},
+			{
+				"id": "first",
+				"text": "First injection: within 7 days of the start of bleeding no extra protection; later 7 days of condoms."
+			}
+		]
+	},
+	{
+		"id": "cdc-flu-2026",
+		"authority": "cdc",
+		"title": "Influenza Antiviral Medications: Summary for Clinicians",
+		"short": "CDC flu antivirals 2026",
+		"url": "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html",
+		"published": "2026-12-18",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "who",
+				"text": "Treat as soon as possible: people in hospital, with severe or worsening illness, or at higher risk of complications. Do not wait for a test."
+			},
+			{
+				"id": "low",
+				"text": "Others can be treated on clinical judgement within 2 days of onset."
+			},
+			{
+				"id": "os",
+				"text": "Oseltamivir 75 mg twice a day for 5 days for adults; by weight for children, from 14 days of age."
+			},
+			{
+				"id": "alt",
+				"text": "Outpatients can also have baloxavir as one dose from 5 years, inhaled zanamivir from 7 years (not with asthma or COPD), or peramivir by vein as one dose from 6 months."
+			},
+			{
+				"id": "hos",
+				"text": "In hospital: oseltamivir by mouth or tube, also after 48 hours. Peramivir by vein if it cannot be absorbed. A trial found no benefit and possible harm in critically ill patients; CDC is reviewing it."
+			},
+			{
+				"id": "preg",
+				"text": "Pregnancy: oseltamivir preferred; no baloxavir."
+			},
+			{
+				"id": "kid",
+				"text": "Lower the dose when kidney function is poor."
+			}
+		]
+	},
+	{
+		"id": "cdc-novel-flu-2025",
+		"authority": "cdc",
+		"title": "Interim Guidance on the Use of Antiviral Medications for Treatment of Human Infections with Novel Influenza A Viruses",
+		"short": "CDC bird flu 2025",
+		"url": "https://www.cdc.gov/bird-flu/hcp/clinicians-evaluating-patients/interim-guidance-treatment-humans.html",
+		"published": "2025-07-03",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "out",
+				"text": "Outpatients with suspected or confirmed infection: oseltamivir 75 mg twice a day for 5 days, as soon as possible, also for conjunctivitis."
+			},
+			{
+				"id": "hos",
+				"text": "Hospital: oseltamivir at once whatever the time since onset, without waiting for results; longer courses by judgement."
+			},
+			{
+				"id": "comb",
+				"text": "Combination with baloxavir can be considered, in hospital and in immunocompromised outpatients."
+			},
+			{
+				"id": "iv",
+				"text": "Oseltamivir not absorbed: peramivir by vein 600 mg a day for at least 5 days."
+			},
+			{
+				"id": "samp",
+				"text": "Severe illness: samples from the lower airway; repeat on different days."
+			}
+		]
+	},
+	{
+		"id": "cdc-cdiff-2026",
+		"authority": "cdc",
+		"title": "C. diff: Facts for Clinicians",
+		"short": "CDC C. diff 2026",
+		"url": "https://www.cdc.gov/c-diff/hcp/clinical-overview/index.html",
+		"published": "2026-04-13",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "test",
+				"text": "Three or more stools in 24 hours: test, unless a laxative explains it. Isolate at once on suspicion."
+			},
+			{
+				"id": "col",
+				"text": "Many people carry the germ without illness. Do not test again after treatment when symptoms are gone."
+			},
+			{
+				"id": "stop",
+				"text": "Stop other antibiotics if possible, or change them."
+			},
+			{
+				"id": "tx",
+				"text": "About 10 days of vancomycin by mouth or fidaxomicin."
+			},
+			{
+				"id": "ic",
+				"text": "Gloves and gown; daily cleaning with a product that kills spores. Hand gel does not kill the spores."
+			}
+		]
+	},
+	{
+		"id": "cdc-lead-2026",
+		"authority": "cdc",
+		"title": "Recommended Actions Based on Blood Lead Level",
+		"short": "CDC blood lead 2026",
+		"url": "https://www.cdc.gov/lead-prevention/hcp/clinical-guidance/index.html",
+		"published": "2026-11-27",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "conf",
+				"text": "Confirm a finger-prick result with blood from a vein: 3.5–9 µg/dl within 3 months, 10–19 within 1 month, 20–44 within 2 weeks, 45 or more within 48 hours."
+			},
+			{
+				"id": "lo",
+				"text": "Under 3.5: advice on sources of lead, food with iron and calcium, development checks."
+			},
+			{
+				"id": "mid",
+				"text": "3.5–19: also report, find the source, treat iron deficiency, support for food and development. Repeat after 3 months, or 1–3 months from 10."
+			},
+			{
+				"id": "hi",
+				"text": "20–44: also full examination, home investigation, consider an abdominal X-ray, contact a poison centre. Repeat after 2 weeks to 1 month."
+			},
+			{
+				"id": "em",
+				"text": "45 or more: also neurological examination and abdominal X-ray, with bowel decontamination if needed. Repeat as soon as possible."
+			},
+			{
+				"id": "adm",
+				"text": "Hospital at once with confusion, seizures or vomiting; consider it if the home is not safe or chelation is advised."
+			}
+		]
+	},
+	{
+		"id": "cdc-strongy-2024",
+		"authority": "cdc",
+		"title": "Clinical Care of Strongyloides",
+		"short": "CDC strongyloides 2024",
+		"url": "https://www.cdc.gov/strongyloides/hcp/clinical-care/index.html",
+		"published": "2024-02-16",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "scr",
+				"text": "Look for it before corticosteroids or other immunosuppression, before a transplant, with HTLV-1, blood cancers, lasting eosinophilia, or life or travel in affected areas."
+			},
+			{
+				"id": "iver",
+				"text": "Ivermectin 200 µg/kg by mouth once a day for 1–2 days."
+			},
+			{
+				"id": "con",
+				"text": "Caution with possible Loa loa infection, under 15 kg, in pregnancy and breastfeeding."
+			},
+			{
+				"id": "alb",
+				"text": "Alternative: albendazole 400 mg twice a day for 7 days, not in the first trimester."
+			},
+			{
+				"id": "hyp",
+				"text": "Severe spread: reduce immunosuppression if possible; ivermectin daily until stool and sputum are negative for 2 weeks."
+			},
+			{
+				"id": "fu",
+				"text": "Repeat stool tests 2–4 weeks after treatment; treat again if larvae come back."
+			}
+		]
+	},
+	{
+		"id": "cdc-sth-2024",
+		"authority": "cdc",
+		"title": "Clinical Care of Soil-transmitted Helminths",
+		"short": "CDC intestinal worms 2024",
+		"url": "https://www.cdc.gov/sth/hcp/clinical-care/index.html",
+		"published": "2024-06-03",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "asc",
+				"text": "Roundworm: albendazole 400 mg once; or mebendazole 500 mg once or 100 mg twice a day for 3 days; or ivermectin 150–200 µg/kg once."
+			},
+			{
+				"id": "whi",
+				"text": "Whipworm: albendazole 400 mg a day, mebendazole 100 mg twice a day, or ivermectin 200 µg/kg a day, each for 3 days."
+			},
+			{
+				"id": "hoo",
+				"text": "Hookworm: albendazole 400 mg once; or mebendazole 500 mg once or 100 mg twice a day for 3 days; or pyrantel 11 mg/kg, up to 1 g, for 3 days."
+			},
+			{
+				"id": "kid",
+				"text": "The same doses for children and adults; safety is less certain in the youngest."
+			},
+			{
+				"id": "preg",
+				"text": "Pregnancy: weigh the risk to the baby against the risk of waiting. WHO allows albendazole, mebendazole and pyrantel from the second trimester."
+			}
+		]
+	},
+	{
+		"id": "cdc-schisto-2024",
+		"authority": "cdc",
+		"title": "Clinical Care of Schistosomiasis",
+		"short": "CDC schistosomiasis 2024",
+		"url": "https://www.cdc.gov/schistosomiasis/hcp/treatment/",
+		"published": "2024-03-04",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "time",
+				"text": "Travellers: treat at least 6 to 8 weeks after the last contact with the water; the drug works on adult worms."
+			},
+			{
+				"id": "std",
+				"text": "S. mansoni, haematobium, intercalatum: praziquantel 40 mg/kg in 2 doses, one day."
+			},
+			{
+				"id": "asia",
+				"text": "S. japonicum, mekongi: praziquantel 60 mg/kg in 3 doses, one day."
+			},
+			{
+				"id": "fu",
+				"text": "Eggs before treatment: test again after 1–2 months. Light infections may need a second treatment after 2–4 weeks."
+			},
+			{
+				"id": "preg",
+				"text": "Pregnancy: weigh the risk; WHO encourages use in mass treatment."
+			}
+		]
+	},
+	{
+		"id": "cdc-clm-2024",
+		"authority": "cdc",
+		"title": "Clinical Care of Zoonotic Hookworm",
+		"short": "CDC creeping eruption 2024",
+		"url": "https://www.cdc.gov/zoonotic-hookworm/hcp/clinical-care/",
+		"published": "2024-02-21",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "self",
+				"text": "Most cases go away without treatment, usually within 5–6 weeks."
+			},
+			{
+				"id": "alb",
+				"text": "Albendazole 400 mg a day for 3–7 days; children over 2 years 3 days."
+			},
+			{
+				"id": "iver",
+				"text": "Ivermectin 200 µg/kg once, over 15 kg."
+			},
+			{
+				"id": "top",
+				"text": "Under 2 years or under 15 kg: a preparation on the skin may be used."
+			},
+			{
+				"id": "re",
+				"text": "Severe or returning cases, especially with folliculitis, may need more doses."
+			}
+		]
+	},
+	{
+		"id": "cdc-scabies-2023",
+		"authority": "cdc",
+		"title": "Clinical Care of Scabies",
+		"short": "CDC scabies 2023",
+		"url": "https://www.cdc.gov/scabies/hcp/clinical-care/index.html",
+		"published": "2023-12-18",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "per",
+				"text": "Permethrin 5% on all skin from the neck down, washed off after 8–14 hours; a second time after about a week may be needed."
+			},
+			{
+				"id": "iver",
+				"text": "Ivermectin 200 µg/kg with food, 2 doses 7–14 days apart."
+			},
+			{
+				"id": "cr",
+				"text": "Crusted: ivermectin and permethrin together. Ivermectin on days 1, 2, 8; or also 9 and 15; or also 22 and 29."
+			},
+			{
+				"id": "ker",
+				"text": "Crusts: a cream that softens them on days without permethrin."
+			},
+			{
+				"id": "inf",
+				"text": "Permethrin from 2 months; sulphur ointment is considered safe also in younger infants."
+			},
+			{
+				"id": "cau",
+				"text": "Ivermectin: safety not established under 15 kg or in pregnancy."
+			},
+			{
+				"id": "alt",
+				"text": "Others: crotamiton, sulphur, malathion, spinosad."
+			}
+		]
+	},
+	{
+		"id": "cdc-dengue-2026",
+		"authority": "cdc",
+		"title": "Clinical Care of Dengue",
+		"short": "CDC dengue 2026",
+		"url": "https://www.cdc.gov/dengue/hcp/clinical-care/index.html",
+		"published": "2026-04-15",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "warn",
+				"text": "Warning signs: severe belly pain, persistent vomiting, fluid in chest or belly, bleeding from mucous membranes, drowsiness or irritability, enlarged liver, rising haematocrit."
+			},
+			{
+				"id": "a",
+				"text": "Group A, no warning signs, drinking and passing urine: at home, fluids by mouth, daily follow-up."
+			},
+			{
+				"id": "b1",
+				"text": "Group B1, pregnancy, infancy, over 65 or other illness: hospital care as needed; drinks, or fluid by vein if not enough."
+			},
+			{
+				"id": "b2",
+				"text": "Group B2, warning signs: hospital, crystalloid by vein, close monitoring, less fluid as the leak stops."
+			},
+			{
+				"id": "c",
+				"text": "Group C, shock, breathing distress, severe bleeding or organ failure: intensive care, crystalloid boluses up to 3, then consider albumin; blood for significant bleeding."
+			},
+			{
+				"id": "no",
+				"text": "Paracetamol for fever. No aspirin or ibuprofen, no routine steroids, no preventive platelets."
+			},
+			{
+				"id": "crit",
+				"text": "The critical phase usually starts as the fever falls, 3–8 days after onset."
+			}
+		]
+	},
+	{
+		"id": "cdc-mtbi-child-2025",
+		"authority": "cdc",
+		"title": "Clinical Guidance for Pediatric Mild TBI",
+		"short": "CDC concussion in children 2025",
+		"url": "https://www.cdc.gov/traumatic-brain-injury/hcp/clinical-guidance/index.html",
+		"published": "2025-07-29",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "img",
+				"text": "Do not image routinely to diagnose a mild brain injury."
+			},
+			{
+				"id": "sc",
+				"text": "Use validated symptom scales for the age."
+			},
+			{
+				"id": "risk",
+				"text": "Assess risk factors for slow recovery."
+			},
+			{
+				"id": "inst",
+				"text": "Give instructions on return to activity that fit the symptoms."
+			},
+			{
+				"id": "rest",
+				"text": "Return step by step to activity other than sport after no more than 1–2 days of rest."
+			}
+		]
+	},
+	{
+		"id": "cdc-plague-2024",
+		"authority": "cdc",
+		"title": "Clinical Care of Plague",
+		"short": "CDC plague 2024",
+		"url": "https://www.cdc.gov/plague/hcp/clinical-care/index.html",
+		"published": "2024-05-15",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "now",
+				"text": "Start antibiotics as soon as plague is suspected, without waiting for the laboratory. Tell the health department at once."
+			},
+			{
+				"id": "pn",
+				"text": "Lung or blood infection: ciprofloxacin, levofloxacin, moxifloxacin, gentamicin or streptomycin."
+			},
+			{
+				"id": "bu",
+				"text": "Swollen glands or throat infection: the same drugs, or doxycycline."
+			},
+			{
+				"id": "preg",
+				"text": "Pregnancy: gentamicin with ciprofloxacin or levofloxacin."
+			},
+			{
+				"id": "dur",
+				"text": "10–14 days, longer with continuing fever."
+			},
+			{
+				"id": "pep",
+				"text": "After close contact under 6 feet with lung plague, or with body fluids: one drug for 7 days."
+			}
+		]
+	},
+	{
+		"id": "cdc-tularaemia-2026",
+		"authority": "cdc",
+		"title": "Clinical Care of Tularemia",
+		"short": "CDC tularaemia 2026",
+		"url": "https://www.cdc.gov/tularemia/hcp/clinical-care/index.html",
+		"published": "2026-01-16",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "sev",
+				"text": "Severe illness: consider starting with gentamicin; it can be combined with ciprofloxacin or doxycycline. No doxycycline alone."
+			},
+			{
+				"id": "std",
+				"text": "Adults: ciprofloxacin 750 mg by mouth every 12 hours or levofloxacin 750 mg a day, 10 days."
+			},
+			{
+				"id": "gen",
+				"text": "Gentamicin 6 mg/kg a day for adults, 10 days."
+			},
+			{
+				"id": "dox",
+				"text": "Doxycycline 200 mg, then 100 mg every 12 hours, 14–21 days; not when treatment is more than 2 weeks late."
+			},
+			{
+				"id": "kid",
+				"text": "Children have doses by weight for the same drugs."
+			}
+		]
+	},
+	{
+		"id": "va-ptsd-2023",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline: Management of Posttraumatic Stress Disorder and Acute Stress Disorder, provider summary",
+		"short": "VA/DoD PTSD 2023",
+		"url": "https://www.healthquality.va.gov/guidelines/MH/ptsd/VA-DoD-CPG-PTSD-Provider-Summary.pdf",
+		"published": "2023-06-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "scr",
+				"text": "Screen with the PC-PTSD-5.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "dx",
+				"text": "Confirm with a structured interview; symptoms for more than 1 month.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "asd",
+				"text": "Acute stress disorder, 3 days to 1 month: trauma-focused cognitive behavioural therapy.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "psy",
+				"text": "Individual psychotherapy rather than medicine.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "whi",
+				"text": "Cognitive processing therapy, EMDR or prolonged exposure.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "med",
+				"text": "Paroxetine, sertraline or venlafaxine.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "ben",
+				"text": "No benzodiazepines.",
+				"grade": "Strong against"
+			},
+			{
+				"id": "can",
+				"text": "No cannabis.",
+				"grade": "Strong against"
+			},
+			{
+				"id": "nig",
+				"text": "Prazosin for nightmares.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "vid",
+				"text": "Therapy by secure video works too, when validated for it.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "fu",
+				"text": "Judge psychotherapy after 4–8 sessions over 8–12 weeks, and a medicine after 8–12 weeks at a full dose.",
+				"grade": "Guidance"
+			}
+		]
+	},
+	{
+		"id": "va-bipolar-2023",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline: Management of Bipolar Disorder",
+		"short": "VA/DoD bipolar disorder 2023",
+		"url": "https://www.healthquality.va.gov/guidelines/MH/bd/VA-DOD-CPG-BD-Full-CPGFinal508.pdf",
+		"published": "2023-05-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "m1",
+				"text": "Acute mania: lithium or quetiapine alone.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "m2",
+				"text": "If not chosen: olanzapine, paliperidone or risperidone.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "m3",
+				"text": "Then: aripiprazole, asenapine, carbamazepine, cariprazine, haloperidol, valproate or ziprasidone.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "mc",
+				"text": "Not enough: lithium or valproate with an antipsychotic.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "d1",
+				"text": "Acute bipolar depression: quetiapine alone.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "d2",
+				"text": "If not chosen: cariprazine, lumateperone, lurasidone or olanzapine.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "d3",
+				"text": "Lamotrigine with lithium or quetiapine.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "ad",
+				"text": "Antidepressants: not enough evidence.",
+				"grade": "Neither for nor against"
+			},
+			{
+				"id": "pm",
+				"text": "Preventing mania: lithium or quetiapine.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "pd",
+				"text": "Preventing depression: lamotrigine.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "cb",
+				"text": "No valproate, carbamazepine or topiramate for people who could become pregnant.",
+				"grade": "Strong against"
+			},
+			{
+				"id": "li",
+				"text": "Stable and pregnant or planning: continue lithium at the lowest effective dose.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "psy",
+				"text": "Psychotherapy alongside medicine when not acutely manic.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "ect",
+				"text": "Electroconvulsive therapy when medicines fail or are not tolerated.",
+				"grade": "Algorithm"
+			}
+		]
+	},
+	{
+		"id": "va-sud-2021",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline: Management of Substance Use Disorders, provider summary",
+		"short": "VA/DoD substance use 2021",
+		"url": "https://www.healthquality.va.gov/guidelines/mh/sud/VADoDSUDCPGProviderSummary.pdf",
+		"published": "2021-08-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "brief",
+				"text": "Risky drinking without a disorder: one brief intervention.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "a1",
+				"text": "Moderate to severe alcohol use disorder: naltrexone or topiramate.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "a2",
+				"text": "Acamprosate or disulfiram.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "a3",
+				"text": "Gabapentin when the first choices fail or cannot be used.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "apsy",
+				"text": "Couples, cognitive behavioural, community reinforcement, motivational or 12-step treatment.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "peer",
+				"text": "Peer support and mutual help groups in early recovery from alcohol use disorder.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "wd",
+				"text": "No opioid withdrawal treatment without a plan for lasting medicine.",
+				"grade": "Strong against"
+			},
+			{
+				"id": "o1",
+				"text": "Opioid use disorder: buprenorphine/naloxone, or methadone in an accredited programme.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "o2",
+				"text": "Injected naltrexone once a month.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "cl",
+				"text": "Withdrawal when neither can be used: clonidine or lofexidine.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "coc",
+				"text": "Cocaine: cognitive behavioural or recovery-focused therapy, or contingency management with another behavioural treatment.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "met",
+				"text": "Amphetamine: contingency management with another behavioural treatment.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "can",
+				"text": "Cannabis: cognitive behavioural therapy, motivational therapy or both.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "nomed",
+				"text": "Medicines for stimulant or cannabis use disorder: not enough evidence.",
+				"grade": "Neither for nor against"
+			},
+			{
+				"id": "ben",
+				"text": "Benzodiazepines: taper slowly.",
+				"grade": "Strong for"
+			}
+		]
+	},
+	{
+		"id": "va-suicide-2024",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline: Assessment and Management of Patients at Risk for Suicide, provider summary",
+		"short": "VA/DoD suicide risk 2024",
+		"url": "https://www.healthquality.va.gov/guidelines/MH/srb/VADoD-CPG-Suicide-Risk-Provider-Summary-2024_Final_508.pdf",
+		"published": "2024-05-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "tool",
+				"text": "Use a validated screening tool.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "ass",
+				"text": "Assess thoughts, past self-harm, mental and physical illness, social situation and access to means.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "hi",
+				"text": "High acute risk: thoughts with intent and not able to stay safe alone. Usually hospital, with direct observation.",
+				"grade": "Sidebar"
+			},
+			{
+				"id": "mid",
+				"text": "Intermediate: thoughts, able to stay safe. Consider hospital, or frequent contact, a safety plan and reassessment.",
+				"grade": "Sidebar"
+			},
+			{
+				"id": "low",
+				"text": "Low: no intent or plan. Work on what can be changed, reassess as needed.",
+				"grade": "Sidebar"
+			},
+			{
+				"id": "mean",
+				"text": "Reduce access to lethal means.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "cbt",
+				"text": "Cognitive behavioural therapy for suicide prevention after suicidal behaviour in the past 6 months.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "clo",
+				"text": "Clozapine in schizophrenia with suicidal thoughts or attempts.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "ket",
+				"text": "Ketamine infusion for short-term relief of suicidal thoughts in major depression.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "card",
+				"text": "Regular caring messages for 12 months after a stay in hospital.",
+				"grade": "Weak for"
+			}
+		]
+	},
+	{
+		"id": "va-stroke-rehab-2024",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline: Management of Stroke Rehabilitation, provider summary",
+		"short": "VA/DoD stroke rehabilitation 2024",
+		"url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/stroke/VADOD-2024-Stroke-Rehab-CPG-Provider_Summary_final_508.pdf",
+		"published": "2024-07-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "task",
+				"text": "Practice of real tasks, repeated, for movement, walking and daily life.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "mir",
+				"text": "Mirror therapy for movement and for neglect of one side.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "rhy",
+				"text": "Rhythmic sound as an addition.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "nmes",
+				"text": "Electrical stimulation of muscles.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "bot",
+				"text": "Botulinum toxin for stiffness in one area.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "sw",
+				"text": "Chin tuck against resistance, and breathing muscle training, for swallowing.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "dep",
+				"text": "Depression: SSRI or SNRI, cognitive behavioural therapy or mindfulness.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "nod",
+				"text": "No antidepressant to prevent depression.",
+				"grade": "Weak against"
+			},
+			{
+				"id": "case",
+				"text": "Case management at discharge; support for patients and carers.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "tel",
+				"text": "Therapy in person or at a distance.",
+				"grade": "Weak for"
+			}
+		]
+	},
+	{
+		"id": "va-osa-2025",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline: Management of Chronic Insomnia Disorder and Obstructive Sleep Apnea, provider summary",
+		"short": "VA/DoD sleep apnoea 2025",
+		"url": "https://www.healthquality.va.gov/guidelines/CD/insomnia/I-OSA-CPG_2025-Provider-Summary_final_20250422.pdf",
+		"published": "2025-04-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "stop",
+				"text": "STOP questions: snoring, tiredness, observed pauses, high blood pressure. Two or more mean high risk.",
+				"grade": "Guidance"
+			},
+			{
+				"id": "test",
+				"text": "Sleep study in a laboratory or at home.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "rep",
+				"text": "Unclear home test: laboratory study or repeat.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "crit",
+				"text": "Sleep apnoea: 5 or more events an hour with symptoms, or 15 or more. Over 30 is severe.",
+				"grade": "Criteria"
+			},
+			{
+				"id": "pap",
+				"text": "Air pressure mask, jaw splint or referral for surgery, by what the patient values.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "mild",
+				"text": "Under 30 events: jaw splint or mask as first treatment.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "auto",
+				"text": "Self-adjusting rather than fixed pressure.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "wt",
+				"text": "Weight management with excess weight.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "pos",
+				"text": "Positional therapy when it happens on the back.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "hns",
+				"text": "Mask failed and 15 or more events: consider hypoglossal nerve stimulation.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "sup",
+				"text": "Education and support for using the mask.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "o2",
+				"text": "No oxygen as the only treatment.",
+				"grade": "Weak against"
+			},
+			{
+				"id": "sl",
+				"text": "Still sleepy with good use: modafinil, armodafinil or solriamfetol.",
+				"grade": "Weak for"
+			}
+		]
+	},
+	{
+		"id": "va-ckd-2025",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline: Primary Care Management of Chronic Kidney Disease, provider summary",
+		"short": "VA/DoD kidney disease 2025",
+		"url": "https://www.healthquality.va.gov/guidelines/CD/ckd/CKD-CPG_2025-Provider-Summary_final_20250509.pdf",
+		"published": "2025-05-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "who",
+				"text": "Test eGFR and urine albumin over 60 years, or with diabetes, high blood pressure or cardiovascular disease.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "crit",
+				"text": "Chronic: albumin 30 mg/g or more, or eGFR under 60, for at least 3 months.",
+				"grade": "Criteria"
+			},
+			{
+				"id": "cys",
+				"text": "eGFR under 60: consider adding cystatin C.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "kf",
+				"text": "Stages 3 to 5: use a kidney failure risk equation.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "ref",
+				"text": "Refer: eGFR under 30, fall of more than 5 a year, 5-year risk of kidney failure above 3–5%, heavy albuminuria, blood in urine with albumin, polycystic or genetic disease, age under 45, unclear cause.",
+				"grade": "Sidebar"
+			},
+			{
+				"id": "mon",
+				"text": "Repeat eGFR and albumin at least once a year, more often at higher risk.",
+				"grade": "Guidance"
+			},
+			{
+				"id": "pic",
+				"text": "Avoid arm catheters (PICC) when dialysis access may be needed.",
+				"grade": "Weak against"
+			},
+			{
+				"id": "bp",
+				"text": "eGFR under 60: intensive blood pressure treatment.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "ace",
+				"text": "High blood pressure and albumin over 30 mg/g: ACE inhibitor or ARB.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "add",
+				"text": "Then a thiazide or calcium channel blocker.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "sgl",
+				"text": "SGLT2 inhibitor with type 2 diabetes, albumin over 200 mg/g or heart failure.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "glp",
+				"text": "Type 2 diabetes with albuminuria: add a GLP-1 receptor agonist.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "fin",
+				"text": "Finerenone with type 2 diabetes, albumin over 30 mg/g, eGFR 25 or more, potassium under 4.8.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "st",
+				"text": "Statin when not on dialysis.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "cv",
+				"text": "Fluid by vein (isotonic) for people at high risk before contrast.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "nac",
+				"text": "No acetylcysteine.",
+				"grade": "Strong against"
+			}
+		]
+	},
+	{
+		"id": "va-lipids-2025",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline: Management of Dyslipidemia for Cardiovascular Risk Reduction, provider summary",
+		"short": "VA/DoD cholesterol 2025",
+		"url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/lipids/Lipids-CPG_2025-Provider-Summary_final_20260106.pdf",
+		"published": "2025-12-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "sec",
+				"text": "Known disease: high-intensity statin; or moderate statin with ezetimibe or a PCSK9 inhibitor.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "very",
+				"text": "Very high risk: strongest tolerated statin with ezetimibe, a PCSK9 inhibitor or both.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "def",
+				"text": "Very high risk: heart attack within 12 months or another event while on treatment, or LDL 70 mg/dl or more on treatment.",
+				"grade": "Sidebar"
+			},
+			{
+				"id": "tg",
+				"text": "Triglycerides 150 mg/dl or more on a statin: consider icosapent ethyl.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "low",
+				"text": "LDL under 30 mg/dl on treatment: go on.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "reh",
+				"text": "Cardiac rehabilitation after recent coronary disease.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "med",
+				"text": "Mediterranean diet.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "wash",
+				"text": "Statin not tolerated: pause, then try again with the same, another or a lower dose; then not every day.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "non",
+				"text": "No statin possible: bempedoic acid, ezetimibe, a fibrate or a PCSK9 antibody.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "liv",
+				"text": "Liver tests under 3 times the upper limit: statins as usual.",
+				"grade": "Weak for"
+			}
+		]
+	},
+	{
+		"id": "va-diabetes-2023",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline: Management of Type 2 Diabetes Mellitus, provider summary",
+		"short": "VA/DoD diabetes 2023",
+		"url": "https://www.healthquality.va.gov/guidelines/CD/diabetes/VADoD-Diabetes-CPG-Provider-Summary_final_508.pdf",
+		"published": "2023-05-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "ind",
+				"text": "Set an individual HbA1c range.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "most",
+				"text": "7.0–8.5% for most people, if safe.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "tab",
+				"text": "6.0–7.0% with more than 10–15 years of life expected and little damage; 7.0–8.5% with other illnesses or moderate damage; 8.0–9.0% with less than 5 years.",
+				"grade": "Table"
+			},
+			{
+				"id": "hyp",
+				"text": "Consider higher targets when treatment causes low blood sugar.",
+				"grade": "Table"
+			},
+			{
+				"id": "cgm",
+				"text": "Continuous glucose monitoring on insulin when not at goal.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "cvd",
+				"text": "Artery disease: GLP-1 agonist or SGLT2 inhibitor with proven benefit.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "hf",
+				"text": "Heart failure: SGLT2 inhibitor.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "ckd",
+				"text": "Kidney disease: SGLT2 inhibitor; GLP-1 agonist when it does not suit.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "even",
+				"text": "Also when HbA1c is already at target.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "old",
+				"text": "Prefer other drugs to insulin, sulfonylureas and glinides, especially from 65 years.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "met",
+				"text": "Metformin: not with eGFR under 30, not started under 45.",
+				"grade": "Table"
+			},
+			{
+				"id": "edu",
+				"text": "Education in self-management.",
+				"grade": "Strong for"
+			}
+		]
+	},
+	{
+		"id": "va-mtbi-2021",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline: Management and Rehabilitation of Post-Acute Mild Traumatic Brain Injury, provider summary",
+		"short": "VA/DoD concussion 2021",
+		"url": "https://www.healthquality.va.gov/guidelines/Rehab/mtbi/VADODmTBICPGProviderSummaryFinal508.pdf",
+		"published": "2021-06-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "def",
+				"text": "Mild: unconscious up to 30 minutes, altered up to 24 hours, memory loss up to 1 day, normal scan.",
+				"grade": "Sidebar"
+			},
+			{
+				"id": "red",
+				"text": "Refer at once: falling alertness, unequal pupils, seizures, repeated vomiting, weakness or numbness, double vision, worse headache, slurred speech, changed behaviour.",
+				"grade": "Sidebar"
+			},
+			{
+				"id": "pc",
+				"text": "Primary care, symptom by symptom.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "new",
+				"text": "New symptoms after 30 days: look for other causes.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "img",
+				"text": "No scans, blood markers or EEG for routine care.",
+				"grade": "Weak against"
+			},
+			{
+				"id": "np",
+				"text": "No full neuropsychological testing in the first 30 days.",
+				"grade": "Weak against"
+			},
+			{
+				"id": "cog",
+				"text": "Short trial of cognitive rehabilitation led by a clinician.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "ves",
+				"text": "Balance and position exercises for dizziness.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "psy",
+				"text": "Treat depression, PTSD and other conditions as usual.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "hbo",
+				"text": "No hyperbaric oxygen.",
+				"grade": "Strong against"
+			}
+		]
+	},
+	{
+		"id": "va-cmi-2021",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline: Management of Chronic Multisymptom Illness, provider summary",
+		"short": "VA/DoD chronic multisymptom illness 2021",
+		"url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MR/cmi/VADODCMICPGProviderSummaryFinal508.pdf",
+		"published": "2021-05-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "def",
+				"text": "Several lasting symptoms in more than one body system for over 6 months that limit daily life.",
+				"grade": "Sidebar"
+			},
+			{
+				"id": "ass",
+				"text": "History, psychosocial assessment, examination; only tests that add something.",
+				"grade": "Sidebar"
+			},
+			{
+				"id": "cbt",
+				"text": "Cognitive behavioural therapy.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "mind",
+				"text": "Mindfulness.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "op",
+				"text": "No long-term opioids.",
+				"grade": "Strong against"
+			},
+			{
+				"id": "fms",
+				"text": "Fibromyalgia type: exercise, yoga or tai chi, acupuncture; SNRI or pregabalin.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "ns",
+				"text": "No anti-inflammatory drugs for long-term pain.",
+				"grade": "Weak against"
+			},
+			{
+				"id": "ibs",
+				"text": "Bowel type: rifaximin 14 days without constipation; linaclotide or plecanatide when laxatives fail.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "cfs",
+				"text": "Chronic fatigue type: no stimulants.",
+				"grade": "Strong against"
+			}
+		]
+	},
+	{
+		"id": "va-amputation-2024",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline: Rehabilitation of Individuals with Lower Limb Amputation, provider summary",
+		"short": "VA/DoD leg amputation 2025",
+		"url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Rehab/amp/LLA-CPG_2024-Provider-Summary_final_20250110.pdf",
+		"published": "2025-01-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "pre",
+				"text": "Before: assess mood, thinking, smoking and other illnesses; peer support and education.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "cath",
+				"text": "A catheter beside the nerve during surgery to reduce pain.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "dre",
+				"text": "Rigid or semi-rigid dressing below the knee.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "reh",
+				"text": "Inpatient rehabilitation rather than nursing care or home.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "ex",
+				"text": "Individual training with exercise and walking.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "mir",
+				"text": "Mirror therapy for phantom pain.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "pain",
+				"text": "Severe lasting phantom pain: anaesthetic through a nerve catheter.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "drug",
+				"text": "Medicines for phantom pain: not enough evidence.",
+				"grade": "Neither for nor against"
+			},
+			{
+				"id": "knee",
+				"text": "Microprocessor knee for those who walk with a prosthesis.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "foot",
+				"text": "Energy-storing or microprocessor foot rather than a simple one.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "oss",
+				"text": "Bone-anchored prosthesis for suitable people with amputation above the knee.",
+				"grade": "Weak for"
+			}
+		]
+	},
+	{
+		"id": "va-tinnitus-2024",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline: Management of Tinnitus",
+		"short": "VA/DoD tinnitus 2024",
+		"url": "https://www.healthquality.va.gov/guidelines/CD/tinnitus/VADoD-CPG-Tinnitus-Full-CPG-2024_Final_508.pdf",
+		"published": "2024-06-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "em",
+				"text": "Emergency: facial weakness, severe vertigo or signs of stroke; thoughts of suicide.",
+				"grade": "Sidebar"
+			},
+			{
+				"id": "day",
+				"text": "Same day or within 24 hours: sudden hearing loss, or recent injury to head, neck or ear.",
+				"grade": "Sidebar"
+			},
+			{
+				"id": "urg",
+				"text": "Soon: ear pain or discharge, balance symptoms, sudden pulsating noise.",
+				"grade": "Sidebar"
+			},
+			{
+				"id": "non",
+				"text": "Hearing difficulty: audiology. Low mood or poor sleep: mental health care. Jaw or neck: dentist or physiotherapist.",
+				"grade": "Sidebar"
+			},
+			{
+				"id": "edu",
+				"text": "Education and counselling.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "aid",
+				"text": "Hearing aids with hearing loss.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "cbt",
+				"text": "Cognitive behavioural therapy, also with sound therapy.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "snd",
+				"text": "Use of sound.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "ci",
+				"text": "Cochlear implant when it is suitable for the hearing loss.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "no",
+				"text": "No ginkgo, supplements, laser or medicines for the tinnitus itself.",
+				"grade": "Weak against"
+			}
+		]
+	},
+	{
+		"id": "va-pregnancy-2023",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline: Management of Pregnancy, provider summary",
+		"short": "VA/DoD pregnancy 2023",
+		"url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WH/up/VA-DOD-CPG-Pregnancy-Provider-Summary_final_508.pdf",
+		"published": "2023-07-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "first",
+				"text": "First visit: blood tests, dating ultrasound, risk assessment.",
+				"grade": "Schedule"
+			},
+			{
+				"id": "nipt",
+				"text": "Cell-free DNA test as the screening test of choice with one baby.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "twin",
+				"text": "Also suggested for twins.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "asp",
+				"text": "At risk of pre-eclampsia: aspirin at or before 16 weeks.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "dose",
+				"text": "100–150 mg a day.",
+				"grade": "Weak for"
+			},
+			{
+				"id": "vis",
+				"text": "First uncomplicated pregnancy: every 4 weeks to 28 weeks, every 2 weeks to 36, then every week.",
+				"grade": "Schedule"
+			},
+			{
+				"id": "mid",
+				"text": "24–28 weeks: glucose test. About 28 weeks: anaemia, and anti-D when Rh negative. 27–36 weeks: whooping cough vaccine.",
+				"grade": "Schedule"
+			},
+			{
+				"id": "late",
+				"text": "36 weeks: position of the baby and group B streptococcus test; breech: offer turning at 37 weeks.",
+				"grade": "Schedule"
+			},
+			{
+				"id": "41",
+				"text": "Offer a planned birth at 41 weeks.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "men",
+				"text": "Screen for depression, and for tobacco, alcohol and drugs.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "post",
+				"text": "After the birth: contact within 3 weeks, full visit by 12 weeks; blood pressure at 7–10 days with high blood pressure.",
+				"grade": "Schedule"
+			},
+			{
+				"id": "fib",
+				"text": "Signs of early labour at 24–34 weeks: fetal fibronectin test.",
+				"grade": "Strong for"
+			},
+			{
+				"id": "prog",
+				"text": "Short cervix or earlier preterm birth: vaginal progesterone or a stitch.",
+				"grade": "Weak for"
+			}
+		]
+	},
+	{
+		"id": "nhmrc-alcohol-2020",
+		"authority": "nhmrc",
+		"title": "Australian guidelines to reduce health risks from drinking alcohol",
+		"short": "NHMRC alcohol 2020",
+		"url": "https://www.nhmrc.gov.au/sites/default/files/2022-07/Australian-guidelines-to-reduce-health-risks-from-drinking-alcohol.pdf",
+		"published": "2020-12-01",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "ad",
+				"text": "Healthy adults: no more than 10 standard drinks a week and no more than 4 on any one day.",
+				"grade": "Guideline 1"
+			},
+			{
+				"id": "gr",
+				"text": "At greater risk: 18 to 25 years, over 60, mental or physical illness, family history of dependence, other drugs or medicines that interact.",
+				"grade": "Guideline 1"
+			},
+			{
+				"id": "kid",
+				"text": "Under 18: no alcohol.",
+				"grade": "Guideline 2"
+			},
+			{
+				"id": "preg",
+				"text": "Pregnant or planning a pregnancy: no alcohol.",
+				"grade": "Guideline 3"
+			},
+			{
+				"id": "bf",
+				"text": "Breastfeeding: not drinking is safest for the baby.",
+				"grade": "Guideline 3"
+			}
+		]
+	},
+	{
+		"id": "nhmrc-infection-2019",
+		"authority": "nhmrc",
+		"title": "Australian Guidelines for the Prevention and Control of Infection in Healthcare",
+		"short": "NHMRC infection control 2019",
+		"url": "https://www.safetyandquality.gov.au/sites/default/files/2026-05/australian-guidelines-for-the-prevention-and-control-of-infection-in-healthcare.pdf",
+		"published": "2019-05-01",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-27",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "std",
+				"text": "Standard precautions for everybody, whatever the infection."
+			},
+			{
+				"id": "hh",
+				"text": "Hand hygiene before touching a patient, before a procedure, after a procedure or body fluid, after touching a patient, and after touching the surroundings."
+			},
+			{
+				"id": "rub",
+				"text": "Alcohol hand rub for routine use; soap and water when hands are visibly dirty."
+			},
+			{
+				"id": "con",
+				"text": "Contact: gloves, gown, own or single-use equipment."
+			},
+			{
+				"id": "dro",
+				"text": "Droplet: surgical mask on entering; single room is good practice."
+			},
+			{
+				"id": "air",
+				"text": "Airborne: fitted P2 respirator; negative pressure room is good practice."
+			},
+			{
+				"id": "cd",
+				"text": "C. difficile without intact gloves: soap and water. Bleach for the final cleaning of the room."
+			}
+		]
 	}
 ]

@@ -973,6 +973,45 @@
 		"checked": "2026-12-27"
 	},
 	{
+		"id": "ukhsa",
+		"name": "UK Health Security Agency",
+		"short": "UKHSA",
+		"site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
+		"region": "United Kingdom",
+		"licence": "Open Government Licence 3.0",
+		"terms": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+		"use": "adapt",
+		"conditions": "Credit to the agency; no official status may be suggested; not for content that belongs to others.",
+		"disclaimer": "Contains public sector information licensed under the Open Government Licence v3.0. The UK Health Security Agency did not make or endorse this adaptation.",
+		"checked": "2026-12-27"
+	},
+	{
+		"id": "va-dod",
+		"name": "US Department of Veterans Affairs and Department of Defense",
+		"short": "VA/DoD",
+		"site": "https://www.healthquality.va.gov/",
+		"region": "United States",
+		"licence": "Public domain in the United States",
+		"terms": "https://department.va.gov/copyright-policy/",
+		"use": "adapt",
+		"conditions": "Credit to the departments; no endorsement may be suggested; not for content that belongs to others.",
+		"disclaimer": "Source: VA/DoD Clinical Practice Guidelines. The departments did not make or endorse this adaptation.",
+		"checked": "2026-12-27"
+	},
+	{
+		"id": "nhmrc",
+		"name": "National Health and Medical Research Council",
+		"short": "NHMRC",
+		"site": "https://www.nhmrc.gov.au/",
+		"region": "Australia",
+		"licence": "CC BY 4.0",
+		"terms": "https://creativecommons.org/licenses/by/4.0/",
+		"use": "adapt",
+		"conditions": "Credit to NHMRC; not for its logo, the Coat of Arms or content that belongs to others.",
+		"disclaimer": "Source: National Health and Medical Research Council. It did not make or endorse this adaptation.",
+		"checked": "2026-12-27"
+	},
+	{
 		"id": "sign",
 		"name": "Scottish Intercollegiate Guidelines Network",
 		"short": "SIGN",
