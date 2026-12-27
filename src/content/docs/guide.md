@@ -4,7 +4,7 @@ title: Adding a diagram
 
 One `.md` file in `src/content/surfaces/` is one diagram. Copy `hypertension-screening.md` to begin. The build stops, and says why, when something below is missing.
 
-1. **Check the licence.** The organisation must be in `src/data/authorities.json` with `"use": "adapt"`. With `"use": "link"` its guidelines can only be linked to.
+1. **Check the licence.** The organisation must be in `src/data/authorities.json` with `"use": "adapt"`. With `"use": "link"` its guidelines can only be linked to. For guidelines published as journal articles, the licence of the article itself decides: CC BY, BY-NC and BY-NC-SA allow a diagram, a licence with ND does not.
 2. **Record the document** in `src/data/documents.json`: its version, `license` and recommendations, each with an `id`. Status goes from `found` to `allowed`, `drafted` and `reviewed`; `superseded` puts a warning on its diagrams.
 3. **Name the licence of the diagram** with `license:`, the name of a file in `licenses/`. A diagram made from a share-alike document (WHO) must keep the licence of the document. For a new licence, add its file.
 4. **Draw** the flowchart in a `mermaid` block, with about 15 boxes at most. `click treat "/diagrams/<file name>"` makes a box open another diagram.

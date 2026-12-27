@@ -119,9 +119,18 @@ const evidenceColumn = z.object({
 /** The headings of the list of diagrams, in the order in which they are shown. Each diagram has one. */
 export const TOPICS = [
 	'Heart and circulation',
+	'Lungs and breathing',
+	'Digestive system',
+	'Kidneys and urinary tract',
+	'Hormones',
 	'Metabolism and weight',
+	'Blood',
 	'Cancer',
 	'Infections',
+	'Emergencies and surgery',
+	'Brain and nerves',
+	'Eyes, ears, nose and teeth',
+	'Skin and allergy',
 	'Sexual health',
 	'Pregnancy and newborn',
 	'Children and adolescents',
