@@ -4,6 +4,7 @@ license: uspstf
 diagram:
   summary: "How adults are screened for depression, and what follows a positive screen."
   topic: Mental health and substance use
+  anamnesis: Mental health questions
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: Depressive disorder }, { name: Suicide }]

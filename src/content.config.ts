@@ -138,10 +138,27 @@ export const TOPICS = [
 	'Bones, joints and pain',
 ] as const;
 
+/** The categories of "Anamnesis", the part of the list for history taking: what to ask, and what the answers mean. */
+export const ANAMNESIS = [
+	'How to take a history',
+	'Asking about a symptom',
+	'Warning signs',
+	'Medicines and allergies',
+	'Family history',
+	'Habits, home, work and travel',
+	'Mental health questions',
+	'Sexual and reproductive history',
+	'Children and adolescents',
+	'Older people',
+	'Before surgery',
+] as const;
+
 /** What makes a surface a guideline diagram: how it is indexed, reviewed and traced to its sources. */
 const diagram = z.object({
 	summary: z.string(),
 	topic: z.enum(TOPICS),
+	// For a diagram about taking a history: its category under "Anamnesis", where it is listed instead of under its topic.
+	anamnesis: z.enum(ANAMNESIS).optional(),
 	status: z.enum(['draft', 'reviewed']).default('draft'),
 	drafted: z.coerce.date(),
 	reviewedBy: z.string().optional(),
@@ -198,7 +215,8 @@ export const collections = {
 			title: z.string(),
 			short: z.string(),
 			url: z.url(),
-			published: z.coerce.date(),
+			// Left out when the document gives no date.
+			published: z.coerce.date().optional(),
 			license: reference('licenses'),
 			status: z.enum(['found', 'allowed', 'drafted', 'reviewed', 'superseded']),
 			checked: z.coerce.date(),

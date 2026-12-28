@@ -13,7 +13,7 @@ const superseded = documents.filter((x) => x.status === 'superseded');
 {superseded.map((x) => <p class="draft">A newer version replaces {x.short}.</p>)}
 <p>{d.summary}</p>
 <p class="small">
-	Adapted from {documents.map((x, i) => <>{i > 0 && ', '}<a href={x.url} target="_blank" rel="noopener">{x.title}</a> ({x.published.getUTCFullYear()}, <a href={license(x.license.id, x.short).href}>{license(x.license.id, x.short).name}</a>)</>)}. {authorities.map((a) => a.disclaimer).join(' ')}
+	Adapted from {documents.map((x, i) => <>{i > 0 && ', '}<a href={x.url} target="_blank" rel="noopener">{x.title}</a> ({x.published?.getUTCFullYear() ?? 'no date'}, <a href={license(x.license.id, x.short).href}>{license(x.license.id, x.short).name}</a>)</>)}. {authorities.map((a) => a.disclaimer).join(' ')}
 </p>
 
 <style>

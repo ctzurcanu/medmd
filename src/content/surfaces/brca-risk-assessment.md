@@ -4,6 +4,7 @@ license: uspstf
 diagram:
   summary: "Which women are assessed for BRCA1/2 mutations, and in which order counselling and testing come."
   topic: Cancer
+  anamnesis: Family history
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: Breast neoplasms }, { name: Ovarian neoplasms }, { name: Hereditary breast and ovarian cancer syndrome }]

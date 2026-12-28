@@ -4,6 +4,7 @@ license: ogl-3.0
 diagram:
   summary: 'First steps for fever after travel or contact.'
   topic: Infections
+  anamnesis: "Habits, home, work and travel"
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Viral haemorrhagic fever' }, { name: 'Ebola disease' }, { name: 'Lassa fever' }]

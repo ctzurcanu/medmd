@@ -1,0 +1,18 @@
+---
+/** A heading of the list of diagrams on the home page: its diagrams with their summaries, or the groups below it. */
+import type { diagrams } from '../lib/library';
+
+interface Group {
+	name: string;
+	entries: typeof diagrams;
+}
+type Props = Group & { groups?: Group[] };
+const { name, entries, groups } = Astro.props;
+---
+
+<details>
+	<summary>{name} ({entries.length})</summary>
+	{groups
+		? groups.map((g) => <Astro.self {...g} />)
+		: <ul>{entries.map((d) => <li><a href={d.href}>{d.title}</a>{d.diagram.status === 'draft' && ' (draft)'}<br />{d.diagram.summary}</li>)}</ul>}
+</details>

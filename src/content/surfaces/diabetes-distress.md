@@ -4,6 +4,7 @@ license: cc-by-4.0
 diagram:
   summary: 'Worn out by diabetes: ask and help.'
   topic: Hormones
+  anamnesis: Mental health questions
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Diabetes mellitus' }, { name: 'Psychological distress' }]

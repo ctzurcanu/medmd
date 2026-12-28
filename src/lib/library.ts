@@ -5,7 +5,7 @@
  * does not exist, or a document whose terms do not allow diagrams to be made from it.
  */
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { TOPICS } from '../content.config';
+import { ANAMNESIS, TOPICS } from '../content.config';
 
 export type Surface = CollectionEntry<'surfaces'>;
 export type Diagram = NonNullable<Surface['data']['diagram']>;
@@ -94,8 +94,20 @@ export const diagrams = surfaces
 	})
 	.sort((a, b) => a.title.localeCompare(b.title));
 
-/** The diagrams under their topics, in the order of TOPICS. */
-export const topics = TOPICS.map((name) => ({ name, entries: diagrams.filter((d) => d.diagram.topic === name) })).filter((t) => t.entries.length);
+const group = <T extends string>(names: readonly T[], of: (d: (typeof diagrams)[number]) => T | undefined) =>
+	names.map((name) => ({ name, entries: diagrams.filter((d) => of(d) === name) })).filter((t) => t.entries.length);
+
+/** The diagrams about taking a history, under their categories, in the order of ANAMNESIS. */
+export const anamnesis = group(ANAMNESIS, (d) => d.diagram.anamnesis);
+
+/** The other diagrams under their topics, in the order of TOPICS. */
+export const topics = group(TOPICS, (d) => (d.diagram.anamnesis ? undefined : d.diagram.topic));
+
+/** The list of diagrams: each entry is a topic, or a group of categories. Every diagram is in it once. */
+export const tree = [
+	{ name: 'Anamnesis', groups: anamnesis, entries: anamnesis.flatMap((a) => a.entries) },
+	...topics.map((t) => ({ ...t, groups: undefined })),
+].filter((t) => t.entries.length);
 
 /** The other surfaces: the anatomy atlas and other tools. */
 export const tools = surfaces.filter((s) => !s.data.diagram).map((s) => ({ id: s.id, title: text(s.data.title), href: `${base}tools/${s.id}` }));

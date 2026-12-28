@@ -25015,5 +25015,5341 @@
 				"text": "No symptoms: no treatment."
 			}
 		]
+	},
+	{
+		"id": "nci-adrenal",
+		"authority": "nci",
+		"title": "Adrenocortical carcinoma (treatment information)",
+		"short": "NCI: adrenocortical carcinoma",
+		"url": "https://www.cancer.gov/types/adrenocortical/treatment/by-stage",
+		"published": "2025-02-14",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Stages I to III: surgery that removes the adrenal gland, with lymph nodes that are larger than normal."
+			},
+			{
+				"id": "b",
+				"text": "Stage III: also a study of radiation."
+			},
+			{
+				"id": "c",
+				"text": "Stage IV and return: chemotherapy, radiation or surgery to relieve symptoms, or a study."
+			},
+			{
+				"id": "d",
+				"text": "Tests: urine cortisol, dexamethasone tests, blood hormones, CT, MRI; a MIBG scan to tell it from phaeochromocytoma."
+			}
+		]
+	},
+	{
+		"id": "nci-parathyroid",
+		"authority": "nci",
+		"title": "Parathyroid cancer (treatment information)",
+		"short": "NCI: parathyroid cancer",
+		"url": "https://www.cancer.gov/types/parathyroid/patient/parathyroid-treatment-pdq",
+		"published": "2025-03-07",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Tests: calcium and parathyroid hormone in the blood, sestamibi scan, ultrasound, CT."
+			},
+			{
+				"id": "b",
+				"text": "Control the calcium before surgery; it can be more dangerous than the cancer."
+			},
+			{
+				"id": "c",
+				"text": "Fluids into a vein, medicines that raise urine output, and medicines that stop the gland making hormone."
+			},
+			{
+				"id": "d",
+				"text": "Localised: remove the gland together with the tissue around it, sometimes with radiation."
+			},
+			{
+				"id": "e",
+				"text": "Spread or return: remove what can be removed, radiation, chemotherapy, supportive care."
+			},
+			{
+				"id": "f",
+				"text": "Check-ups for life; rising calcium may be the first sign of return."
+			}
+		]
+	},
+	{
+		"id": "nci-pituitary",
+		"authority": "nci",
+		"title": "Pituitary tumours (treatment information)",
+		"short": "NCI: pituitary tumours",
+		"url": "https://www.cancer.gov/types/pituitary/treatment",
+		"published": "2025-03-28",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Makes no hormone: surgery through the nose when possible, then watchful waiting; radiation if it returns."
+			},
+			{
+				"id": "b",
+				"text": "Makes prolactin: medicine; surgery when medicine does not work or is not tolerated."
+			},
+			{
+				"id": "c",
+				"text": "Makes ACTH, growth hormone or TSH: surgery, with or without radiation, and medicine."
+			},
+			{
+				"id": "d",
+				"text": "Cancer of the pituitary: treatment against symptoms, surgery, radiation, chemotherapy."
+			},
+			{
+				"id": "e",
+				"text": "Return: radiation."
+			}
+		]
+	},
+	{
+		"id": "nci-pnet",
+		"authority": "nci",
+		"title": "Pancreatic neuroendocrine tumours (treatment information)",
+		"short": "NCI: pancreatic neuroendocrine tumours",
+		"url": "https://www.cancer.gov/types/pancreatic/neuroendocrine-tumors/treatment",
+		"published": "2026-07-31",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Gastrinoma: surgery, and acid blockers."
+			},
+			{
+				"id": "b",
+				"text": "Insulinoma: mostly benign; remove it to stop low blood sugar."
+			},
+			{
+				"id": "c",
+				"text": "Glucagonoma and VIPoma: treat the symptoms first with somatostatin medicine and fluids, then surgery."
+			},
+			{
+				"id": "d",
+				"text": "Makes no hormone: small and slow ones can be watched; larger or fast ones are operated on."
+			},
+			{
+				"id": "e",
+				"text": "Spread: somatostatin medicine, targeted medicine, radionuclide treatment, chemotherapy, treatment of the liver."
+			}
+		]
+	},
+	{
+		"id": "nci-hepatoblastoma",
+		"authority": "nci",
+		"title": "Hepatoblastoma (treatment information)",
+		"short": "NCI: hepatoblastoma",
+		"url": "https://www.cancer.gov/types/liver/childhood-liver-cancer/hepatoblastoma",
+		"published": "2025-02-21",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Alpha-fetoprotein (AFP) in the blood; ultrasound, MRI, CT of the chest."
+			},
+			{
+				"id": "b",
+				"text": "PRETEXT groups I to IV: how many of the four parts of the liver are affected."
+			},
+			{
+				"id": "c",
+				"text": "Can be removed: surgery, then chemotherapy; one mild type may only be watched."
+			},
+			{
+				"id": "d",
+				"text": "Cannot be removed: chemotherapy first, then surgery or liver transplant."
+			},
+			{
+				"id": "e",
+				"text": "Spread: chemotherapy, then removal of what remains."
+			},
+			{
+				"id": "f",
+				"text": "Children at risk: AFP and ultrasound every 3 months until 4 years."
+			}
+		]
+	},
+	{
+		"id": "nci-extragonadal",
+		"authority": "nci",
+		"title": "Extragonadal germ cell tumours (treatment information)",
+		"short": "NCI: extragonadal germ cell tumours",
+		"url": "https://www.cancer.gov/types/extragonadal-germ-cell/patient/extragonadal-treatment-pdq",
+		"published": "2025-02-19",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "AFP, beta-hCG and LDH in the blood help to tell seminoma from nonseminoma."
+			},
+			{
+				"id": "b",
+				"text": "Benign teratoma: surgery."
+			},
+			{
+				"id": "c",
+				"text": "Seminoma: small and in one place, radiation; larger or spread, chemotherapy."
+			},
+			{
+				"id": "d",
+				"text": "What remains after chemotherapy: under 3 cm watch; larger, surgery or watch."
+			},
+			{
+				"id": "e",
+				"text": "Nonseminoma: combined chemotherapy, then surgery for what remains."
+			},
+			{
+				"id": "f",
+				"text": "Return: chemotherapy, or a study with high doses and stem cells."
+			}
+		]
+	},
+	{
+		"id": "nci-gct-child",
+		"authority": "nci",
+		"title": "Childhood extracranial germ cell tumours (treatment information)",
+		"short": "NCI: childhood extracranial germ cell tumours",
+		"url": "https://www.cancer.gov/types/extracranial-germ-cell/patient/germ-cell-treatment-pdq",
+		"published": "2026-10-28",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "AFP and beta-hCG are the markers."
+			},
+			{
+				"id": "b",
+				"text": "Mature teratoma: surgery, then watching."
+			},
+			{
+				"id": "c",
+				"text": "Immature teratoma: surgery; small children are watched, adolescents may get chemotherapy."
+			},
+			{
+				"id": "d",
+				"text": "Testicle, boys under 11, stage I: removal, then watching."
+			},
+			{
+				"id": "e",
+				"text": "Stages II to IV: removal, chemotherapy, and surgery again for what remains."
+			},
+			{
+				"id": "f",
+				"text": "Teratoma at the tail bone can return, about half of those as cancer: follow-up matters, mostly the first 3 years."
+			}
+		]
+	},
+	{
+		"id": "nci-ovary-gct",
+		"authority": "nci",
+		"title": "Ovarian germ cell tumours (treatment information)",
+		"short": "NCI: ovarian germ cell tumours",
+		"url": "https://www.cancer.gov/types/ovarian/ovarian-cancer-types/germ-cell-tumors",
+		"published": "2026-11-10",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Pelvic examination, ultrasound or CT, and markers: hCG, AFP, LDH."
+			},
+			{
+				"id": "b",
+				"text": "Mostly in one ovary and found early: surgery that keeps fertility."
+			},
+			{
+				"id": "c",
+				"text": "Malignant: very sensitive to chemotherapy with platinum, which can cure."
+			},
+			{
+				"id": "d",
+				"text": "Dysgerminoma: radiation when chemotherapy is not possible; radiation does not work for the other types."
+			},
+			{
+				"id": "e",
+				"text": "Only surgery can prove what it is."
+			}
+		]
+	},
+	{
+		"id": "nci-uterine-sarcoma",
+		"authority": "nci",
+		"title": "Uterine sarcoma (treatment information)",
+		"short": "NCI: uterine sarcoma",
+		"url": "https://www.cancer.gov/types/uterine/sarcoma/treatment/by-stage",
+		"published": "2025-03-14",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Stages I and II: removal of womb, both ovaries and tubes, and lymph nodes; sometimes radiation of the pelvis or chemotherapy after it."
+			},
+			{
+				"id": "b",
+				"text": "Stage III: the same, and removal of all tumour that is found."
+			},
+			{
+				"id": "c",
+				"text": "Stage IV and return: no standard treatment; a study with chemotherapy."
+			},
+			{
+				"id": "d",
+				"text": "Carcinosarcoma that returns: radiation against symptoms, hormone treatment or a study."
+			}
+		]
+	},
+	{
+		"id": "nci-sinus",
+		"authority": "nci",
+		"title": "Paranasal sinus and nasal cavity cancer (treatment information)",
+		"short": "NCI: paranasal sinus and nasal cavity cancer",
+		"url": "https://www.cancer.gov/types/head-and-neck/patient/adult/paranasal-sinus-treatment-pdq",
+		"published": "2026-10-28",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Signs: one blocked side, nosebleeds, numb face, double vision, loose upper teeth."
+			},
+			{
+				"id": "b",
+				"text": "Nasoscopy, CT, MRI, biopsy."
+			},
+			{
+				"id": "c",
+				"text": "Stages I and II: surgery, radiation or both, depending on the place."
+			},
+			{
+				"id": "d",
+				"text": "Stages III and IV: surgery with radiation, or chemotherapy with radiation."
+			},
+			{
+				"id": "e",
+				"text": "Sphenoid sinus: radiation, as for the nasopharynx."
+			},
+			{
+				"id": "f",
+				"text": "Inverting papilloma: surgery, with or without radiation."
+			}
+		]
+	},
+	{
+		"id": "nci-occult-neck",
+		"authority": "nci",
+		"title": "Metastatic squamous neck cancer with unknown primary (treatment information)",
+		"short": "NCI: metastatic squamous neck cancer with unknown primary",
+		"url": "https://www.cancer.gov/types/head-and-neck/patient/adult/metastatic-squamous-neck-treatment-pdq",
+		"published": "2025-03-14",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Needle biopsy of the lump; test for HPV and Epstein-Barr virus."
+			},
+			{
+				"id": "b",
+				"text": "Search: endoscopy, MRI, CT, PET scan."
+			},
+			{
+				"id": "c",
+				"text": "Removal of the tonsils to look for the source."
+			},
+			{
+				"id": "d",
+				"text": "Treatment: radiation, neck surgery, or both."
+			},
+			{
+				"id": "e",
+				"text": "Return: usually within a study."
+			}
+		]
+	},
+	{
+		"id": "nci-urethra",
+		"authority": "nci",
+		"title": "Urethral cancer (treatment information)",
+		"short": "NCI: urethral cancer",
+		"url": "https://www.cancer.gov/types/urethral/patient/urethral-treatment-pdq",
+		"published": "2022-10-07",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Signs: weak stream, blood, discharge, lump in the groin."
+			},
+			{
+				"id": "b",
+				"text": "Tests: urine cells, ureteroscopy, biopsy, CT, MRI."
+			},
+			{
+				"id": "c",
+				"text": "Near the opening, on the surface: removal through the urethra, laser, local surgery or radiation."
+			},
+			{
+				"id": "d",
+				"text": "Near the bladder: usually deep; radiation with or without chemotherapy, then large surgery with urinary diversion."
+			},
+			{
+				"id": "e",
+				"text": "Spread: chemotherapy."
+			},
+			{
+				"id": "f",
+				"text": "Together with bladder cancer: remove both, or watch the urethra with cell samples."
+			}
+		]
+	},
+	{
+		"id": "nci-male-breast",
+		"authority": "nci",
+		"title": "Male breast cancer (treatment information)",
+		"short": "NCI: male breast cancer",
+		"url": "https://www.cancer.gov/types/breast/male-breast-cancer",
+		"published": "2026-10-13",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Most common sign: a lump near the nipple; also changes of the nipple, ulcer, lymph nodes."
+			},
+			{
+				"id": "b",
+				"text": "Ultrasound, mammogram and core biopsy."
+			},
+			{
+				"id": "c",
+				"text": "Almost always with hormone receptors; test HER2."
+			},
+			{
+				"id": "d",
+				"text": "Genetic test for BRCA1, BRCA2 and others; it also matters for the family."
+			},
+			{
+				"id": "e",
+				"text": "Treated as in women; more often the whole breast is removed."
+			},
+			{
+				"id": "f",
+				"text": "Found while only in the breast: 97.6% alive after 5 years; with distant spread 35.2%."
+			}
+		]
+	},
+	{
+		"id": "nci-lch",
+		"authority": "nci",
+		"title": "Langerhans cell histiocytosis (treatment information)",
+		"short": "NCI: langerhans cell histiocytosis",
+		"url": "https://www.cancer.gov/types/langerhans/patient/langerhans-treatment-pdq",
+		"published": "2024-06-06",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Bone lump or pain, rash of the scalp, much thirst and urine, ear discharge, loose teeth."
+			},
+			{
+				"id": "b",
+				"text": "Biopsy, BRAF test, blood count, liver tests, scan of bones, urine test."
+			},
+			{
+				"id": "c",
+				"text": "High-risk organs: liver, spleen, bone marrow."
+			},
+			{
+				"id": "d",
+				"text": "Skin only: watching, or treatment when severe."
+			},
+			{
+				"id": "e",
+				"text": "One bone: scraping out, steroid; near eye or ear chemotherapy with steroid."
+			},
+			{
+				"id": "f",
+				"text": "High risk: chemotherapy and steroid; vemurafenib when it does not respond."
+			},
+			{
+				"id": "g",
+				"text": "Adults with lung disease: stop smoking."
+			},
+			{
+				"id": "h",
+				"text": "It can come back; check hormones, hearing and growth for a long time."
+			}
+		]
+	},
+	{
+		"id": "nci-ependymoma",
+		"authority": "nci",
+		"title": "Childhood ependymoma (treatment information)",
+		"short": "NCI: childhood ependymoma",
+		"url": "https://www.cancer.gov/types/brain/patient/child-ependymoma-treatment-pdq",
+		"published": "2024-11-05",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Surgery first; then it depends on what remains, spread and age."
+			},
+			{
+				"id": "b",
+				"text": "All removed, no spread: radiation may follow."
+			},
+			{
+				"id": "c",
+				"text": "Part remains: second surgery, radiation, or chemotherapy before radiation."
+			},
+			{
+				"id": "d",
+				"text": "Spread in brain and spine: radiation of both, and chemotherapy."
+			},
+			{
+				"id": "e",
+				"text": "Under 1 year: chemotherapy; radiation only from 1 year."
+			},
+			{
+				"id": "f",
+				"text": "MRI every 3–4 months for 2–3 years, every 6 months at 4–5 years, then yearly; it can return after 15 years."
+			}
+		]
+	},
+	{
+		"id": "nci-child-glioma",
+		"authority": "nci",
+		"title": "Childhood astrocytoma (treatment information)",
+		"short": "NCI: childhood astrocytoma",
+		"url": "https://www.cancer.gov/types/brain/patient/child-astrocytoma-treament-pdq",
+		"published": "2024-05-10",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Low grade: surgery first, then MRI; if all is removed, watching."
+			},
+			{
+				"id": "b",
+				"text": "Something remains: watching, chemotherapy, radiation, or trametinib with dabrafenib."
+			},
+			{
+				"id": "c",
+				"text": "High grade: surgery, radiation with or without chemotherapy, studies."
+			},
+			{
+				"id": "d",
+				"text": "Neurofibromatosis type 1: often watching without biopsy; radiation is put off."
+			},
+			{
+				"id": "e",
+				"text": "Test genes of the tumour (such as BRAF)."
+			},
+			{
+				"id": "f",
+				"text": "Return: surgery again, radiation, targeted medicine or a study."
+			}
+		]
+	},
+	{
+		"id": "nci-cranio",
+		"authority": "nci",
+		"title": "Childhood craniopharyngioma (treatment information)",
+		"short": "NCI: childhood craniopharyngioma",
+		"url": "https://www.cancer.gov/types/brain/patient/child-cranio-treatment-pdq",
+		"published": "2025-04-03",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Signs: headache, trouble seeing, thirst, slow growth, weight gain, early or late puberty."
+			},
+			{
+				"id": "b",
+				"text": "MRI, CT, visual field, hormone tests."
+			},
+			{
+				"id": "c",
+				"text": "All removed by surgery, with or without radiation."
+			},
+			{
+				"id": "d",
+				"text": "Part removed, then radiation."
+			},
+			{
+				"id": "e",
+				"text": "Cyst: drain it, then watch, radiation or surgery."
+			},
+			{
+				"id": "f",
+				"text": "Later: loss of hormones, overweight, eyesight, strokes; hormones for life in some."
+			}
+		]
+	},
+	{
+		"id": "nci-cns-gct",
+		"authority": "nci",
+		"title": "Childhood central nervous system germ cell tumours (treatment information)",
+		"short": "NCI: childhood central nervous system germ cell tumours",
+		"url": "https://www.cancer.gov/types/brain/patient/child-cns-germ-cell-treatment-pdq",
+		"published": "2024-11-06",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Signs: great thirst, much urine, double vision, early puberty, headache."
+			},
+			{
+				"id": "b",
+				"text": "MRI, lumbar puncture, AFP and beta-hCG in blood and spinal fluid; hormone tests."
+			},
+			{
+				"id": "c",
+				"text": "Germinoma: chemotherapy then radiation, or radiation alone."
+			},
+			{
+				"id": "d",
+				"text": "Other types: chemotherapy then radiation; surgery if a lump grows on."
+			},
+			{
+				"id": "e",
+				"text": "Teratoma: surgery."
+			},
+			{
+				"id": "f",
+				"text": "Return: chemotherapy, radiation, or high doses with own stem cells."
+			}
+		]
+	},
+	{
+		"id": "nci-atrt",
+		"authority": "nci",
+		"title": "Childhood atypical teratoid/rhabdoid tumour (treatment information)",
+		"short": "NCI: childhood atypical teratoid/rhabdoid tumour",
+		"url": "https://www.cancer.gov/types/brain/patient/child-cns-atrt-treatment-pdq",
+		"published": "2024-12-19",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Fast: signs develop over days or weeks."
+			},
+			{
+				"id": "b",
+				"text": "MRI of brain and spine, lumbar puncture, ultrasound of the kidneys."
+			},
+			{
+				"id": "c",
+				"text": "Test SMARCB1 and SMARCA4; genetic counselling."
+			},
+			{
+				"id": "d",
+				"text": "No standard: after surgery chemotherapy, radiation, high-dose chemotherapy with stem cells."
+			},
+			{
+				"id": "e",
+				"text": "Children of 3 or younger: lower radiation."
+			},
+			{
+				"id": "f",
+				"text": "Return: no standard; radiation, relief, studies."
+			}
+		]
+	},
+	{
+		"id": "nci-mdsmpn",
+		"authority": "nci",
+		"title": "Myelodysplastic/myeloproliferative neoplasms (treatment information)",
+		"short": "NCI: myelodysplastic/myeloproliferative neoplasms",
+		"url": "https://www.cancer.gov/types/myeloproliferative/patient/mds-mpd-treatment-pdq",
+		"published": "2025-03-06",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Blood count, smear, bone marrow with chromosomes."
+			},
+			{
+				"id": "b",
+				"text": "CMML: watching without complaints, chemotherapy, or stem cell transplant."
+			},
+			{
+				"id": "c",
+				"text": "Atypical CML: chemotherapy."
+			},
+			{
+				"id": "d",
+				"text": "Unclassifiable: treatment of infections, bleeding and anaemia; imatinib for some."
+			},
+			{
+				"id": "e",
+				"text": "Signs: tired, infections, bruises, fullness below the ribs."
+			}
+		]
+	},
+	{
+		"id": "nci-ppb",
+		"authority": "nci",
+		"title": "Pleuropulmonary blastoma (treatment information)",
+		"short": "NCI: pleuropulmonary blastoma",
+		"url": "https://www.cancer.gov/types/lung/patient/child-pleuropulmonary-blastoma-treatment-pdq",
+		"published": "2025-05-08",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Signs like an infection of the airways: cough, fast breathing, fever, pain."
+			},
+			{
+				"id": "b",
+				"text": "DICER1 gene test in blood or saliva; counselling."
+			},
+			{
+				"id": "c",
+				"text": "Type I: cysts, mostly under 3 years, good outlook. Types II and III: partly or wholly solid, can spread to the brain."
+			},
+			{
+				"id": "d",
+				"text": "Surgery: the whole lobe of the lung."
+			},
+			{
+				"id": "e",
+				"text": "Types II and III: chemotherapy too, sometimes before surgery."
+			},
+			{
+				"id": "f",
+				"text": "Type I can return as II or III."
+			}
+		]
+	},
+	{
+		"id": "nci-nut",
+		"authority": "nci",
+		"title": "NUT carcinoma (treatment information)",
+		"short": "NCI: nut carcinoma",
+		"url": "https://www.cancer.gov/types/midline/patient-child-midline-tract-carcinoma-treatment-pdq",
+		"published": "2024-12-09",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Lump, pain, cough or breathlessness, depending on the place."
+			},
+			{
+				"id": "b",
+				"text": "CT, MRI, biopsy with tests of proteins and genes."
+			},
+			{
+				"id": "c",
+				"text": "No standard: surgery, radiation and chemotherapy together."
+			},
+			{
+				"id": "d",
+				"text": "It may answer first and then grow on; studies, relief of symptoms."
+			}
+		]
+	},
+	{
+		"id": "nci-esthesio",
+		"authority": "nci",
+		"title": "Esthesioneuroblastoma (treatment information)",
+		"short": "NCI: esthesioneuroblastoma",
+		"url": "https://www.cancer.gov/types/head-and-neck/patient/child/esthesioneuroblastoma-treatment-pdq",
+		"published": "2024-11-04",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Signs: blocked nose, loss of smell, nosebleeds, bulging eye."
+			},
+			{
+				"id": "b",
+				"text": "Look inside the nose, MRI, CT, PET, biopsy."
+			},
+			{
+				"id": "c",
+				"text": "Stage A: surgery, radiation if tumour remains."
+			},
+			{
+				"id": "d",
+				"text": "Stage B: surgery, then radiation."
+			},
+			{
+				"id": "e",
+				"text": "Stage C: chemotherapy, radiation or both, then surgery."
+			},
+			{
+				"id": "f",
+				"text": "Stage D: chemotherapy before or after surgery, radiation also where it has spread."
+			}
+		]
+	},
+	{
+		"id": "nci-chordoma",
+		"authority": "nci",
+		"title": "Chordoma (treatment information)",
+		"short": "NCI: chordoma",
+		"url": "https://www.cancer.gov/types/bone/patient/child-chordoma-treatment-pdq",
+		"published": "2025-02-12",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Signs: headache, double vision, trouble swallowing, pain in neck or back, numb legs, bladder trouble."
+			},
+			{
+				"id": "b",
+				"text": "MRI of the whole spine, CT, biopsy with a test for brachyury."
+			},
+			{
+				"id": "c",
+				"text": "Surgery: as much as is safe."
+			},
+			{
+				"id": "d",
+				"text": "Radiation; proton beam near the base of the skull."
+			},
+			{
+				"id": "e",
+				"text": "Return: treatment that slows it, studies, relief."
+			}
+		]
+	},
+	{
+		"id": "nci-mtc",
+		"authority": "nci",
+		"title": "Medullary thyroid cancer (treatment information)",
+		"short": "NCI: medullary thyroid cancer",
+		"url": "https://www.cancer.gov/pediatric-adult-rare-tumor/rare-tumors/rare-endocrine-tumor/medullary-thyroid-cancer",
+		"published": "2019-02-27",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Ultrasound and needle biopsy."
+			},
+			{
+				"id": "b",
+				"text": "About 25% run in families through the RET gene (MEN2)."
+			},
+			{
+				"id": "c",
+				"text": "MEN2 also brings phaeochromocytoma in 30–50%."
+			},
+			{
+				"id": "d",
+				"text": "Treatment: removal of the thyroid; also as prevention with high-risk gene changes."
+			},
+			{
+				"id": "e",
+				"text": "Targeted medicine, radiation or chemotherapy for some."
+			},
+			{
+				"id": "f",
+				"text": "Follow with CEA and the hormone of the C cells (calcitonin)."
+			}
+		]
+	},
+	{
+		"id": "nci-haemangioma",
+		"authority": "nci",
+		"title": "Childhood vascular tumours (treatment information)",
+		"short": "NCI: childhood vascular tumours",
+		"url": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-vascular-tumors-treatment-pdq",
+		"published": "2025-03-06",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Most infantile haemangiomas fade without treatment."
+			},
+			{
+				"id": "b",
+				"text": "Treat when large, near the eye or airway, or when it causes problems."
+			},
+			{
+				"id": "c",
+				"text": "Five or more on the skin: ultrasound of the liver."
+			},
+			{
+				"id": "d",
+				"text": "Propranolol is usually first; also beta-blocker drops on the skin, steroid, laser, surgery."
+			},
+			{
+				"id": "e",
+				"text": "Large ones in some syndromes: heart ultrasound, MRI, eye examination."
+			},
+			{
+				"id": "f",
+				"text": "Kaposiform type with bleeding tendency: specialist; sirolimus, chemotherapy, surgery."
+			}
+		]
+	},
+	{
+		"id": "nci-aids-lymphoma",
+		"authority": "nci",
+		"title": "AIDS-related lymphoma (treatment information)",
+		"short": "NCI: aids-related lymphoma",
+		"url": "https://www.cancer.gov/types/lymphoma/patient/aids-related-treatment-pdq",
+		"published": "2023-11-17",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Lists treatment options by stage; which one fits is decided by the cancer team.",
+		"recommendations": [
+			{
+				"id": "a",
+				"text": "Weight loss, fever, night sweats, painless lymph nodes."
+			},
+			{
+				"id": "b",
+				"text": "Biopsy of a lymph node, HIV and hepatitis tests, CT, PET, bone marrow, lumbar puncture."
+			},
+			{
+				"id": "c",
+				"text": "Lymphoma of the body: combined chemotherapy, with or without rituximab."
+			},
+			{
+				"id": "d",
+				"text": "Chemotherapy into the spinal fluid when it may spread there."
+			},
+			{
+				"id": "e",
+				"text": "HIV treatment lets some have standard or higher doses."
+			},
+			{
+				"id": "f",
+				"text": "No answer or return: high doses with stem cells."
+			},
+			{
+				"id": "g",
+				"text": "In the brain: radiation."
+			}
+		]
+	},
+	{
+		"id": "ls-2026",
+		"authority": "ddg-ls",
+		"title": "Evidence‐ and consensus‐based guideline on lichen sclerosus",
+		"short": "Lichen sclerosus guideline 2026",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13059072/",
+		"published": "2026-03-04",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "ster",
+				"text": "Strong or very strong steroid ointment on the affected skin.",
+				"grade": "Strong"
+			},
+			{
+				"id": "dose",
+				"text": "Once or twice a day for about 3 months, then less and less; go on for a long time."
+			},
+			{
+				"id": "oint",
+				"text": "Ointment rather than cream.",
+				"grade": "Strong"
+			},
+			{
+				"id": "cal",
+				"text": "Second choice: tacrolimus or pimecrolimus.",
+				"grade": "Weak"
+			},
+			{
+				"id": "bio",
+				"text": "Biopsy when unsure, when cancer is suspected or when treatment fails."
+			},
+			{
+				"id": "circ",
+				"text": "Tight foreskin that does not answer: circumcision, and look at the tissue.",
+				"grade": "Strong"
+			},
+			{
+				"id": "fu",
+				"text": "Check every 3–6 months, later every 12 months.",
+				"grade": "Strong"
+			},
+			{
+				"id": "ch",
+				"text": "Children: followed by a specialist.",
+				"grade": "Strong"
+			}
+		]
+	},
+	{
+		"id": "ddg-bcc-2023",
+		"authority": "ddg",
+		"title": "S2k‐Leitlinie Basalzellkarzinom der Haut (Aktualisierung 2023)",
+		"short": "S2k basal cell carcinoma 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636960/",
+		"published": "2024-12-08",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "hist",
+				"text": "Confirm by biopsy or by examining what is removed."
+			},
+			{
+				"id": "risk",
+				"text": "Plan by the risk of return."
+			},
+			{
+				"id": "low",
+				"text": "Low risk: cut out with a margin of 3–5 mm."
+			},
+			{
+				"id": "high",
+				"text": "High risk or returned: surgery with control of the edges under the microscope; otherwise over 5 mm."
+			},
+			{
+				"id": "r1",
+				"text": "Not completely removed, low risk: other methods are possible."
+			},
+			{
+				"id": "hh",
+				"text": "Advanced: check if it can be operated; hedgehog inhibitor."
+			},
+			{
+				"id": "pd1",
+				"text": "Grows in spite of it or not tolerated: anti-PD-1."
+			},
+			{
+				"id": "fu",
+				"text": "Several, high risk or advanced: every 3 months; none for 2 years: once a year."
+			}
+		]
+	},
+	{
+		"id": "kr-facial-2026",
+		"authority": "kfns",
+		"title": "Clinical Practice Guideline for the Evaluation and Management of Facial Nerve Palsy",
+		"short": "Korean facial nerve palsy 2026",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13855309/",
+		"published": "2026-05-21",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "ster",
+				"text": "Steroid tablets within 72 hours.",
+				"grade": "A"
+			},
+			{
+				"id": "dose",
+				"text": "Such as prednisolone 60 mg a day for 5 days, then lower over 5 days."
+			},
+			{
+				"id": "av",
+				"text": "Antiviral medicine only as an addition in some; not routine.",
+				"grade": "B"
+			},
+			{
+				"id": "eye",
+				"text": "Protect the eye; eye doctor when it does not close."
+			},
+			{
+				"id": "enog",
+				"text": "Nerve test when the paralysis is complete, within 2 weeks; not for all."
+			},
+			{
+				"id": "dec",
+				"text": "Surgery to free the nerve only for selected patients.",
+				"grade": "B"
+			},
+			{
+				"id": "hb",
+				"text": "Describe the degree with the House-Brackmann scale.",
+				"grade": "A"
+			},
+			{
+				"id": "care",
+				"text": "Take care with diabetes, high pressure, stomach ulcer, pregnancy."
+			}
+		]
+	},
+	{
+		"id": "ca-bp-2025",
+		"authority": "ca-bp",
+		"title": "Navigating Bullous Pemphigoid: Consensus Recommendations for Diagnosis and Management—A Canadian Perspective",
+		"short": "Canadian bullous pemphigoid 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12686190/",
+		"published": "2025-07-15",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "think",
+				"text": "Think of it in every older person with an itching rash with blisters."
+			},
+			{
+				"id": "dif",
+				"text": "Biopsy with direct immunofluorescence; repeat when negative and still suspected."
+			},
+			{
+				"id": "clob",
+				"text": "Clobetasol 0.05% on the skin first when possible.",
+				"grade": "9/9"
+			},
+			{
+				"id": "pred",
+				"text": "Otherwise prednisone 0.5–1 mg/kg a day."
+			},
+			{
+				"id": "dup",
+				"text": "First steroid-sparing medicine: dupilumab."
+			},
+			{
+				"id": "dox",
+				"text": "Doxycycline 200 mg a day can be added.",
+				"grade": "9/9"
+			}
+		]
+	},
+	{
+		"id": "lwa-2026",
+		"authority": "lwa",
+		"title": "Lipedema World Alliance Delphi Consensus-Based Position Paper on the Definition and Management of Lipedema: Results from the 2023 Lipedema World Congress in Potsdam",
+		"short": "Lipedema World Alliance 2026",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12796449/",
+		"published": "2026-01-10",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "cons",
+				"text": "Healthy food, compression and exercise ease complaints."
+			},
+			{
+				"id": "wt",
+				"text": "Overweight makes it worse: lower the weight, measure waist to height."
+			},
+			{
+				"id": "water",
+				"text": "Exercise in water is often advised."
+			},
+			{
+				"id": "diet",
+				"text": "The fat itself hardly answers to diet, but pain and swelling can."
+			}
+		]
+	},
+	{
+		"id": "in-myopia-2023",
+		"authority": "in-myopia",
+		"title": "Prevention and management of childhood progressive myopia: National consensus guidelines",
+		"short": "Indian childhood myopia 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10491088/",
+		"published": "2023-07-05",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "out",
+				"text": "Time outdoors lowers the risk; schools should give enough."
+			},
+			{
+				"id": "cyc",
+				"text": "Measure with drops that widen the pupil.",
+				"grade": "Must"
+			},
+			{
+				"id": "prog",
+				"text": "More than 0.5 dioptre a year is the main reason to treat."
+			},
+			{
+				"id": "atr",
+				"text": "Atropine 0.01% drops are approved in India; usually for 2 years, at most 5; lower slowly."
+			},
+			{
+				"id": "opt",
+				"text": "Special glasses or contact lenses; always keep glasses as reserve."
+			},
+			{
+				"id": "screen",
+				"text": "Check eyes at school every year."
+			}
+		]
+	},
+	{
+		"id": "it-mronj-2020",
+		"authority": "it-mronj",
+		"title": "Medication-Related Osteonecrosis of Jaws (MRONJ) Prevention and Diagnosis: Italian Consensus Update 2020",
+		"short": "Italian jaw necrosis consensus 2020",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7460511/",
+		"published": "2020-08-18",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "check",
+				"text": "Regular dental checks for everyone who takes or will take these medicines."
+			},
+			{
+				"id": "ab",
+				"text": "Antibiotic around every operation on the jaw bone."
+			},
+			{
+				"id": "stop",
+				"text": "Never stop bone medicine without agreeing with the doctor who prescribed it."
+			},
+			{
+				"id": "canc",
+				"text": "High doses in cancer: a pause agreed with the oncologist, denosumab at least 3 weeks before."
+			},
+			{
+				"id": "impl",
+				"text": "No implants in patients with cancer in the bone."
+			},
+			{
+				"id": "osteo",
+				"text": "Osteoporosis: lower risk; implants are not forbidden absolutely."
+			},
+			{
+				"id": "spont",
+				"text": "It can begin from gum disease without any operation."
+			}
+		]
+	},
+	{
+		"id": "esska-men-2019",
+		"authority": "esska",
+		"title": "Management of traumatic meniscus tears: the 2019 ESSKA meniscus consensus",
+		"short": "ESSKA traumatic meniscus 2019",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7148286/",
+		"published": "2020-02-13",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "mri",
+				"text": "MRI by decision of a specialist, and before arthroscopy.",
+				"grade": "D"
+			},
+			{
+				"id": "keep",
+				"text": "Preserve the meniscus first; partial removal has worse results later.",
+				"grade": "C"
+			},
+			{
+				"id": "old",
+				"text": "Old tears, long tears and overweight are no reason not to repair.",
+				"grade": "C"
+			},
+			{
+				"id": "soon",
+				"text": "Repair as early as possible."
+			},
+			{
+				"id": "leave",
+				"text": "Small stable tears of the outer meniscus can be left during a cruciate ligament operation."
+			},
+			{
+				"id": "unst",
+				"text": "Do not repair the meniscus alone in an unstable knee."
+			},
+			{
+				"id": "part",
+				"text": "Partial removal only when repair is technically impossible or has failed."
+			}
+		]
+	},
+	{
+		"id": "fbg-sibo-2025",
+		"authority": "fbg",
+		"title": "DIAGNOSIS AND TREATMENT OF SMALL INTESTINAL BACTERIAL OVERGROWTH: AN OFFICIAL POSITION PAPER FROM THE BRAZILIAN FEDERATION OF GASTROENTEROLOGY",
+		"short": "FBG small intestinal bacterial overgrowth 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12043196/",
+		"published": "2025-02-17",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "test",
+				"text": "Breath test in the morning after 8 hours without food; 75 g glucose or 10 g lactulose."
+			},
+			{
+				"id": "prep",
+				"text": "No antibiotics for 4 weeks, no probiotics for 24 hours before it."
+			},
+			{
+				"id": "rif",
+				"text": "Rifaximin is the first treatment."
+			},
+			{
+				"id": "alt",
+				"text": "Other antibiotics where rifaximin is not available."
+			},
+			{
+				"id": "fod",
+				"text": "Low-FODMAP food may help for a short time, at most 6 weeks."
+			},
+			{
+				"id": "imo",
+				"text": "Methane type with constipation: antibiotic only after a positive test."
+			}
+		]
+	},
+	{
+		"id": "siucp-fissure-2023",
+		"authority": "siucp",
+		"title": "The Italian Unitary Society of Colon-proctology (SIUCP: Società Italiana Unitaria di Colonproctologia) guidelines for the management of anal fissure",
+		"short": "SIUCP anal fissure 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10576345/",
+		"published": "2023-10-13",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "cons",
+				"text": "New fissure: warm sitz baths, more fibre and water until stools are soft.",
+				"grade": "1B"
+			},
+			{
+				"id": "metro",
+				"text": "Metronidazole cream may be added.",
+				"grade": "2C"
+			},
+			{
+				"id": "nif",
+				"text": "Chronic: nifedipine 0.3% with lidocaine 1.5% as first treatment.",
+				"grade": "2B"
+			},
+			{
+				"id": "bot",
+				"text": "Botulinum toxin works as well as nitroglycerin.",
+				"grade": "1B"
+			},
+			{
+				"id": "lis",
+				"text": "Small cut of the inner sphincter; not with weak control or an injured sphincter.",
+				"grade": "1A"
+			},
+			{
+				"id": "dil",
+				"text": "No uncontrolled stretching.",
+				"grade": "1B"
+			},
+			{
+				"id": "us",
+				"text": "Signs of infection on ultrasound: surgery."
+			}
+		]
+	},
+	{
+		"id": "cn-om-2025",
+		"authority": "cn-mucositis",
+		"title": "Expert consensus on the prevention and treatment of radiochemotherapy-induced oral mucositis",
+		"short": "Oral mucositis consensus 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12264017/",
+		"published": "2025-07-15",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "care",
+				"text": "Basic care of the mouth, daily look at it, rinses."
+			},
+			{
+				"id": "benz",
+				"text": "Benzydamine rinse 15 mL for 2 minutes, 4–8 times a day from the first day, for radiation under 50 Gy or chemotherapy."
+			},
+			{
+				"id": "laser",
+				"text": "Low-level laser light to prevent it."
+			},
+			{
+				"id": "cryo",
+				"text": "Ice in the mouth during some chemotherapy."
+			},
+			{
+				"id": "steroid",
+				"text": "Steroid rinses and medicines for healing can be added."
+			},
+			{
+				"id": "grade",
+				"text": "Grade it with more than one scale."
+			}
+		]
+	},
+	{
+		"id": "csc-myocarditis-2018",
+		"authority": "csc",
+		"title": "Chinese society of cardiology expert consensus statement on the diagnosis and treatment of adult fulminant myocarditis",
+		"short": "CSC fulminant myocarditis",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7102358/",
+		"published": "2018-12-03",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "def",
+				"text": "Caused mostly by viruses; low pressure and shock come fast; without help half or more die."
+			},
+			{
+				"id": "life",
+				"text": "Life support is the core: support of heart and lungs by machine, ventilation, blood filter."
+			},
+			{
+				"id": "imm",
+				"text": "Steroid and immunoglobulin in sufficient doses."
+			},
+			{
+				"id": "av",
+				"text": "Medicine against influenza (neuraminidase inhibitor)."
+			}
+		]
+	},
+	{
+		"id": "uk-pcd-2026",
+		"authority": "uk-pcd",
+		"title": "Primary ciliary dyskinesia: a national expert consensus statement on standards of care",
+		"short": "English PCD standards 2026",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12813683/",
+		"published": "2026-01-19",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "gen",
+				"text": "Gene test at diagnosis or as soon as possible.",
+				"grade": "100%"
+			},
+			{
+				"id": "refer",
+				"text": "Direct referral to a special service."
+			},
+			{
+				"id": "phys",
+				"text": "Own plan for clearing the airways, reviewed every year.",
+				"grade": "100%"
+			},
+			{
+				"id": "rev",
+				"text": "Children: every 3 months; adults as needed."
+			},
+			{
+				"id": "cult",
+				"text": "Sputum culture at every visit."
+			},
+			{
+				"id": "nose",
+				"text": "Rinsing of nose and sinuses."
+			},
+			{
+				"id": "fert",
+				"text": "Talk about fertility in the change to adult care.",
+				"grade": "93%"
+			},
+			{
+				"id": "salt",
+				"text": "Medicines that thin mucus, such as salt inhalation, when needed."
+			}
+		]
+	},
+	{
+		"id": "kssma-peyronie-2024",
+		"authority": "kssma",
+		"title": "Diagnosis and Management of Peyronie’s Disease: A Clinical Consensus Statement and Recommendations from the Korean Society for Sexual Medicine and Andrology",
+		"short": "KSSMA Peyronie disease 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11704158/",
+		"published": "2024-10-25",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "pain",
+				"text": "Pain: ibuprofen-type medicine."
+			},
+			{
+				"id": "coll",
+				"text": "Collagenase injections are the approved non-surgical treatment."
+			},
+			{
+				"id": "not",
+				"text": "Steroid, hyaluronic acid or botulinum injections are not recommended."
+			},
+			{
+				"id": "stab",
+				"text": "Surgery only when stable: 6–12 months after it began and 3–6 months without change."
+			},
+			{
+				"id": "who",
+				"text": "Surgery when sex is not possible, when other treatment fails, or for a fast result."
+			},
+			{
+				"id": "real",
+				"text": "Explain what to expect before surgery."
+			}
+		]
+	},
+	{
+		"id": "cn-tak-2023",
+		"authority": "cn-tak",
+		"title": "Chinese guideline for the diagnosis and treatment of Takayasu’s arteritis (2023)",
+		"short": "Chinese Takayasu arteritis 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10985707/",
+		"published": "2024-03-31",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "dx",
+				"text": "Diagnosis with the 2022 ACR/EULAR criteria.",
+				"grade": "1C"
+			},
+			{
+				"id": "img",
+				"text": "CT or MR angiography for place and degree.",
+				"grade": "2C"
+			},
+			{
+				"id": "gc",
+				"text": "Prednisone 40–60 mg a day first.",
+				"grade": "1C"
+			},
+			{
+				"id": "comb",
+				"text": "Add a medicine that spares steroid."
+			},
+			{
+				"id": "tap",
+				"text": "Lower to 15–20 mg in 2–3 months and to 10 mg or less after 1 year."
+			},
+			{
+				"id": "rel",
+				"text": "Return: raise steroid and change the other medicine.",
+				"grade": "1C"
+			},
+			{
+				"id": "asp",
+				"text": "No routine aspirin or blood thinner."
+			},
+			{
+				"id": "preg",
+				"text": "Quiet for 6 months before a pregnancy."
+			},
+			{
+				"id": "fu",
+				"text": "Check activity and side effects at every visit.",
+				"grade": "2D"
+			}
+		]
+	},
+	{
+		"id": "fr-behcet-2021",
+		"authority": "fr-behcet",
+		"title": "French recommendations for the management of Behçet’s disease",
+		"short": "French Behçet recommendations 2021",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7903591/",
+		"published": "2021-02-24",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "col",
+				"text": "Skin, mouth and joints: colchicine 1–2 mg a day; judge after 3–6 months."
+			},
+			{
+				"id": "col2",
+				"text": "Not enough: apremilast, azathioprine or anti-TNF."
+			},
+			{
+				"id": "eye",
+				"text": "Inflammation at the back of the eye: steroid and azathioprine or anti-TNF always."
+			},
+			{
+				"id": "neuro",
+				"text": "Headache or nerve signs: look for a clot in the brain veins and inflammation."
+			},
+			{
+				"id": "clot",
+				"text": "Think of it when a young adult has an unexplained clot."
+			},
+			{
+				"id": "preg",
+				"text": "Colchicine goes on in pregnancy and breastfeeding."
+			}
+		]
+	},
+	{
+		"id": "aosd-2023",
+		"authority": "aosd-exp",
+		"title": "Management of adult-onset Still's disease: evidence- and consensus-based recommendations by experts",
+		"short": "Adult-onset Still disease 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11147545/",
+		"published": "2023-09-05",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "mark",
+				"text": "Soluble IL-2 receptor or IL-18 can support the diagnosis, before steroid.",
+				"grade": "100%"
+			},
+			{
+				"id": "trial",
+				"text": "Unsure: a trial with a short-acting IL-1 blocker."
+			},
+			{
+				"id": "gc",
+				"text": "High-dose steroid works, but keep it short.",
+				"grade": "100%"
+			},
+			{
+				"id": "il1",
+				"text": "IL-1 blocker early, also before steroid.",
+				"grade": "88%"
+			},
+			{
+				"id": "life",
+				"text": "Life in danger: steroid with a biologic, at once.",
+				"grade": "88%"
+			},
+			{
+				"id": "il6",
+				"text": "Mostly joints: IL-6 blocker may be better."
+			},
+			{
+				"id": "tnf",
+				"text": "TNF blocker only for some with lasting arthritis.",
+				"grade": "100%"
+			}
+		]
+	},
+	{
+		"id": "apac-xlh-2023",
+		"authority": "apac-xlh",
+		"title": "Asia‐Pacific Consensus Recommendations on X‐Linked Hypophosphatemia: Diagnosis, Multidisciplinary Management, and Transition From Pediatric to Adult Care",
+		"short": "Asia-Pacific XLH 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10241092/",
+		"published": "2023-05-01",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "sus",
+				"text": "Rickets that does not heal after 3 months of calcium and vitamin D."
+			},
+			{
+				"id": "conv",
+				"text": "Phosphate 20–60 mg/kg a day in 4–6 doses and active vitamin D."
+			},
+			{
+				"id": "buro",
+				"text": "Burosumab 0.8 mg/kg under the skin every 2 weeks; stop phosphate 2 weeks before."
+			},
+			{
+				"id": "never",
+				"text": "Not both at once; not in pregnancy."
+			},
+			{
+				"id": "mon",
+				"text": "Children: check at least every 3 months; X-rays."
+			},
+			{
+				"id": "team",
+				"text": "A team of several specialists."
+			},
+			{
+				"id": "ear",
+				"text": "Hearing problems: ENT doctor."
+			},
+			{
+				"id": "gen",
+				"text": "Genetic counselling."
+			}
+		]
+	},
+	{
+		"id": "fvsd-2019",
+		"authority": "fvsd",
+		"title": "Diagnosis and management of individuals with Fetal Valproate Spectrum Disorder; a consensus statement from the European Reference Network for Congenital Malformations and Intellectual Disability",
+		"short": "Fetal valproate consensus 2019",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6642533/",
+		"published": "2019-07-19",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "ppp",
+				"text": "No valproate for a girl or woman who can have children without a pregnancy prevention programme."
+			},
+			{
+				"id": "only",
+				"text": "In pregnancy only for epilepsy that answers to nothing else."
+			},
+			{
+				"id": "fol",
+				"text": "Folic acid from 2–3 months before to 12 weeks."
+			},
+			{
+				"id": "check",
+				"text": "Children exposed before birth: checks at fixed ages."
+			},
+			{
+				"id": "speech",
+				"text": "Speech therapist by 2.5 years at the latest."
+			},
+			{
+				"id": "sch",
+				"text": "School with staff trained in language needs."
+			},
+			{
+				"id": "visit",
+				"text": "Epilepsy nurse after birth: safe care of the baby."
+			}
+		]
+	},
+	{
+		"id": "ksmfm-screen-2021",
+		"authority": "ksmfm",
+		"title": "Clinical Practice Guidelines for Prenatal Aneuploidy Screening and Diagnostic Testing from Korean Society of Maternal-Fetal Medicine: (1) Prenatal Aneuploidy Screening",
+		"short": "KSMFM prenatal screening 2021",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7834900/",
+		"published": "2021-01-08",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "nt",
+				"text": "Nuchal translucency between 11 and 13 weeks and 6 days."
+			},
+			{
+				"id": "integ",
+				"text": "Integrated test: first part at 11–13 weeks, second at 15–21 weeks."
+			},
+			{
+				"id": "dna",
+				"text": "Fetal DNA test in blood from 10 weeks; all may be offered it, first those with high risk.",
+				"grade": "B"
+			},
+			{
+				"id": "high",
+				"text": "A high risk does not prove a disease: offer the DNA test or a diagnostic test.",
+				"grade": "A"
+			},
+			{
+				"id": "diag",
+				"text": "Large neck fluid or an abnormality on ultrasound: diagnostic test first.",
+				"grade": "A"
+			},
+			{
+				"id": "amnio",
+				"text": "No amniocentesis in the first 3 months."
+			},
+			{
+				"id": "ntd",
+				"text": "Screening for open spine for all, best at 16–18 weeks."
+			}
+		]
+	},
+	{
+		"id": "cff-nbs-2025",
+		"authority": "cff",
+		"title": "Cystic Fibrosis Newborn Screening: A Systematic Review-Driven Consensus Guideline from the United States Cystic Fibrosis Foundation",
+		"short": "CFF newborn screening 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12015897/",
+		"published": "2025-04-02",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "irt",
+				"text": "First IRT in dried blood, then gene test."
+			},
+			{
+				"id": "pan",
+				"text": "Not only F508del or the old panel of 23 changes.",
+				"grade": "100%"
+			},
+			{
+				"id": "seq",
+				"text": "Third step: reading the whole gene.",
+				"grade": "100%"
+			},
+			{
+				"id": "sweat",
+				"text": "Two changes: sweat test and assessment in a centre."
+			},
+			{
+				"id": "carr",
+				"text": "One change: tell the parents, genetic counselling."
+			}
+		]
+	},
+	{
+		"id": "aios-amblyopia-2020",
+		"authority": "aios",
+		"title": "National consensus statement regarding pediatric eye examination, refraction, and amblyopia management",
+		"short": "AIOS children’s eyes 2020",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7003594/",
+		"published": "2020-01-20",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "see",
+				"text": "Vision test for every child at 3–4 years, before school."
+			},
+			{
+				"id": "cyc",
+				"text": "Measure glasses with drops or ointment that widen the pupil."
+			},
+			{
+				"id": "gl",
+				"text": "Correct glasses first."
+			},
+			{
+				"id": "patch",
+				"text": "Cover the better eye in all forms."
+			},
+			{
+				"id": "atr",
+				"text": "Or atropine ointment 1% twice a week in the better eye; no drops."
+			},
+			{
+				"id": "rep",
+				"text": "Under 3 years measure again every 6 months, later every year."
+			},
+			{
+				"id": "fu",
+				"text": "Follow every 6–12 months until 9 years, also after recovery."
+			}
+		]
+	},
+	{
+		"id": "ahcdo-preg-2019",
+		"authority": "ahcdo",
+		"title": "Updated Australian consensus statement on management of inherited bleeding disorders in pregnancy",
+		"short": "AHCDO bleeding disorders in pregnancy 2019",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6850504/",
+		"published": "2019-03-29",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "coun",
+				"text": "Genetic counselling and a plan before pregnancy, by several specialists."
+			},
+			{
+				"id": "lev",
+				"text": "Keep the missing factor over 50 IU/dL for labour, birth and procedures."
+			},
+			{
+				"id": "txa",
+				"text": "Tranexamic acid under 50 IU/dL or when needed."
+			},
+			{
+				"id": "high",
+				"text": "Avoid very high levels of factor VIII and IX: clots."
+			},
+			{
+				"id": "im",
+				"text": "No injections into the muscle of the baby before the cord blood result."
+			},
+			{
+				"id": "proph",
+				"text": "No routine factor for the baby."
+			},
+			{
+				"id": "head",
+				"text": "Bleeding in the head can come after days: vomiting, fits, poor feeding."
+			},
+			{
+				"id": "after",
+				"text": "Think of clot prevention when levels are normal."
+			}
+		]
+	},
+	{
+		"id": "sbo-hear-2022",
+		"authority": "sbo",
+		"title": "Task force Guideline of Brazilian Society of Otology – hearing loss in children – Part II — Treatment",
+		"short": "SBO hearing loss in children, treatment",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9874354/",
+		"published": "2022-11-26",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "aid",
+				"text": "Hearing aids first at every degree of loss.",
+				"grade": "Strong"
+			},
+			{
+				"id": "ci",
+				"text": "Cochlear implant best before 1 year with deafness from birth.",
+				"grade": "Strong"
+			},
+			{
+				"id": "both",
+				"text": "Both sides at the same time.",
+				"grade": "Strong"
+			},
+			{
+				"id": "one",
+				"text": "One-sided deafness from birth: little gain after 3 years.",
+				"grade": "Strong"
+			},
+			{
+				"id": "glue",
+				"text": "Fluid behind the eardrum in a healthy child: look again after 3 months.",
+				"grade": "Strong"
+			},
+			{
+				"id": "tube",
+				"text": "No tubes before 3 months of fluid.",
+				"grade": "Strong"
+			},
+			{
+				"id": "ad",
+				"text": "No removal of adenoids under 4 years without other complaints.",
+				"grade": "Strong"
+			}
+		]
+	},
+	{
+		"id": "cn-tn-2022",
+		"authority": "cn-tn",
+		"title": "Chinese expert consensus on minimally invasive interventional treatment of trigeminal neuralgia",
+		"short": "Chinese trigeminal neuralgia 2022",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9368781/",
+		"published": "2022-07-28",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "cbz",
+				"text": "Carbamazepine first, then oxcarbazepine."
+			},
+			{
+				"id": "gene",
+				"text": "Gene test before it when possible, to avoid severe skin reactions."
+			},
+			{
+				"id": "mvd",
+				"text": "Surgery at the vessel is not right for everyone: then treatment through the skin."
+			},
+			{
+				"id": "rf",
+				"text": "Heat treatment of the nerve, 60–75 °C."
+			},
+			{
+				"id": "bal",
+				"text": "Or a small balloon; the face feels less afterwards."
+			},
+			{
+				"id": "chem",
+				"text": "Alcohol on branches only as an addition."
+			}
+		]
+	},
+	{
+		"id": "dsrd-2022",
+		"authority": "dsrd",
+		"title": "Assessment and Diagnosis of Down Syndrome Regression Disorder: International Expert Consensus",
+		"short": "Down syndrome regression 2022",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9335003/",
+		"published": "2022-07-15",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "name",
+				"text": "Regression disorder in Down syndrome: loss of skills in weeks."
+			},
+			{
+				"id": "work",
+				"text": "Broad search for causes in every person."
+			},
+			{
+				"id": "mri",
+				"text": "MRI of the brain with contrast.",
+				"grade": "96%"
+			},
+			{
+				"id": "eeg",
+				"text": "EEG.",
+				"grade": "96%"
+			},
+			{
+				"id": "crit",
+				"text": "Criteria sort it into possible and probable.",
+				"grade": "96%"
+			},
+			{
+				"id": "excl",
+				"text": "Rule out other causes first."
+			}
+		]
+	},
+	{
+		"id": "ipc-ulcer-2022",
+		"authority": "ipc-in",
+		"title": "Evidence-based Clinical Practice Guidelines for Caregivers of Palliative Care Patients on the Prevention of Pressure Ulcer",
+		"short": "Pressure ulcer prevention at home 2022",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9944660/",
+		"published": "2022-09-12",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "look",
+				"text": "Look at the whole skin twice a day.",
+				"grade": "IA"
+			},
+			{
+				"id": "turn",
+				"text": "Turn every 2 hours by day, every 4–6 hours at night.",
+				"grade": "IA"
+			},
+			{
+				"id": "red",
+				"text": "Do not lie on red skin.",
+				"grade": "IA"
+			},
+			{
+				"id": "dry",
+				"text": "Clean and dry skin; clean at once after accidents.",
+				"grade": "IA"
+			},
+			{
+				"id": "rub",
+				"text": "Do not massage or rub.",
+				"grade": "IA"
+			},
+			{
+				"id": "mat",
+				"text": "Air or water mattress, with a sheet over it.",
+				"grade": "IA"
+			},
+			{
+				"id": "heat",
+				"text": "No hot water bottles.",
+				"grade": "IA"
+			},
+			{
+				"id": "side",
+				"text": "Lie at 30–40° to the side, not sitting half up in bed.",
+				"grade": "IA"
+			},
+			{
+				"id": "food",
+				"text": "30–35 kcal/kg and 1.25–1.5 g protein/kg a day; food drinks between meals.",
+				"grade": "IA"
+			}
+		]
+	},
+	{
+		"id": "saslt-chol-2021",
+		"authority": "sasltd",
+		"title": "Cholestatic liver disease: Practice guidelines from the Saudi Association for the Study of Liver diseases and Transplantation",
+		"short": "SASLT cholestatic liver disease 2021",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411950/",
+		"published": "2021-07-27",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "us",
+				"text": "Ultrasound first to look for a blockage."
+			},
+			{
+				"id": "ama",
+				"text": "AMA antibodies are found in 95% of primary biliary cholangitis."
+			},
+			{
+				"id": "mrcp",
+				"text": "MRCP when the cause stays unclear; first test for sclerosing cholangitis."
+			},
+			{
+				"id": "udca",
+				"text": "Primary biliary cholangitis: ursodeoxycholic acid."
+			},
+			{
+				"id": "nos",
+				"text": "No steroid, except with autoimmune hepatitis as well."
+			},
+			{
+				"id": "high",
+				"text": "Sclerosing cholangitis: no high-dose ursodeoxycholic acid."
+			},
+			{
+				"id": "col",
+				"text": "Sclerosing cholangitis with bowel disease: colonoscopy every 1–2 years."
+			},
+			{
+				"id": "can",
+				"text": "Sudden worsening: look for bile duct cancer."
+			},
+			{
+				"id": "gb",
+				"text": "Gallbladder lump: remove the gallbladder."
+			},
+			{
+				"id": "tx",
+				"text": "Advanced disease: transplant centre."
+			}
+		]
+	},
+	{
+		"id": "sbem-hypo-2022",
+		"authority": "sbem",
+		"title": "Approach to adult patients with primary hypothyroidism in some special situations: a position statement from the Thyroid Department of the Brazilian Society of Endocrinology and Metabolism (SBEM)",
+		"short": "SBEM hypothyroidism in special situations 2022",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10118754/",
+		"published": "2022-11-28",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "age",
+				"text": "TSH rises with age: use limits by age and repeat the test."
+			},
+			{
+				"id": "ten",
+				"text": "Slightly underactive: treat at TSH 10 or more."
+			},
+			{
+				"id": "old",
+				"text": "Older people: aim for TSH 2–6; change dose every 4–8 weeks."
+			},
+			{
+				"id": "lt3",
+				"text": "No combination with T3 in older people, children and pregnancy."
+			},
+			{
+				"id": "heart",
+				"text": "Under 65 with heart disease: treat at 10 or more."
+			},
+			{
+				"id": "ref",
+				"text": "TSH stays high: look for forgotten tablets, food, other medicines, poor uptake."
+			}
+		]
+	},
+	{
+		"id": "karm-frozen-2025",
+		"authority": "karm",
+		"title": "Clinical Practice Guidelines for Diagnosis and Non-Surgical Treatment of Primary Frozen Shoulder",
+		"short": "KARM frozen shoulder 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12231400/",
+		"published": "2025-06-30",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "inj",
+				"text": "Steroid injection into the joint.",
+				"grade": "B"
+			},
+			{
+				"id": "both",
+				"text": "Injection together with physiotherapy.",
+				"grade": "B"
+			},
+			{
+				"id": "hyd",
+				"text": "Stretching the joint with fluid can be added.",
+				"grade": "B"
+			},
+			{
+				"id": "us",
+				"text": "Ultrasound guidance if the doctor is trained."
+			},
+			{
+				"id": "self",
+				"text": "Own stretching when learned well."
+			},
+			{
+				"id": "ha",
+				"text": "Hyaluronic acid only when steroid is not possible."
+			},
+			{
+				"id": "ssn",
+				"text": "Nerve block for pain, not instead of the injection."
+			},
+			{
+				"id": "mua",
+				"text": "Injection before moving the shoulder under anaesthesia."
+			}
+		]
+	},
+	{
+		"id": "bsp-perio-2026",
+		"authority": "bsp",
+		"title": "Treating Stage IV periodontitis: the UK adolopment of the EFP Stage IV Periodontitis Treatment Guidelines",
+		"short": "BSP stage IV periodontitis 2026",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13569423/",
+		"published": "2026-09-11",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "keep",
+				"text": "Keep teeth first, also those with a doubtful outlook.",
+				"grade": "Strong"
+			},
+			{
+				"id": "step",
+				"text": "Replace teeth only after good cleaning and step 1 of treatment."
+			},
+			{
+				"id": "splint",
+				"text": "Loose teeth: a splint may be used for comfort.",
+				"grade": "Open"
+			},
+			{
+				"id": "impl",
+				"text": "Before implants check gums and cleaning."
+			},
+			{
+				"id": "three",
+				"text": "Care every 3 months at first.",
+				"grade": "Strong"
+			},
+			{
+				"id": "risk",
+				"text": "Later by risk: smoking, sugar, deep pockets, bleeding.",
+				"grade": "Strong"
+			}
+		]
+	},
+	{
+		"id": "isuog-twin-2025",
+		"authority": "isuog",
+		"title": "ISUOG Practice Guidelines (updated): role of ultrasound in twin pregnancy",
+		"short": "ISUOG twin pregnancy 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11788470/",
+		"published": "2025-01-15",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "chor",
+				"text": "Find out in the first 3 months whether they share a placenta."
+			},
+			{
+				"id": "dc",
+				"text": "Two placentas: scans at 11–13 weeks, around 20 weeks, then every 4 weeks."
+			},
+			{
+				"id": "mc",
+				"text": "One placenta: every 2 weeks from 16 weeks."
+			},
+			{
+				"id": "ttts",
+				"text": "Look at fluid, growth and bladders for transfusion syndrome."
+			},
+			{
+				"id": "taps",
+				"text": "Measure the brain artery from 20 weeks."
+			},
+			{
+				"id": "cx",
+				"text": "Measure the cervix through the vagina at the 20-week scan."
+			},
+			{
+				"id": "cent",
+				"text": "Trouble: fetal centre; laser for transfusion syndrome."
+			}
+		]
+	},
+	{
+		"id": "ips-bpd-2023",
+		"authority": "ips-india",
+		"title": "Clinical Practice Guidelines for Assessment and Management of Patients with Borderline Personality Disorder",
+		"short": "Borderline personality disorder, India 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10096204/",
+		"published": "2023-01-30",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "suic",
+				"text": "Take every talk of suicide seriously."
+			},
+			{
+				"id": "dx",
+				"text": "Diagnose also in adolescents, so help can begin."
+			},
+			{
+				"id": "psy",
+				"text": "Psychotherapy made for it, such as dialectical behaviour therapy, is the main treatment."
+			},
+			{
+				"id": "dbt",
+				"text": "Works also with post-traumatic stress."
+			},
+			{
+				"id": "med",
+				"text": "Medicine only for other illness or a short time; avoid several together."
+			},
+			{
+				"id": "benzo",
+				"text": "No benzodiazepines, no large packs of dangerous medicines.",
+				"grade": "Against"
+			},
+			{
+				"id": "cold",
+				"text": "For strong tension: hard exercise or cold."
+			}
+		]
+	},
+	{
+		"id": "anzssfr-2022",
+		"authority": "anzssfr",
+		"title": "Screening, Diagnosis and Management of Sarcopenia and Frailty in Hospitalized Older Adults: Recommendations from the Australian and New Zealand Society for Sarcopenia and Frailty Research (ANZSSFR) Expert Working Group",
+		"short": "ANZSSFR sarcopenia and frailty in hospital",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12878602/",
+		"published": "2022-05-31",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "scr",
+				"text": "Screen everyone of 70 or over in hospital with a tested tool, such as the Clinical Frailty Scale."
+			},
+			{
+				"id": "sarc",
+				"text": "Weak muscles: measure directly, without a screening test."
+			},
+			{
+				"id": "calf",
+				"text": "Without a machine: size of the calf."
+			},
+			{
+				"id": "ex",
+				"text": "Mixed training, above all strength."
+			},
+			{
+				"id": "prot",
+				"text": "Protein 1.2–1.5 g/kg a day, up to 2 g when very ill."
+			},
+			{
+				"id": "eat",
+				"text": "Help at meals, pleasant place, look for malnutrition."
+			},
+			{
+				"id": "drug",
+				"text": "No medicine is recommended."
+			}
+		]
+	},
+	{
+		"id": "siams-2026",
+		"authority": "siams",
+		"title": "Management of andrological disorders from childhood and adolescence to transition age: guidelines from the Italian Society of Andrology and Sexual Medicine (SIAMS) in collaboration with the Italian Society for Pediatric Endocrinology and Diabetology (SIEDP) – part-2",
+		"short": "SIAMS boys and young men 2026",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13451516/",
+		"published": "2026-02-28",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "six",
+				"text": "Not in the scrotum after 6 months: surgeon; best operated between 6 and 12 months.",
+				"grade": "Strong"
+			},
+			{
+				"id": "horm",
+				"text": "No hormones as routine."
+			},
+			{
+				"id": "dsd",
+				"text": "With hypospadias near the scrotum: gene test and hormones."
+			},
+			{
+				"id": "tor",
+				"text": "Twisted testicle must be thought of first in sudden pain; fix the other side too."
+			},
+			{
+				"id": "orch",
+				"text": "Inflammation: anti-inflammatory medicine.",
+				"grade": "Strong"
+			}
+		]
+	},
+	{
+		"id": "icmr-scrub-2015",
+		"authority": "icmr",
+		"title": "DHR-ICMR Guidelines for Diagnosis & Management of Rickettsial Diseases in India",
+		"short": "DHR-ICMR rickettsial diseases 2015",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4510721/",
+		"published": "2015-04-01",
+		"license": "cc-by-nc-sa-3.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Only the month of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "sus",
+				"text": "Fever of 5 days or more without a cause; with a black scab also earlier."
+			},
+			{
+				"id": "test",
+				"text": "IgM ELISA."
+			},
+			{
+				"id": "now",
+				"text": "Do not wait: doxycycline before referral."
+			},
+			{
+				"id": "dox",
+				"text": "Adults: doxycycline 200 mg a day in two doses for 7 days."
+			},
+			{
+				"id": "azi",
+				"text": "Or azithromycin 500 mg a day for 5 days; first choice in pregnancy."
+			},
+			{
+				"id": "ch",
+				"text": "Children: doxycycline 4.5 mg/kg a day in two doses, or azithromycin 10 mg/kg for 5 days."
+			},
+			{
+				"id": "pneu",
+				"text": "Pneumonia: add doxycycline to the usual treatment."
+			}
+		]
+	},
+	{
+		"id": "who-bec-2018",
+		"authority": "who",
+		"title": "WHO–ICRC Basic Emergency Care: approach to the acutely ill and injured",
+		"short": "WHO Basic Emergency Care 2018",
+		"url": "https://hlh.who.int/docs/librariesprovider4/clinical-care/who-icrc-basic-emergency-care.pdf",
+		"published": "2018-01-01",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from the course workbook and quick cards, read with a summarising web reader, not word for word. Only the year of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "sample",
+				"text": "SAMPLE: signs and symptoms, allergies, medications, past medical history, last oral intake, events around the illness or injury."
+			},
+			{
+				"id": "med",
+				"text": "Medications: all that are taken now, new ones and recent changes of dose."
+			},
+			{
+				"id": "exert",
+				"text": "Breathing worse with exertion: think of heart failure or heart attack."
+			},
+			{
+				"id": "choke",
+				"text": "Began while eating, or choking: foreign body, or allergic reaction."
+			},
+			{
+				"id": "fev",
+				"text": "Fever and cough: think of pneumonia."
+			},
+			{
+				"id": "pest",
+				"text": "Contact with pesticides: poisoning."
+			},
+			{
+				"id": "trau",
+				"text": "After trauma: rib fracture, pneumothorax, haemothorax, tamponade."
+			},
+			{
+				"id": "allg",
+				"text": "Known allergy, bite or sting, new medicine: severe allergic reaction."
+			},
+			{
+				"id": "opi",
+				"text": "Opioid or sedative medicine: overdose."
+			},
+			{
+				"id": "whz",
+				"text": "Known wheeze: asthma or COPD."
+			},
+			{
+				"id": "dka",
+				"text": "Diabetes with deep breathing: ketoacidosis."
+			},
+			{
+				"id": "tbca",
+				"text": "Tuberculosis or cancer: fluid around the lung or heart."
+			},
+			{
+				"id": "vom",
+				"text": "Shock with vomiting or diarrhoea: loss of fluid."
+			},
+			{
+				"id": "gib",
+				"text": "Black or bloody vomit or stool: bleeding in the stomach or bowel."
+			},
+			{
+				"id": "burn",
+				"text": "Burns: loss of fluid."
+			},
+			{
+				"id": "inf",
+				"text": "Fever or HIV: infection."
+			},
+			{
+				"id": "ane",
+				"text": "Pale or malnourished: severe anaemia; fluids are given differently."
+			},
+			{
+				"id": "mi",
+				"text": "Chest pain: heart attack."
+			},
+			{
+				"id": "preg",
+				"text": "Vaginal bleeding or pregnancy: ectopic pregnancy or bleeding."
+			},
+			{
+				"id": "spin",
+				"text": "Numb or weak after injury: spinal shock."
+			},
+			{
+				"id": "ams-dm",
+				"text": "Diabetes and confusion: check glucose; low sugar or ketoacidosis."
+			},
+			{
+				"id": "ams-ep",
+				"text": "Known epilepsy: after a seizure confusion should clear within minutes to hours."
+			},
+			{
+				"id": "ams-alc",
+				"text": "Regular alcohol: withdrawal."
+			},
+			{
+				"id": "ams-od",
+				"text": "Drug use or depression: overdose."
+			},
+			{
+				"id": "ams-men",
+				"text": "Fever, rash, stiff neck or bulging fontanelle: meningitis."
+			},
+			{
+				"id": "ams-pest",
+				"text": "Farm work or pesticides: poisoning."
+			},
+			{
+				"id": "ams-hiv",
+				"text": "HIV: infection of the brain."
+			},
+			{
+				"id": "mech",
+				"text": "High risk: pedestrian or cyclist hit by a vehicle; motorcycle crash or a person without seat belt; fall from more than 3 metres, or twice the height of a child; gunshot or stab wound; explosion or fire in a closed space."
+			}
+		]
+	},
+	{
+		"id": "sirm-sic-2025",
+		"authority": "sirm-sic",
+		"title": "SIRM/SIC consensus document on the management of patients with acute chest pain",
+		"short": "SIRM/SIC acute chest pain 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12669346/",
+		"published": "2025-09-23",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "def",
+				"text": "Acute chest pain: new, or changed in pattern, intensity or duration, and not from an injury."
+			},
+			{
+				"id": "desc",
+				"text": "Ask onset, duration, place, radiation, what eases and what worsens."
+			},
+			{
+				"id": "acs",
+				"text": "Pressure, tightness, heaviness or burning should be taken as a sign of acute coronary syndrome."
+			},
+			{
+				"id": "stable",
+				"text": "Stable: chronic, with a known trigger such as effort or emotion."
+			},
+			{
+				"id": "risk",
+				"text": "Add risk factors, medical history and earlier tests for coronary disease."
+			},
+			{
+				"id": "non",
+				"text": "Very low risk for the heart: think of other causes, such as lungs, gullet, muscles and bones."
+			},
+			{
+				"id": "pe",
+				"text": "Pulmonary embolism can come with few or mild symptoms."
+			}
+		]
+	},
+	{
+		"id": "safp-palp-2022",
+		"authority": "safp",
+		"title": "Palpitations: Evaluation and management by primary care practitioners",
+		"short": "SA Family Practice palpitations 2022",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8905373/",
+		"published": "2022-02-24",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is a review article in a medical journal, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "ask",
+				"text": "Ask: sudden or gradual, how long, how often, triggers, breathlessness, chest pain, dizziness, fainting."
+			},
+			{
+				"id": "skip",
+				"text": "Skipped beat or heart sinking, sudden, at rest: extra beats."
+			},
+			{
+				"id": "fast",
+				"text": "Beating wings, very fast, sudden start: tachycardia."
+			},
+			{
+				"id": "anx",
+				"text": "Gradual, slightly fast, with anxiety, tingling, lump in the throat: anxiety."
+			},
+			{
+				"id": "pound",
+				"text": "Pounding, regular, normal rate, on effort."
+			},
+			{
+				"id": "red",
+				"text": "Refer: near-fainting or fainting, chest pain or breathlessness, new irregular rhythm, resting rate over 120 or under 45, heart disease, sudden death in the family."
+			},
+			{
+				"id": "drug",
+				"text": "Caffeine, alcohol, nicotine, cocaine, amphetamines, asthma inhalers and theophylline can cause it."
+			},
+			{
+				"id": "ecg",
+				"text": "12-lead ECG for everyone; Holter for 24–48 hours when the cause stays unclear."
+			}
+		]
+	},
+	{
+		"id": "it-syncope-2024",
+		"authority": "it-syncope",
+		"title": "Syncope in the Emergency Department: A Practical Approach",
+		"short": "Syncope in the emergency department 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11172976/",
+		"published": "2024-05-30",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is a review article in a medical journal, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "low",
+				"text": "Low risk: feeling sick, warm or sweating before; pain, emotion, cough, passing urine or stool; long standing, heat, crowd; standing up; during or after a meal."
+			},
+			{
+				"id": "high",
+				"text": "High risk: sudden chest pain, breathlessness, headache or belly pain; palpitations as the only warning; lying down or during effort."
+			},
+			{
+				"id": "fam",
+				"text": "High risk: sudden death at a young age in the family; severe coronary or structural heart disease."
+			},
+			{
+				"id": "young",
+				"text": "Low risk: under 40, same faints for years, no heart disease."
+			},
+			{
+				"id": "bp",
+				"text": "Measure blood pressure lying and standing."
+			},
+			{
+				"id": "ecg",
+				"text": "An ECG for the rhythm and its high-risk signs."
+			},
+			{
+				"id": "mid",
+				"text": "Neither low nor high risk: a period of observation helps."
+			}
+		]
+	},
+	{
+		"id": "ueg-dysphagia-2025",
+		"authority": "ueg-esnm",
+		"title": "Esophageal and Oropharyngeal Dysphagia: Clinical Recommendations From the United European Gastroenterology and European Society for Neurogastroenterology and Motility",
+		"short": "UEG/ESNM dysphagia 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269739/",
+		"published": "2025-06-21",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "hist",
+				"text": "Careful, focused history, though it alone cannot tell throat from gullet."
+			},
+			{
+				"id": "or",
+				"text": "Throat: cough or choking while eating, wet voice, food through the nose, long meals, fear of eating."
+			},
+			{
+				"id": "sol",
+				"text": "Only solids: suggests a mechanical narrowing."
+			},
+			{
+				"id": "imp",
+				"text": "Sudden, cannot swallow even saliva: food stuck in the gullet."
+			},
+			{
+				"id": "eoe",
+				"text": "Biopsies in all; young man with allergies: think of eosinophilic oesophagitis."
+			}
+		]
+	},
+	{
+		"id": "cag-dysphagia-2018",
+		"authority": "cag",
+		"title": "Clinical Practice Guidelines for the Assessment of Uninvestigated Esophageal Dysphagia",
+		"short": "CAG dysphagia 2018",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6487990/",
+		"published": "2018-02-09",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "alarm",
+				"text": "Alarm signs such as weight loss, vomiting, anaemia and age over 50–55 need urgent investigation."
+			},
+			{
+				"id": "endo",
+				"text": "Endoscopy as the first test, with biopsies."
+			},
+			{
+				"id": "ppi",
+				"text": "Under 50 without alarm signs: an acid-lowering medicine can be tried first."
+			},
+			{
+				"id": "mano",
+				"text": "Endoscopy normal and still trouble: manometry."
+			}
+		]
+	},
+	{
+		"id": "aian-headache-2012",
+		"authority": "aian",
+		"title": "The art of history-taking in a headache patient",
+		"short": "History-taking in headache 2012",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3444228/",
+		"published": "2012-08-01",
+		"license": "cc-by-nc-sa-3.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is a review article in a medical journal, not a formal guideline. Only the month of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "talk",
+				"text": "Let the patient speak first; relatives add later. Children over 5 can tell their own story."
+			},
+			{
+				"id": "since",
+				"text": "Since when? A new headache is always taken seriously; the longer it lasts, the more likely it is primary."
+			},
+			{
+				"id": "where",
+				"text": "Where, how often, how severe, what kind of pain?"
+			},
+			{
+				"id": "long",
+				"text": "How long is an attack? 4 hours divides short from long headaches."
+			},
+			{
+				"id": "trig",
+				"text": "Triggers and relief: menstrual cycle, season, movement, lying down."
+			},
+			{
+				"id": "aura",
+				"text": "Accompaniments, and visual or sensory aura."
+			},
+			{
+				"id": "types",
+				"text": "One type of headache or several?"
+			},
+			{
+				"id": "over",
+				"text": "Which pain medicines, how many tablets, on how many days? Overuse causes chronic headache."
+			},
+			{
+				"id": "fam",
+				"text": "Family, habits, work and the effect on life."
+			},
+			{
+				"id": "three",
+				"text": "At the end: is there anything I have not asked? Why the consultation now? What do you expect from it?"
+			},
+			{
+				"id": "diary",
+				"text": "Ask how it is between attacks."
+			}
+		]
+	},
+	{
+		"id": "smj-weight-2024",
+		"authority": "smj",
+		"title": "Approach to weight loss in adults",
+		"short": "Singapore Medical Journal weight loss 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11182459/",
+		"published": "2024-05-10",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is a review article in a medical journal, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "def",
+				"text": "More than 5% of the usual weight in 6–12 months counts."
+			},
+			{
+				"id": "int",
+				"text": "Clarify whether it was intended."
+			},
+			{
+				"id": "cor",
+				"text": "Ask family or carers, and look at earlier records."
+			},
+			{
+				"id": "diet",
+				"text": "Diet, symptoms from all organs, social and family history."
+			},
+			{
+				"id": "mow",
+				"text": "Causes to go through: medicines, emotions, alcohol and anorexia, late-life paranoia, swallowing, mouth and teeth, money, wandering, thyroid and other glands, bowel, trouble eating, strict diets, stones, isolation."
+			},
+			{
+				"id": "scr",
+				"text": "Cancer screening that fits the age; no routine tumour markers."
+			},
+			{
+				"id": "fu",
+				"text": "No cause found: see again every 1–4 months."
+			}
+		]
+	},
+	{
+		"id": "dgn-seizure-2019",
+		"authority": "dgn",
+		"title": "SOP: First-ever epileptic seizure in adult patients",
+		"short": "First seizure procedure 2019",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7650127/",
+		"published": "2019-02-28",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "wit",
+				"text": "First ask witnesses for a detailed description; phone videos help."
+			},
+			{
+				"id": "type",
+				"text": "Kind of movement or sensation, one side or both, awareness."
+			},
+			{
+				"id": "acute",
+				"text": "Acute symptomatic: a present cause that can be found and removed."
+			},
+			{
+				"id": "sleep",
+				"text": "Lack of sleep does not make it a provoked seizure."
+			},
+			{
+				"id": "fam",
+				"text": "Family history and history around birth."
+			},
+			{
+				"id": "test",
+				"text": "Neurological examination, emergency blood tests and brain imaging for every first seizure."
+			},
+			{
+				"id": "recur",
+				"text": "After a first unprovoked seizure: estimate the risk of another one, then decide on medicine."
+			},
+			{
+				"id": "drive",
+				"text": "Driving is restricted."
+			}
+		]
+	},
+	{
+		"id": "fr-insomnia-2026",
+		"authority": "fr-insomnia",
+		"title": "Management of Insomnia Complaints by Non‐Sleep Specialist Physicians: A French DELPHI Consensus",
+		"short": "French insomnia Delphi 2026",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13003308/",
+		"published": "2025-07-17",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "hyg",
+				"text": "Recent or mild: sleep rules, and report at the next visit.",
+				"grade": "Strong consensus"
+			},
+			{
+				"id": "dia",
+				"text": "Long-standing or severe: sleep diary until the next visit.",
+				"grade": "Strong consensus"
+			},
+			{
+				"id": "ask",
+				"text": "Without a diary ask: bedtime and rising on weekdays and weekends, time to fall asleep, waking at night, total sleep, time awake in bed, naps.",
+				"grade": "Strong consensus"
+			},
+			{
+				"id": "com",
+				"text": "Look for depression, anxiety, sleep apnoea, restless legs, long illness and pain, and when each began.",
+				"grade": "Strong consensus"
+			},
+			{
+				"id": "ref",
+				"text": "Refer: long-standing or resistant insomnia, suspected apnoea or restless legs, very short sleep."
+			}
+		]
+	},
+	{
+		"id": "niddk-bladder-2021",
+		"authority": "niddk",
+		"title": "Diagnosis of Bladder Control Problems (Urinary Incontinence)",
+		"short": "NIDDK bladder control 2021",
+		"url": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/diagnosis",
+		"published": "2021-07-01",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Only the month of publication is known.",
+		"recommendations": [
+			{
+				"id": "dia",
+				"text": "Bladder diary for 2–3 days: drinks, times and amount of urine, leaks, urge, activity at that moment."
+			},
+			{
+				"id": "hist",
+				"text": "Ask symptoms, medical history and medicines."
+			},
+			{
+				"id": "test",
+				"text": "Urine test, cough test, and more tests when needed."
+			}
+		]
+	},
+	{
+		"id": "cdc-foodborne-2004",
+		"authority": "cdc",
+		"title": "Diagnosis and Management of Foodborne Illnesses: A Primer for Physicians and Other Health Care Professionals",
+		"short": "CDC foodborne illness 2004",
+		"url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5304a1.htm",
+		"published": "2004-04-16",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. An older document: tests have changed since 2004.",
+		"recommendations": [
+			{
+				"id": "food",
+				"text": "Ask about raw or undercooked eggs, meat, shellfish and fish, unpasteurised milk or juice, home-canned food."
+			},
+			{
+				"id": "who",
+				"text": "Ask if others have the same, and about farm, pets, day care, travel, camping, untreated water, picnics."
+			},
+			{
+				"id": "warn",
+				"text": "Bloody stool, fever, dehydration, nerve symptoms, long illness, severe pain; very young or old, or weak immunity."
+			},
+			{
+				"id": "cult",
+				"text": "Stool culture with fever, blood, weak immunity or outbreak."
+			},
+			{
+				"id": "par",
+				"text": "Long illness or travel: test for parasites."
+			},
+			{
+				"id": "rep",
+				"text": "Two or more people with the same illness from the same food: report."
+			}
+		]
+	},
+	{
+		"id": "cdc-tb-dx-2025",
+		"authority": "cdc",
+		"title": "Clinical and Laboratory Diagnosis for Tuberculosis",
+		"short": "CDC tuberculosis diagnosis 2025",
+		"url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html",
+		"published": "2025-01-31",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "sym",
+				"text": "Ask which symptoms and for how long."
+			},
+			{
+				"id": "exp",
+				"text": "Ask about contact with tuberculosis, earlier infection, disease or treatment."
+			},
+			{
+				"id": "risk",
+				"text": "Ask about risk factors and illnesses such as HIV and diabetes."
+			},
+			{
+				"id": "full",
+				"text": "Full evaluation: history, examination, test for infection, chest X-ray, laboratory."
+			},
+			{
+				"id": "hiv",
+				"text": "Offer everyone an HIV test."
+			},
+			{
+				"id": "rep",
+				"text": "Report suspected disease to the health authority."
+			}
+		]
+	},
+	{
+		"id": "jddg-skin-2026",
+		"authority": "ddg-letter",
+		"title": "E‐SSSential questions and 3‐D mnemonic to diagnose dermatologic diseases",
+		"short": "Three questions for the skin 2026",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13749588/",
+		"published": "2026-03-07",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is a clinical letter by one author on a teaching method, not a guideline.",
+		"recommendations": [
+			{
+				"id": "three",
+				"text": "Three questions first: since when, which symptoms, which treatment so far?"
+			},
+			{
+				"id": "why",
+				"text": "They cannot be seen by looking."
+			},
+			{
+				"id": "look",
+				"text": "Look first, talk later: a long story at the start misleads."
+			},
+			{
+				"id": "desc",
+				"text": "Describe from large to small: place, distribution, shape, type of lesion."
+			},
+			{
+				"id": "diff",
+				"text": "Name as many possible diseases as fit."
+			},
+			{
+				"id": "more",
+				"text": "Only then the longer history, aimed at the findings."
+			}
+		]
+	},
+	{
+		"id": "vadod-lbp-2022",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline for the Diagnosis and Treatment of Low Back Pain: pocket card",
+		"short": "VA/DoD low back pain 2022",
+		"url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Pain/lbp/VADODLBPCPGPocketCardFinal508.pdf",
+		"published": "2022-02-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Only the month of publication is known.",
+		"recommendations": [
+			{
+				"id": "cauda",
+				"text": "Urinary retention, incontinence, saddle numbness, loss of anal tone, severe or growing weakness of the legs: emergency MRI."
+			},
+			{
+				"id": "inf",
+				"text": "Fever, weak immunity, injected drugs, recent infection, catheter: MRI and ESR or CRP."
+			},
+			{
+				"id": "fx",
+				"text": "Osteoporosis, long steroid use, 75 or older, recent injury, overuse in the young: X-ray."
+			},
+			{
+				"id": "ca",
+				"text": "Earlier cancer with new pain, weight loss, no better after 1 month, over 50, several risks: MRI and X-ray."
+			}
+		]
+	},
+	{
+		"id": "ces-review-2024",
+		"authority": "ces-ireland",
+		"title": "A comparison of available guidelines for the detection of cauda equina syndrome and assessing the need for further clinical guidance in Ireland",
+		"short": "Cauda equina guidelines compared 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11294425/",
+		"published": "2024-03-20",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "signs",
+				"text": "Named by 13 guidelines: back pain (all), leg pain (11), saddle numbness (12), bladder trouble (all), bowel trouble (12), leg weakness (11), sexual trouble (6)."
+			},
+			{
+				"id": "early",
+				"text": "Look for the early signs, not only for the late ones."
+			},
+			{
+				"id": "mri",
+				"text": "Urgent MRI of the lumbar spine; CT myelogram when MRI is not possible.",
+				"grade": "8 of 10 sources"
+			},
+			{
+				"id": "trans",
+				"text": "No MRI on site or at night: transfer at once."
+			}
+		]
+	},
+	{
+		"id": "neck-redflags-2024",
+		"authority": "redflag-neck",
+		"title": "Red flags for potential serious pathologies in people with neck pain: a systematic review of clinical practice guidelines",
+		"short": "Red flags in neck pain guidelines 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11618059/",
+		"published": "2024-12-04",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "care",
+				"text": "Use red flags with care, together with judgement: guidelines hardly agree on them."
+			},
+			{
+				"id": "cspine",
+				"text": "After an injury: the Canadian C-spine rule is the only one with good evidence.",
+				"grade": "Level 1"
+			},
+			{
+				"id": "none",
+				"text": "No red flags does not exclude a serious illness."
+			}
+		]
+	},
+	{
+		"id": "msk-redflags-2025",
+		"authority": "redflag-msk",
+		"title": "Standardized Definition of Red Flags in Musculoskeletal Care: A Comprehensive Review of Clinical Practice Guidelines",
+		"short": "Red flags in musculoskeletal care 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12195327/",
+		"published": "2025-05-28",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "inf",
+				"text": "Infection: fever, recent infection, weak immunity, drug use, HIV, night sweats."
+			},
+			{
+				"id": "ca",
+				"text": "Cancer: earlier cancer, weight loss, over 50, pain at night, not eased by rest, no better after a month."
+			},
+			{
+				"id": "myel",
+				"text": "Myelopathy: stiff gait, clumsy hands, bladder or bowel trouble."
+			},
+			{
+				"id": "diss",
+				"text": "Artery dissection: recent neck injury or sudden movement, severe one-sided pain, signs of stroke, dizziness, Horner syndrome."
+			},
+			{
+				"id": "infl",
+				"text": "Inflammatory arthritis: several swollen joints, morning stiffness over 30 minutes."
+			},
+			{
+				"id": "clus",
+				"text": "A cluster counts: one sign alone, such as age over 50, is not enough to refer."
+			},
+			{
+				"id": "cran",
+				"text": "Sudden severe headache, loss of consciousness, double vision: look inside the skull."
+			}
+		]
+	},
+	{
+		"id": "it-ped-headache-2022",
+		"authority": "it-headache",
+		"title": "Pediatric Headache in Primary Care and Emergency Departments: Consensus with RAND/UCLA Method",
+		"short": "Headache in children, Italian consensus 2022",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8877535/",
+		"published": "2022-01-19",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "hist",
+				"text": "Collect the history for red flags; full examination with vital signs and nerves.",
+				"grade": "Recommendation 1–2"
+			},
+			{
+				"id": "wake",
+				"text": "Wakes the child or is there on waking; worse lying, straining, coughing."
+			},
+			{
+				"id": "sud",
+				"text": "Sudden, very severe headache."
+			},
+			{
+				"id": "chg",
+				"text": "Growing, or changed in strength, number or pattern; poor answer to treatment; at the back of the head."
+			},
+			{
+				"id": "age",
+				"text": "Under 5 years, or a recent head injury."
+			},
+			{
+				"id": "risk",
+				"text": "Sickle cell disease, clotting disorder, weak immunity, tumour, heart shunt, hydrocephalus or its shunt, neurofibromatosis."
+			},
+			{
+				"id": "mood",
+				"text": "Changes of mood or behaviour."
+			},
+			{
+				"id": "diary",
+				"text": "Repeated headache without red flags: careful history of illness and medicines, and a headache diary."
+			}
+		]
+	},
+	{
+		"id": "ssa-fever-2021",
+		"authority": "ssa-fever",
+		"title": "Management of acute fever in children: Consensus recommendations for community and primary healthcare providers in sub-Saharan Africa",
+		"short": "Fever in children, sub-Saharan Africa 2021",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8063696/",
+		"published": "2021-04-10",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "ask",
+				"text": "Ask: onset, how long, always or on and off, answer to medicine; other symptoms; recent antibiotics; vaccines, also in the last 48 hours; travel, malaria; others ill, crèche; earlier illnesses; activity, joint pain, bruises."
+			},
+			{
+				"id": "age",
+				"text": "Danger: under 3 months."
+			},
+			{
+				"id": "eat",
+				"text": "Danger: does not eat or drink normally, or vomits all the time."
+			},
+			{
+				"id": "beh",
+				"text": "Danger: does not respond, drowsy, cries without end."
+			},
+			{
+				"id": "long",
+				"text": "Danger: fever over 48 hours, or over 40 °C."
+			},
+			{
+				"id": "br",
+				"text": "Danger: abnormal breathing, convulsions, rash that does not fade under pressure."
+			},
+			{
+				"id": "ur",
+				"text": "Danger: very dark urine or crying when passing it; swollen limb or joint."
+			},
+			{
+				"id": "dry",
+				"text": "Danger: looks very ill, sunken eyes or fontanelle, dry mouth, no tears."
+			}
+		]
+	},
+	{
+		"id": "fapd-2025",
+		"authority": "fapd-exp",
+		"title": "Understanding functional abdominal pain disorders among children: a multidisciplinary expert consensus statement",
+		"short": "Functional belly pain in children 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12108103/",
+		"published": "2025-05-12",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "hist",
+				"text": "Full medical and diet history and an examination.",
+				"grade": "100%"
+			},
+			{
+				"id": "soc",
+				"text": "Ask about the life of child and parents: stress can trigger pain.",
+				"grade": "100%"
+			},
+			{
+				"id": "alarm",
+				"text": "The more alarm signs, the more likely a disease of the organs; for example weight loss, delayed puberty, blood in the stool.",
+				"grade": "100%"
+			},
+			{
+				"id": "abuse",
+				"text": "The history should also explore the possibility of abuse."
+			},
+			{
+				"id": "inv",
+				"text": "Alarm signs: endoscopy, ultrasound, laboratory."
+			},
+			{
+				"id": "simple",
+				"text": "First simple tests, such as stool and hidden blood."
+			},
+			{
+				"id": "none",
+				"text": "No alarm sign and normal findings: functional pain is likely."
+			}
+		]
+	},
+	{
+		"id": "be-bpmh-2022",
+		"authority": "be-bpmh",
+		"title": "Development and Delphi validation of a Best Possible Medication History form",
+		"short": "Best possible medication history form 2022",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9986933/",
+		"published": "2022-04-12",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "def",
+				"text": "A thorough history of all regular medicines, prescribed or not: name, dose, how often, by which way, really taken or not, from several sources."
+			},
+			{
+				"id": "acute",
+				"text": "Regular medicines and those taken only when needed.",
+				"grade": "92%"
+			},
+			{
+				"id": "home",
+				"text": "Who manages the medicines at home?"
+			},
+			{
+				"id": "q",
+				"text": "Questions the patient has about the medicines."
+			},
+			{
+				"id": "all",
+				"text": "Allergies and side effects."
+			},
+			{
+				"id": "adh",
+				"text": "Is it really taken as prescribed?"
+			},
+			{
+				"id": "forms",
+				"text": "Ask by form: drops, patches, inhalers, injections, syrups, suppositories."
+			},
+			{
+				"id": "life",
+				"text": "Lifestyle belongs to the general part.",
+				"grade": "90%"
+			}
+		]
+	},
+	{
+		"id": "dgaki-drug-2023",
+		"authority": "dgaki-drug",
+		"title": "Guideline for allergological diagnosis of drug hypersensitivity reactions",
+		"short": "German drug hypersensitivity guideline 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10495942/",
+		"published": "2023-08-09",
+		"license": "cc-by-2.5",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "photo",
+				"text": "Photos of the skin in the acute phase help.",
+				"grade": "Strong consensus"
+			},
+			{
+				"id": "line",
+				"text": "Several medicines: draw a time line.",
+				"grade": "Strong consensus"
+			},
+			{
+				"id": "rec",
+				"text": "Use all records of the reaction, and a standard questionnaire.",
+				"grade": "Strong consensus"
+			},
+			{
+				"id": "now",
+				"text": "Immediate: within 1 hour, rarely up to 6 hours: hives, swelling, asthma, anaphylaxis."
+			},
+			{
+				"id": "late",
+				"text": "Maculopapular rash: 4–14 days after the start; again after 1–4 days on repeat."
+			},
+			{
+				"id": "sjs",
+				"text": "SJS/TEN 4–28 days, DRESS 2–8 weeks after the start."
+			},
+			{
+				"id": "test",
+				"text": "Then skin tests, laboratory, and a provocation test when needed.",
+				"grade": "Strong consensus"
+			},
+			{
+				"id": "pass",
+				"text": "Write the result in an allergy passport, with the medicines that are tolerated.",
+				"grade": "Strong consensus"
+			},
+			{
+				"id": "pen",
+				"text": "Almost 10% report penicillin allergy; most are never confirmed."
+			}
+		]
+	},
+	{
+		"id": "safp-food-2022",
+		"authority": "safp",
+		"title": "Adverse reactions to food: Navigating the maze in primary health care",
+		"short": "SA Family Practice food reactions 2022",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9350490/",
+		"published": "2022-07-21",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is a review article in a medical journal, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "first",
+				"text": "An allergy-focused history comes before any test."
+			},
+			{
+				"id": "exp",
+				"text": "Exposure: was it really eaten? In babies also formula or breast milk."
+			},
+			{
+				"id": "all",
+				"text": "Allergen: milk, egg, nuts, soy, wheat, fish are the most common."
+			},
+			{
+				"id": "time",
+				"text": "Timing: IgE reactions mostly at once; others up to 72 hours later."
+			},
+			{
+				"id": "env",
+				"text": "Environment: weaning, eating out, parties."
+			},
+			{
+				"id": "rep",
+				"text": "Reproducible: every time with the same food."
+			},
+			{
+				"id": "sym",
+				"text": "Symptoms: hives, swelling, vomiting, wheeze, collapse; or late: eczema, diarrhoea, blood in stool, poor growth."
+			},
+			{
+				"id": "test",
+				"text": "Tests show sensitisation, not how severe; read them with the history."
+			},
+			{
+				"id": "diary",
+				"text": "Food and symptom diary for 14 days."
+			},
+			{
+				"id": "diet",
+				"text": "Do not remove foods without a dietitian."
+			}
+		]
+	},
+	{
+		"id": "cdc-contra-2024",
+		"authority": "cdc",
+		"title": "Contraindications and Precautions: General Best Practices for Immunization",
+		"short": "CDC vaccine contraindications 2024",
+		"url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html",
+		"published": "2024-07-25",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "each",
+				"text": "Ask before every dose."
+			},
+			{
+				"id": "sev",
+				"text": "Severe allergic reaction to an earlier dose or a component: not this vaccine."
+			},
+			{
+				"id": "live",
+				"text": "Pregnancy or severely weakened immunity: no live vaccines."
+			},
+			{
+				"id": "enc",
+				"text": "Encephalopathy within 7 days after a pertussis vaccine: not again."
+			},
+			{
+				"id": "ill",
+				"text": "Moderate or severe illness: usually wait."
+			},
+			{
+				"id": "gbs",
+				"text": "Guillain-Barré syndrome within 6 weeks of an earlier dose: weigh."
+			},
+			{
+				"id": "not",
+				"text": "No reason to wait: mild illness, antibiotics, born early, penicillin allergy, allergies in the family."
+			}
+		]
+	},
+	{
+		"id": "cdc-family-2026",
+		"authority": "cdc",
+		"title": "Family Health History and Adults",
+		"short": "CDC family health history 2026",
+		"url": "https://www.cdc.gov/family-health-history/family-health-history-and-you/family-health-history-and-adults.html",
+		"published": "2026-08-24",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "who",
+				"text": "Parents, brothers, sisters, children, grandparents, aunts, uncles, nieces and nephews, on both sides."
+			},
+			{
+				"id": "what",
+				"text": "Which diseases, age at diagnosis, age and cause of death, ancestry."
+			},
+			{
+				"id": "can",
+				"text": "Colorectal or breast cancer before 50, ovarian cancer, breast cancer in a man."
+			},
+			{
+				"id": "heart",
+				"text": "Early heart disease; LDL cholesterol over 190."
+			},
+			{
+				"id": "dm",
+				"text": "Parent, brother or sister with type 2 diabetes."
+			},
+			{
+				"id": "bone",
+				"text": "Parent with a broken hip."
+			},
+			{
+				"id": "iron",
+				"text": "Brother or sister with haemochromatosis."
+			},
+			{
+				"id": "up",
+				"text": "Keep it up to date and share it with the doctor."
+			}
+		]
+	},
+	{
+		"id": "cdc-family-child-2026",
+		"authority": "cdc",
+		"title": "Family Health History and Your Child",
+		"short": "CDC family history and children 2026",
+		"url": "https://www.cdc.gov/family-health-history/family-health-history-and-you/family-health-history-and-your-child.html",
+		"published": "2026-08-24",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "dev",
+				"text": "Autism, ADHD, learning disorders in the family."
+			},
+			{
+				"id": "gen",
+				"text": "Birth defects, sickle cell disease and other genetic conditions."
+			},
+			{
+				"id": "early",
+				"text": "Heart disease, diabetes and others that began early."
+			},
+			{
+				"id": "tell",
+				"text": "Tell the child's doctor, also when something changes."
+			},
+			{
+				"id": "adop",
+				"text": "Adoption or donor: collect what can be known."
+			}
+		]
+	},
+	{
+		"id": "atsdr-exposure-2026",
+		"authority": "atsdr",
+		"title": "Taking an Exposure History",
+		"short": "ATSDR exposure history 2026",
+		"url": "https://www.atsdr.cdc.gov/environmental-medicine/hcp/csemtakinganexposurehistory/index.html",
+		"published": "2026-09-09",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "all",
+				"text": "Ask every patient, above all with an illness at an unusual age or one that does not answer to treatment."
+			},
+			{
+				"id": "scr",
+				"text": "Are others ill too? Better or worse at work, at home, at weekends?"
+			},
+			{
+				"id": "work",
+				"text": "Work history: all jobs, also military service and the present one, substances, protection."
+			},
+			{
+				"id": "home",
+				"text": "Home: heating, pesticides, water, renovation, hobbies, what is near the house."
+			},
+			{
+				"id": "dose",
+				"text": "When suspected: by which way, how much, how long, how often."
+			},
+			{
+				"id": "ref",
+				"text": "Tests, occupational medicine or poison centre."
+			},
+			{
+				"id": "grp",
+				"text": "Several people ill: tell the health authority."
+			}
+		]
+	},
+	{
+		"id": "rcp-occlung-2025",
+		"authority": "rcp-cm",
+		"title": "Occupational lung disease: What the general physician needs to know",
+		"short": "Occupational lung disease 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12032891/",
+		"published": "2025-04-02",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is a review article in a medical journal, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "ask",
+				"text": "Ask about work in everyone with breathing symptoms, above all adult-onset or returning asthma."
+			},
+			{
+				"id": "week",
+				"text": "Are symptoms worse at work and better away from it?"
+			},
+			{
+				"id": "short",
+				"text": "Short latency: occupational asthma, hypersensitivity pneumonitis."
+			},
+			{
+				"id": "long",
+				"text": "Long latency, usually 10 years or more: asbestos disease, silicosis, COPD, lung cancer."
+			},
+			{
+				"id": "job",
+				"text": "Asthma: animals, flour, latex, spray paint, glues, wood dust, hair dyes, metal salts."
+			},
+			{
+				"id": "asb",
+				"text": "Asbestos: plumbers, carpenters, construction, boat builders; 20–30 years later."
+			},
+			{
+				"id": "ref",
+				"text": "Suspicion: refer early to a specialist centre."
+			},
+			{
+				"id": "work",
+				"text": "Talk about the risks and benefits of staying in the job."
+			}
+		]
+	},
+	{
+		"id": "leuven-travel-2025",
+		"authority": "leuven-ed",
+		"title": "Fever in the Returning Traveler: A Practical Overview for Initial Management and Assessment in the ED",
+		"short": "Fever in the returning traveller 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13300984/",
+		"published": "2026-06-18",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is a review article in a medical journal, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "first",
+				"text": "A detailed travel and exposure history is the main tool; it decides the tests."
+			},
+			{
+				"id": "dates",
+				"text": "Dates of leaving and return, regions, purpose."
+			},
+			{
+				"id": "vfr",
+				"text": "Visiting friends and relatives: higher risk."
+			},
+			{
+				"id": "prep",
+				"text": "Vaccines, malaria tablets taken or not, nets, repellents, food care."
+			},
+			{
+				"id": "exp",
+				"text": "Fresh water, insect bites, food and water, animals, sexual contact."
+			},
+			{
+				"id": "mal",
+				"text": "From a malaria area: blood film or rapid test promptly."
+			},
+			{
+				"id": "short",
+				"text": "Under 14 days: malaria, dengue and other arboviruses, leptospirosis, typhoid."
+			},
+			{
+				"id": "soon",
+				"text": "Fever the day after one night in a malaria area: malaria is not plausible, it usually takes over 7 days."
+			},
+			{
+				"id": "home",
+				"text": "Think also of illnesses that have nothing to do with travel."
+			},
+			{
+				"id": "iso",
+				"text": "Strict protection against infection when a haemorrhagic fever is possible."
+			}
+		]
+	},
+	{
+		"id": "cdc-tick-2016",
+		"authority": "cdc",
+		"title": "Diagnosis and Management of Tickborne Rickettsial Diseases",
+		"short": "CDC tickborne rickettsial diseases 2016",
+		"url": "https://www.cdc.gov/mmwr/volumes/65/rr/rr6502a1-2.htm",
+		"published": "2016-05-13",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "out",
+				"text": "Ask about camping, hiking, fishing, hunting, gardening, golf, farm or forest work; also well-kept lawns."
+			},
+			{
+				"id": "trav",
+				"text": "Travel to an area with the disease within 2 weeks before the illness."
+			},
+			{
+				"id": "bite",
+				"text": "Only 55–60% with Rocky Mountain spotted fever remember a bite: no bite does not exclude it."
+			},
+			{
+				"id": "oth",
+				"text": "Ill family members, colleagues or dogs."
+			},
+			{
+				"id": "time",
+				"text": "Bite to illness: 3–12 days in Rocky Mountain spotted fever, 5–14 in ehrlichiosis and anaplasmosis."
+			},
+			{
+				"id": "rash",
+				"text": "The rash comes 2–4 days after the fever; under half have it in the first 3 days."
+			},
+			{
+				"id": "dox",
+				"text": "Suspicion: start doxycycline at once, also in children; do not wait for the laboratory or the rash."
+			}
+		]
+	},
+	{
+		"id": "niaaa-core-2025",
+		"authority": "niaaa",
+		"title": "Screen and Assess: Use Quick, Effective Methods (Core Resource on Alcohol)",
+		"short": "NIAAA Core Resource 2025",
+		"url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/screen-and-assess-use-quick-effective-methods",
+		"published": "2025-05-08",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "one",
+				"text": "One question: in the past year, how often 4 or more drinks (women) or 5 or more (men) in a day?"
+			},
+			{
+				"id": "aud",
+				"text": "Or AUDIT-C, three questions."
+			},
+			{
+				"id": "week",
+				"text": "Positive: days per week and drinks per day."
+			},
+			{
+				"id": "crit",
+				"text": "Then the 11 signs of alcohol use disorder: 2–3 mild, 4–5 moderate, 6 or more severe."
+			},
+			{
+				"id": "brief",
+				"text": "Heavy drinking without the disorder: brief advice."
+			},
+			{
+				"id": "treat",
+				"text": "Disorder: medicines, behavioural help, referral; safe withdrawal."
+			}
+		]
+	},
+	{
+		"id": "va-mhh-2026",
+		"authority": "va-ncptsd",
+		"title": "Military Health History Pocket Card for Health Professions Trainees and Clinicians",
+		"short": "VA military health history 2026",
+		"url": "https://department.va.gov/vha/academic-affiliations/wp-content/uploads/sites/59/2026/10/MHHPC-2026_POCKET-VERSION.pdf",
+		"published": "2026-01-01",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Only the year of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "gen",
+				"text": "Ask permission; health, medicines, chronic pain, vaccines, worries today."
+			},
+			{
+				"id": "serv",
+				"text": "When and where did you serve, in which branch? Head injury, also \"seeing stars\"?"
+			},
+			{
+				"id": "exp",
+				"text": "Chemical, biological, radiation; blast, noise, heat, dust: where, when, how long, how worried?"
+			},
+			{
+				"id": "mind",
+				"text": "Nightmares, on guard, numb, guilt; sadness, poor sleep; substance use."
+			},
+			{
+				"id": "home",
+				"text": "Where and with whom do you live, is it safe, could you lose it, do you need care?"
+			},
+			{
+				"id": "viol",
+				"text": "Violence by a partner, unwanted sexual experiences, also in service."
+			},
+			{
+				"id": "sui",
+				"text": "Thoughts of harming yourself or others: assess the risk."
+			}
+		]
+	},
+	{
+		"id": "ohid-migrant-2021",
+		"authority": "ohid",
+		"title": "Assessing new patients from overseas: migrant health guide",
+		"short": "UK migrant health guide: new patients 2021",
+		"url": "https://www.gov.uk/guidance/assessing-new-patients-from-overseas-migrant-health-guide",
+		"published": "2021-08-02",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "lang",
+				"text": "Language and need for an interpreter."
+			},
+			{
+				"id": "back",
+				"text": "Country of birth, countries lived in, time in the country, why they left, travel plans, ethnicity."
+			},
+			{
+				"id": "soc",
+				"text": "Support, housing, money, discrimination, school of the children, safeguarding."
+			},
+			{
+				"id": "heal",
+				"text": "Vaccines, teeth, eyes, nutrition, sexual health, infections, disability."
+			},
+			{
+				"id": "traum",
+				"text": "Work in a way that respects trauma."
+			}
+		]
+	},
+	{
+		"id": "br-spirit-2024",
+		"authority": "brpsych",
+		"title": "Brazilian Psychiatric Association guidelines on the integration of spirituality into mental health clinical practice: Part 1. Spiritual history and differential diagnosis",
+		"short": "Brazilian guideline on spiritual history 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10897776/",
+		"published": "2024-01-11",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "when",
+				"text": "Part of every mental health interview; begin from the social history."
+			},
+			{
+				"id": "q1",
+				"text": "Are you a spiritual or religious person? Tell me more."
+			},
+			{
+				"id": "q2",
+				"text": "How important is it in your life?"
+			},
+			{
+				"id": "q3",
+				"text": "Are you part of a community?"
+			},
+			{
+				"id": "q4",
+				"text": "Is it a source of strength? If not, what gives you strength?"
+			},
+			{
+				"id": "open",
+				"text": "Centred on the person, open questions, no preaching, no prescribing."
+			},
+			{
+				"id": "neg",
+				"text": "It may help or make things harder: ask about struggles."
+			},
+			{
+				"id": "brief",
+				"text": "Short interviews of about 5 minutes work."
+			}
+		]
+	},
+	{
+		"id": "ips-cl-2022",
+		"authority": "ips-india",
+		"title": "Assessment of Psychiatric Disorders in Consultation-Liaison Setting",
+		"short": "IPS psychiatric assessment in the general hospital 2022",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9122156/",
+		"published": "2022-03-23",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "pre",
+				"text": "Before: the diagnosis, all papers, earlier mental illness, what the referring doctor wants to know, nursing observations, invite the family."
+			},
+			{
+				"id": "open",
+				"text": "Begin with an open story about the present illness and the distress it brings."
+			},
+			{
+				"id": "veg",
+				"text": "Then sleep and appetite, which are easy for anybody."
+			},
+			{
+				"id": "int_",
+				"text": "Then worry, bodily distress, low mood; recent stress."
+			},
+			{
+				"id": "self",
+				"text": "Self-injury, also in the family."
+			},
+			{
+				"id": "ext",
+				"text": "Then agitation, anger, suspicion; hallucinations."
+			},
+			{
+				"id": "sub",
+				"text": "Substances, in detail."
+			},
+			{
+				"id": "fam",
+				"text": "Family history, development, personality, handling of stress."
+			},
+			{
+				"id": "del",
+				"text": "Delirium confirmed: look for its causes."
+			}
+		]
+	},
+	{
+		"id": "nimh-bssa",
+		"authority": "nimh",
+		"title": "ASQ Toolkit: Brief Suicide Safety Assessment Guide, adult outpatient",
+		"short": "NIMH ASQ safety assessment, adults",
+		"url": "https://www.nimh.nih.gov/research/research-conducted-at-nimh/asq-toolkit-materials/adult-outpatient/adult-outpatient-brief-suicide-safety-assessment-guide",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. The page gives no date.",
+		"recommendations": [
+			{
+				"id": "praise",
+				"text": "Thank the patient for speaking about it; see them alone."
+			},
+			{
+				"id": "now",
+				"text": "Thoughts of suicide right now: urgent; do not leave the person alone."
+			},
+			{
+				"id": "freq",
+				"text": "How often in the past weeks, and when last?"
+			},
+			{
+				"id": "plan",
+				"text": "Is there a plan? Which means, and are they at hand?"
+			},
+			{
+				"id": "past",
+				"text": "Earlier attempts: the strongest risk factor."
+			},
+			{
+				"id": "sym",
+				"text": "Depression, anxiety, impulsiveness, hopelessness, alcohol and drugs, sleep."
+			},
+			{
+				"id": "sup",
+				"text": "Support, stress, reasons for living."
+			},
+			{
+				"id": "safe",
+				"text": "Make a safety plan and make means hard to reach; no \"contract\"."
+			},
+			{
+				"id": "disp",
+				"text": "Emergency assessment, or referral within 72 hours, or follow-up; contact within 48 hours."
+			}
+		]
+	},
+	{
+		"id": "va-pcptsd-2026",
+		"authority": "va-ncptsd",
+		"title": "Primary Care PTSD Screen for DSM-5 (PC-PTSD-5)",
+		"short": "VA PC-PTSD-5",
+		"url": "https://www.ptsd.va.gov/professional/assessment/screens/pc-ptsd.asp",
+		"published": "2026-09-16",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "ev",
+				"text": "First: ever an event that was unusually frightening, horrible or traumatic? If not, the score is 0."
+			},
+			{
+				"id": "five",
+				"text": "Five questions about the past month: nightmares or thoughts, avoiding, on guard, numb or detached, guilt or blame."
+			},
+			{
+				"id": "cut",
+				"text": "Cut-off 4; for women a lower one may be considered."
+			},
+			{
+				"id": "next",
+				"text": "Positive: structured interview (CAPS-5) or PCL-5."
+			}
+		]
+	},
+	{
+		"id": "ips-intox-2023",
+		"authority": "ips-india",
+		"title": "Clinical Practice Guidelines for Assessment and Management of Patients with Substance Intoxication Presenting to the Emergency Department",
+		"short": "IPS substance intoxication 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10096213/",
+		"published": "2023-01-30",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "ep",
+				"text": "This time: how much, which preparation, over how long, mixed with what?"
+			},
+			{
+				"id": "prev",
+				"text": "The same about earlier times."
+			},
+			{
+				"id": "risk",
+				"text": "Driving, machines, falls and accidents while intoxicated."
+			},
+			{
+				"id": "hide",
+				"text": "People may hold back for fear of the law or others: keep it in mind."
+			},
+			{
+				"id": "ct",
+				"text": "Altered mind and no history: consider a head CT."
+			},
+			{
+				"id": "mix",
+				"text": "Antidotes with care: they can unmask other substances."
+			},
+			{
+				"id": "ben",
+				"text": "Flumazenil not with epilepsy, benzodiazepine dependence or head injury."
+			},
+			{
+				"id": "sev",
+				"text": "Severe and cannot tell: stabilise first."
+			}
+		]
+	},
+	{
+		"id": "ips-perinatal-2022",
+		"authority": "ips-india",
+		"title": "Management of Psychiatric Disorders during the Perinatal Period",
+		"short": "IPS psychiatric disorders around birth 2022",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9122153/",
+		"published": "2022-03-23",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "priv",
+				"text": "Privacy: psychological signs are hard to tell in a crowded room."
+			},
+			{
+				"id": "who",
+				"text": "Whooley: in the past month, down, depressed or hopeless? Little interest or pleasure?"
+			},
+			{
+				"id": "preg",
+				"text": "Planned, wanted? Worries about her own health or the baby? Earlier pregnancies, losses, hard births."
+			},
+			{
+				"id": "past",
+				"text": "Earlier mental illness and its treatment; family history."
+			},
+			{
+				"id": "med",
+				"text": "Exclude thyroid disease, high blood pressure, epilepsy, fever with confusion and others."
+			},
+			{
+				"id": "viol",
+				"text": "Substance use of both partners, violence at home, earlier abuse, support."
+			},
+			{
+				"id": "sui",
+				"text": "Always ask about ideas, plans or attempts of suicide."
+			},
+			{
+				"id": "inf",
+				"text": "Judge also the risk for the baby, and the bond."
+			},
+			{
+				"id": "hosp",
+				"text": "High risk: hospital with intensive care, perhaps apart from the baby for a time."
+			}
+		]
+	},
+	{
+		"id": "cdc-sexhist-2024",
+		"authority": "cdc",
+		"title": "A Guide to Taking a Sexual History",
+		"short": "CDC sexual history 2024",
+		"url": "https://www.cdc.gov/sti/hcp/clinical-guidance/taking-a-sexual-history.html",
+		"published": "2024-06-26",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "ok",
+				"text": "Ask permission; say that all patients are asked and that it is confidential."
+			},
+			{
+				"id": "p1",
+				"text": "Partners: any kind of sex, how many in the past months, gender, do they have others?"
+			},
+			{
+				"id": "p2",
+				"text": "Practices: oral, vaginal, anal; how partners are met; drugs, exchange for money."
+			},
+			{
+				"id": "p3",
+				"text": "Protection: condoms how often, PrEP, vaccines against HPV, hepatitis A and B."
+			},
+			{
+				"id": "p4",
+				"text": "Past infections: tested, diagnosed, treated, symptoms, partner."
+			},
+			{
+				"id": "p5",
+				"text": "Pregnancy intention: wanted, when, contraception."
+			},
+			{
+				"id": "end_",
+				"text": "Other worries; violence; sexual function."
+			},
+			{
+				"id": "do",
+				"text": "Tests by practice, prevention, counselling."
+			}
+		]
+	},
+	{
+		"id": "smj-ed-2024",
+		"authority": "smj",
+		"title": "Erectile dysfunction: assessment and management in primary care",
+		"short": "Singapore Medical Journal erectile dysfunction 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11060640/",
+		"published": "2024-03-26",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is a review article in a medical journal, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "ask",
+				"text": "Doctors should ask: patients are embarrassed; men with diabetes have it 3.5 times as often."
+			},
+			{
+				"id": "mean",
+				"text": "Clarify what is meant: low desire, ejaculation and trouble of the partner are often called erectile dysfunction."
+			},
+			{
+				"id": "iief",
+				"text": "IIEF-5: a score under 21 suggests it."
+			},
+			{
+				"id": "sit",
+				"text": "Onset, how long, course, in every situation or only with a partner, earlier treatment."
+			},
+			{
+				"id": "noc",
+				"text": "Night or morning erections remain: points to the mind."
+			},
+			{
+				"id": "hypo",
+				"text": "Tired, weight gain, low desire: low testosterone."
+			},
+			{
+				"id": "psy",
+				"text": "Mood, relationship, stress at work."
+			},
+			{
+				"id": "cv",
+				"text": "Everyone: blood pressure, lipids, sugar; it is a risk sign for the heart."
+			},
+			{
+				"id": "fit",
+				"text": "Ask about exercise tolerance; high risk: cardiologist before sex."
+			},
+			{
+				"id": "drug",
+				"text": "Medicines such as beta-blockers and thiazides."
+			}
+		]
+	},
+	{
+		"id": "ips-sexual-2017",
+		"authority": "ips-india",
+		"title": "Clinical Practice Guidelines for Management of Sexual Dysfunction",
+		"short": "IPS sexual dysfunction 2017",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5310110/",
+		"published": "2017-01-01",
+		"license": "cc-by-nc-sa-3.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Only the month of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "open",
+				"text": "Encourage openness and questions; the patient may ask at any time."
+			},
+			{
+				"id": "desc",
+				"text": "Describe the problem: time and manner of onset, course, present state, other illness."
+			},
+			{
+				"id": "org",
+				"text": "Look for what separates mind from body."
+			},
+			{
+				"id": "cpl",
+				"text": "See the partners also together, and note how they deal with each other."
+			},
+			{
+				"id": "week",
+				"text": "Timetable of life: a normal week shows how much time is left for the couple."
+			},
+			{
+				"id": "med",
+				"text": "All medicines, also without prescription and traditional aphrodisiacs."
+			},
+			{
+				"id": "which",
+				"text": "Several problems: which one came first? Is a mental illness or conflict behind it?"
+			},
+			{
+				"id": "mot",
+				"text": "What do they expect, how motivated are they?"
+			}
+		]
+	},
+	{
+		"id": "ips-sv-2023",
+		"authority": "ips-india",
+		"title": "Clinical Practice Guidelines for Assessment and Management of Psychiatric Emergencies in Victims of Sexual Violence",
+		"short": "IPS care after sexual violence 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10096199/",
+		"published": "2023-01-30",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "cons",
+				"text": "Informed consent for examination, evidence and police; she can withdraw it at any time."
+			},
+			{
+				"id": "priv",
+				"text": "Private; police do not stay in the room."
+			},
+			{
+				"id": "list",
+				"text": "Listen carefully; do not press her to talk; care with an interpreter."
+			},
+			{
+				"id": "sep",
+				"text": "Speak with the survivor apart from companions: one of them may be the offender."
+			},
+			{
+				"id": "hist",
+				"text": "Date, time, duration, number of offenders, substances, physical violence."
+			},
+			{
+				"id": "aid",
+				"text": "First aid and life-saving treatment do not wait for consent."
+			},
+			{
+				"id": "supp",
+				"text": "She is not left alone during examination; trusted person with her consent."
+			},
+			{
+				"id": "mind",
+				"text": "Psychological first aid; ask about thoughts of suicide."
+			}
+		]
+	},
+	{
+		"id": "figo-aub-2024",
+		"authority": "figo-pcos-aub",
+		"title": "Contemporary evaluation of women and girls with abnormal uterine bleeding: FIGO Systems 1 and 2",
+		"short": "FIGO abnormal uterine bleeding 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10952771/",
+		"published": "2023-08-04",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "freq",
+				"text": "Frequency: 24 to 38 days is normal."
+			},
+			{
+				"id": "dur",
+				"text": "Duration: up to 8 days is normal."
+			},
+			{
+				"id": "reg",
+				"text": "Regularity: shortest and longest cycle differ by up to 7 days (26–41 years) or 9 days (18–25 and 42–45)."
+			},
+			{
+				"id": "vol",
+				"text": "Volume: heavy when it harms daily life."
+			},
+			{
+				"id": "inter",
+				"text": "Any bleeding between regular periods is abnormal."
+			},
+			{
+				"id": "ov",
+				"text": "Irregular: suggests trouble with ovulation."
+			},
+			{
+				"id": "chr",
+				"text": "Long-standing: a detailed history, then the causes by PALM-COEIN."
+			}
+		]
+	},
+	{
+		"id": "cdc-qfp-2014",
+		"authority": "cdc",
+		"title": "Providing Quality Family Planning Services",
+		"short": "CDC/OPA family planning 2014",
+		"url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr6304a1.htm",
+		"published": "2014-04-25",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. A newer federal guideline of 2024 exists.",
+		"recommendations": [
+			{
+				"id": "plan",
+				"text": "Do you want children, how many, when? Confirm before choosing a method."
+			},
+			{
+				"id": "rap",
+				"text": "Open questions, privacy, confidentiality, empathy."
+			},
+			{
+				"id": "hw",
+				"text": "Women: last period, cycle, bleeding; births and gynaecology; contraception now; allergies; recent sex, birth, miscarriage; illnesses, infections; smoking before combined hormones."
+			},
+			{
+				"id": "hm",
+				"text": "Men: condoms, allergy to them, contraception of the partner, recent sex; taking the history must not delay condoms."
+			},
+			{
+				"id": "exp",
+				"text": "Earlier experience with methods, and wishes."
+			},
+			{
+				"id": "phys",
+				"text": "Blood pressure before combined hormones; no routine pelvic examination."
+			},
+			{
+				"id": "teach",
+				"text": "Give the method the same day when possible; plan its use; check understanding."
+			},
+			{
+				"id": "iw",
+				"text": "Infertility, women: how long trying, how often and when, earlier pregnancies, first period, cycle, pain, infections, operations, thyroid, medicines, family; galactorrhoea, hair growth."
+			},
+			{
+				"id": "im",
+				"text": "Infertility, men: illnesses such as diabetes, operations, infections, medicines, heat and toxins, earlier children, sexual function."
+			},
+			{
+				"id": "pw",
+				"text": "Before pregnancy: earlier preterm birth, caesarean, miscarriage, stillbirth; smoking, alcohol, drugs; medicines that harm; genetic conditions; family."
+			}
+		]
+	},
+	{
+		"id": "figo-precon-2025",
+		"authority": "figo-preterm",
+		"title": "FIGO good practice recommendations on preconception care: A strategy to prevent preterm birth",
+		"short": "FIGO preconception care to prevent preterm birth 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12553113/",
+		"published": "2025-08-26",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "inf",
+				"text": "Do not only ask if a pregnancy is planned: offer information on health before pregnancy."
+			},
+			{
+				"id": "int_",
+				"text": "18 to 24 months between pregnancies; under 6 months raises the risk."
+			},
+			{
+				"id": "prev",
+				"text": "Earlier preterm birth, early preeclampsia, caesarean at full dilatation, operation on the cervix: higher risk."
+			},
+			{
+				"id": "dis",
+				"text": "Diabetes, thyroid, HIV, hepatitis B: treat before pregnancy."
+			},
+			{
+				"id": "med",
+				"text": "Change blood thinners by mouth and antiepileptic medicines; contraception while on isotretinoin."
+			},
+			{
+				"id": "sup",
+				"text": "Folic acid, iron when lacking, rubella and hepatitis B vaccines."
+			},
+			{
+				"id": "life",
+				"text": "Stop smoking and alcohol; weight: BMI under 19 or over 30 raises the risk."
+			},
+			{
+				"id": "mind",
+				"text": "Mental health and eating disorders before pregnancy."
+			},
+			{
+				"id": "age",
+				"text": "Under 19 and over 35: higher risk."
+			}
+		]
+	},
+	{
+		"id": "ips-child-2019",
+		"authority": "ips-india",
+		"title": "Clinical Practice Guidelines for Assessment of Children and Adolescents",
+		"short": "IPS assessment of children and adolescents 2019",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6345125/",
+		"published": "2019-01-01",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Only the month of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "alone",
+				"text": "Speak also with the child alone, above all older children, conflict, trauma, or care homes."
+			},
+			{
+				"id": "ado",
+				"text": "Adolescents: first together, then alone before the parents."
+			},
+			{
+				"id": "conf",
+				"text": "Explain confidentiality and its limits; no false promises."
+			},
+			{
+				"id": "play",
+				"text": "Small children: play shows more than questions."
+			},
+			{
+				"id": "neut",
+				"text": "Begin on neutral ground: school, interests, music, sport."
+			},
+			{
+				"id": "dev",
+				"text": "Pregnancy, birth, development without gaps from the start, temperament with examples."
+			},
+			{
+				"id": "func",
+				"text": "Effect at home, at school, with friends; best level before."
+			},
+			{
+				"id": "school",
+				"text": "Information from child, parents and teachers."
+			},
+			{
+				"id": "str",
+				"text": "Ask about strengths and skills."
+			},
+			{
+				"id": "diff",
+				"text": "Stories of parents and child often differ: that is normal."
+			}
+		]
+	},
+	{
+		"id": "ips-childem-2023",
+		"authority": "ips-india",
+		"title": "Clinical Practice Guidelines for Assessment and Management of Children and Adolescents Presenting with Psychiatric Emergencies",
+		"short": "IPS child psychiatric emergencies 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10096198/",
+		"published": "2023-01-30",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "q1",
+				"text": "Have you had thoughts of wanting to harm yourself?"
+			},
+			{
+				"id": "q2",
+				"text": "Do you have a plan how?"
+			},
+			{
+				"id": "q3",
+				"text": "Have you ever taken steps or prepared for it?"
+			},
+			{
+				"id": "q4",
+				"text": "Have you tried to hurt yourself before? When and how?"
+			},
+			{
+				"id": "q5",
+				"text": "Is there anything or anyone who would keep you from doing it?"
+			}
+		]
+	},
+	{
+		"id": "niaaa-youth-2021",
+		"authority": "niaaa",
+		"title": "Alcohol Screening and Brief Intervention for Youth: A Practitioner's Guide",
+		"short": "NIAAA youth guide 2021",
+		"url": "https://www.niaaa.nih.gov/sites/default/files/publications/YouthGuide.pdf",
+		"published": "2021-01-01",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Only the year of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "fr",
+				"text": "Ages 9–14: first ask about friends who drink, then about the child."
+			},
+			{
+				"id": "self",
+				"text": "Ages 14–18: first the own drinking, days in the past year; then friends."
+			},
+			{
+				"id": "mod",
+				"text": "Moderate risk from: 1 day at 12–15, 6 days at 16–17, 12 days at 18."
+			},
+			{
+				"id": "high",
+				"text": "Highest risk from: 1 day at 11, 6 days at 12–15, 12 at 16, 24 at 17, 52 at 18."
+			},
+			{
+				"id": "alone",
+				"text": "Ask without the parents."
+			},
+			{
+				"id": "no",
+				"text": "Not drinking: praise; friends drink: more risk, talk about it."
+			},
+			{
+				"id": "brief",
+				"text": "Lower risk: brief advice. Moderate: advice or motivational talk."
+			},
+			{
+				"id": "ref",
+				"text": "Highest: motivational talk, think of referral."
+			},
+			{
+				"id": "fu",
+				"text": "See again within a month."
+			},
+			{
+				"id": "car",
+				"text": "Drinking and driving, or riding along: act at once."
+			}
+		]
+	},
+	{
+		"id": "atsdr-ped-2023",
+		"authority": "atsdr",
+		"title": "Taking a Pediatric Exposure History",
+		"short": "ATSDR paediatric exposure history 2023",
+		"url": "https://archive.cdc.gov/www_atsdr_cdc_gov/csem/pediatric-exposure-history/purpose.html",
+		"published": "2023-05-26",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "pre",
+				"text": "Before and during pregnancy: smoking, fish, renovation, work."
+			},
+			{
+				"id": "well",
+				"text": "Well-child visits: home, water for formula, smoke, renovation, pesticides."
+			},
+			{
+				"id": "teen",
+				"text": "Teenagers: jobs and hobbies."
+			},
+			{
+				"id": "sick",
+				"text": "Sick visits: think of exposure when the illness is unusual or stays."
+			},
+			{
+				"id": "par",
+				"text": "Parents can carry substances home on clothes."
+			},
+			{
+				"id": "sub",
+				"text": "Lead, carbon monoxide, mercury in fish, pesticides, tobacco smoke."
+			},
+			{
+				"id": "full",
+				"text": "Suspected: full history; tests after speaking with an expert."
+			}
+		]
+	},
+	{
+		"id": "csa-dx-2024",
+		"authority": "csa-review",
+		"title": "Diagnosis of Child Sexual Abuse",
+		"short": "Diagnosis of child sexual abuse 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11642304/",
+		"published": "2024-11-30",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is a review article in a medical journal, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "sep",
+				"text": "Question parent or carer and child separately; the child preferably alone."
+			},
+			{
+				"id": "par",
+				"text": "Parent: what made you think so, how did it start, when was the child last with that person, symptoms, behaviour, earlier injury, who lives at home?"
+			},
+			{
+				"id": "open",
+				"text": "Open questions in words of the child; no suggesting, no leading, no yes or no questions."
+			},
+			{
+				"id": "calm",
+				"text": "Calm, trustworthy; the child may ask too: we are here to make sure you are healthy and safe."
+			},
+			{
+				"id": "words",
+				"text": "Write the answers down word for word."
+			},
+			{
+				"id": "exam",
+				"text": "A normal examination does not exclude abuse."
+			},
+			{
+				"id": "gen",
+				"text": "Begin with general questions, hobbies, then: tell me why you are here today."
+			},
+			{
+				"id": "names",
+				"text": "Ask what the child calls the parts of the body."
+			}
+		]
+	},
+	{
+		"id": "niddk-bedwet-2017",
+		"authority": "niddk",
+		"title": "Diagnosis of Bladder Control Problems & Bedwetting in Children",
+		"short": "NIDDK bedwetting 2017",
+		"url": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems-bedwetting-children/diagnosis",
+		"published": "2017-09-01",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Only the month of publication is known.",
+		"recommendations": [
+			{
+				"id": "when",
+				"text": "When and how often wet, day or night, dry periods before."
+			},
+			{
+				"id": "fam",
+				"text": "Bedwetting in the family."
+			},
+			{
+				"id": "stool",
+				"text": "Stools: constipation."
+			},
+			{
+				"id": "dia",
+				"text": "Diary of drinks, toilet, wet times."
+			},
+			{
+				"id": "ur",
+				"text": "Urine test for infection and diabetes."
+			}
+		]
+	},
+	{
+		"id": "eu-sleep-2024",
+		"authority": "eu-childsleep",
+		"title": "European expert guidance on management of sleep onset insomnia and melatonin use in typically developing children",
+		"short": "European guidance on sleep onset insomnia in children 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11192690/",
+		"published": "2024-04-16",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "eval",
+				"text": "First: pattern of sleep, where the child sleeps, bedtime routine, how parents respond at bedtime and at night."
+			},
+			{
+				"id": "dia",
+				"text": "Sleep diary for about 2 weeks."
+			},
+			{
+				"id": "oth",
+				"text": "Ask about apnoea, restless legs, narcolepsy: specialist."
+			},
+			{
+				"id": "ill",
+				"text": "Allergy, pain, ear infection, reflux, mental illness: treat them."
+			},
+			{
+				"id": "hyg",
+				"text": "Then sleep rules, a fixed routine, no screens 1–2 hours before bed."
+			},
+			{
+				"id": "beh",
+				"text": "Then behavioural therapy."
+			},
+			{
+				"id": "mel",
+				"text": "Melatonin does not replace good habits."
+			}
+		]
+	},
+	{
+		"id": "kr-syncope-hist-2023",
+		"authority": "kr-pedsyncope",
+		"title": "Pediatric syncope: pearls and pitfalls in history taking",
+		"short": "Syncope in children: pearls and pitfalls 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9989720/",
+		"published": "2023-02-15",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is a review article in a medical journal, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "iOH",
+				"text": "Within seconds of standing up in teenagers: initial orthostatic hypotension."
+			},
+			{
+				"id": "pos",
+				"text": "Mostly standing, sometimes sitting, rarely lying."
+			},
+			{
+				"id": "mid",
+				"text": "In the middle of exercise strongly suggests the heart; after exercise it does not."
+			},
+			{
+				"id": "pal",
+				"text": "Palpitations before, or no warning at all, and unexplained death in the family: suggest the heart."
+			},
+			{
+				"id": "pro",
+				"text": "A warning phase is common but does not exclude the heart or epilepsy."
+			},
+			{
+				"id": "jerk",
+				"text": "Short, irregular jerks after the fall are common in a faint."
+			},
+			{
+				"id": "inc",
+				"text": "Loss of urine does not separate faint from seizure."
+			},
+			{
+				"id": "conf",
+				"text": "Pale, sick and sweating afterwards is not the confusion after a seizure."
+			},
+			{
+				"id": "trig",
+				"text": "Pain, fear, coughing, swallowing, passing urine."
+			}
+		]
+	},
+	{
+		"id": "in-cough-2025",
+		"authority": "in-pedcough",
+		"title": "Expert opinion and clinical practice recommendations using a modified Delphi approach for pediatric acute cough evaluation and management in India",
+		"short": "Indian expert opinion on cough in children 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12995183/",
+		"published": "2026-02-21",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "dur",
+				"text": "Chronic: over 4 weeks; 3–8 weeks can be called extended acute.",
+				"grade": "87.5%; 75%"
+			},
+			{
+				"id": "hist",
+				"text": "History and examination are the best way to find the cause.",
+				"grade": "100%"
+			},
+			{
+				"id": "none",
+				"text": "Fits a cold or bronchitis: no blood test, no X-ray.",
+				"grade": "100%"
+			},
+			{
+				"id": "wet",
+				"text": "Under 5 years dry and wet are hard to tell: sputum is swallowed, and may be vomited.",
+				"grade": "75%; 100%"
+			},
+			{
+				"id": "col",
+				"text": "The colour of sputum does not separate bacteria from viruses.",
+				"grade": "75%"
+			},
+			{
+				"id": "nb",
+				"text": "Newborn with cough: think of the heart, malformations and reflux.",
+				"grade": "100%"
+			},
+			{
+				"id": "dry",
+				"text": "Dry: viruses, allergy, irritants.",
+				"grade": "100%"
+			},
+			{
+				"id": "long",
+				"text": "Long wet cough: bronchiectasis or chronic pneumonia.",
+				"grade": "100%"
+			},
+			{
+				"id": "habit",
+				"text": "All day, gone in sleep: habit cough.",
+				"grade": "100%"
+			},
+			{
+				"id": "whz",
+				"text": "Look for wheeze.",
+				"grade": "100%"
+			}
+		]
+	},
+	{
+		"id": "nia-talk-2023",
+		"authority": "nia",
+		"title": "Talking With Your Older Patients",
+		"short": "NIA talking with older patients 2023",
+		"url": "https://www.nia.nih.gov/health/health-care-professionals-information/talking-your-older-patients",
+		"published": "2023-01-25",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "form",
+				"text": "Send questions before the visit, in large print (14 point)."
+			},
+			{
+				"id": "open",
+				"text": "What brings you in today? Is there anything else?"
+			},
+			{
+				"id": "med",
+				"text": "Bring all medicines, also without prescription."
+			},
+			{
+				"id": "func",
+				"text": "Daily activities, and changes in them."
+			},
+			{
+				"id": "soc",
+				"text": "Who lives with you, driving, food, mood, alcohol."
+			},
+			{
+				"id": "fam",
+				"text": "Family history."
+			},
+			{
+				"id": "comp",
+				"text": "Agree on the role of a companion; some time alone for sensitive topics."
+			},
+			{
+				"id": "sens",
+				"text": "Sensitive topics: begin with \"Many people...\"."
+			}
+		]
+	},
+	{
+		"id": "nia-cog-2023",
+		"authority": "nia",
+		"title": "Assessing Cognitive Impairment in Older Patients",
+		"short": "NIA cognitive impairment 2023",
+		"url": "https://nia.nih.gov/health/talking-older-patients-about-cognitive-problems",
+		"published": "2023-04-16",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "when",
+				"text": "When the person, the family or you are worried; risk: over 80, diabetes, stroke, depression, trouble with money or medicines."
+			},
+			{
+				"id": "alone",
+				"text": "First the person alone, then family, with permission."
+			},
+			{
+				"id": "ask",
+				"text": "Ask about accidents, falling for fraud, getting lost, money, medicines."
+			},
+			{
+				"id": "tool",
+				"text": "Short tests: Mini-Cog, AD8, IQCODE."
+			},
+			{
+				"id": "rev",
+				"text": "Causes that can be treated: medicines, metabolism, delirium, depression."
+			},
+			{
+				"id": "full",
+				"text": "Positive: full evaluation."
+			}
+		]
+	},
+	{
+		"id": "cdc-steadi-2019",
+		"authority": "cdc",
+		"title": "STEADI Algorithm for Fall Risk Screening, Assessment, and Intervention: pocket guide",
+		"short": "CDC STEADI 2019",
+		"url": "https://www.cdc.gov/steadi/media/pdfs/steadi-pocketguide-508.pdf",
+		"published": "2019-01-01",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Only the year of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "three",
+				"text": "Every year from 65: do you feel unsteady, do you worry about falling, have you fallen in the past year?"
+			},
+			{
+				"id": "more",
+				"text": "Fallen: how many times, were you hurt?"
+			},
+			{
+				"id": "stay",
+				"text": "Or the Stay Independent questionnaire: 4 or more points."
+			},
+			{
+				"id": "test",
+				"text": "Test gait, strength and balance: Timed Up and Go, chair stand, 4-stage balance."
+			},
+			{
+				"id": "risk",
+				"text": "Medicines, dangers at home, blood pressure lying and standing, vision, feet and shoes, vitamin D, other illnesses."
+			},
+			{
+				"id": "act",
+				"text": "Treat each risk found: exercise, medicines, home, glasses."
+			},
+			{
+				"id": "fu",
+				"text": "Follow up after 30 to 90 days."
+			}
+		]
+	},
+	{
+		"id": "it-cga-2024",
+		"authority": "it-cga",
+		"title": "The Italian guideline on comprehensive geriatric assessment (CGA) for the older persons: a collaborative work of 25 Italian Scientific Societies and the National Institute of Health",
+		"short": "Italian guideline on comprehensive geriatric assessment 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11128394/",
+		"published": "2024-05-27",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "def",
+				"text": "Medical, social and functional needs, by several professions, ending in one care plan."
+			},
+			{
+				"id": "dom",
+				"text": "At least four areas: physical health, functional status, mind, social situation."
+			},
+			{
+				"id": "mpi",
+				"text": "Tools such as the Multidimensional Prognostic Index show the outlook."
+			},
+			{
+				"id": "hosp",
+				"text": "Medical ward: fewer go to a nursing home.",
+				"grade": "Strong in favour"
+			},
+			{
+				"id": "del",
+				"text": "Hip fracture and surgery wards: less delirium.",
+				"grade": "Strong in favour"
+			}
+		]
+	},
+	{
+		"id": "safp-preop-2021",
+		"authority": "safp",
+		"title": "Preanaesthetic assessment and management in the context of the district hospital",
+		"short": "SA Family Practice before anaesthesia 2021",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8517724/",
+		"published": "2021-09-07",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is a review article in a medical journal, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "fam",
+				"text": "Family: malignant hyperthermia, scoline apnoea, porphyria, haemoglobin disorders."
+			},
+			{
+				"id": "prev",
+				"text": "Own earlier anaesthetics; without one, the family history helps."
+			},
+			{
+				"id": "drug",
+				"text": "Allergies, then all medicines and what they mean for the anaesthesia."
+			},
+			{
+				"id": "heart",
+				"text": "Breathless at rest or lying flat, hospital stays, poor exercise: little reserve. Smoking, diabetes, pressure, cholesterol."
+			},
+			{
+				"id": "met",
+				"text": "One flight of stairs is about 4 METs: the single most useful question on risk."
+			},
+			{
+				"id": "air",
+				"text": "Mask ventilation may be hard: beard, obesity, no teeth, elderly, snoring."
+			},
+			{
+				"id": "meal",
+				"text": "Last meal, to prevent aspiration; clear fluids up to 2 hours before in adults, 1 hour in children."
+			},
+			{
+				"id": "ref",
+				"text": "Recent or unstable heart trouble: refer to a higher level."
+			},
+			{
+				"id": "class",
+				"text": "Then put the patient into a risk class."
+			},
+			{
+				"id": "ponv",
+				"text": "Bad vomiting after an earlier operation: prevent it."
+			}
+		]
+	},
+	{
+		"id": "nhlbi-vwd-2008",
+		"authority": "nhlbi",
+		"title": "The Diagnosis, Evaluation, and Management of von Willebrand Disease: pocket guide",
+		"short": "NHLBI von Willebrand 2008",
+		"url": "https://www.nhlbi.nih.gov/files/docs/guidelines/vwd_pocketguide.pdf",
+		"published": "2008-02-01",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Only the month of publication is known. An older document: newer guidelines on treatment exist.",
+		"recommendations": [
+			{
+				"id": "q1",
+				"text": "Bleeding after surgery, dental treatment, injury, childbirth, or heavy periods; bruises with lumps?"
+			},
+			{
+				"id": "q2",
+				"text": "Liver or kidney disease, a blood or bone marrow disease, platelets too high or too low?"
+			},
+			{
+				"id": "q3",
+				"text": "Aspirin, NSAIDs, clopidogrel, warfarin, heparin?"
+			},
+			{
+				"id": "more",
+				"text": "Any yes: relative with a bleeding disorder, long bleeding from small wounds, after tonsils or teeth, bruises without cause, nosebleeds over 10 minutes, blood in stool, anaemia or transfusion, heavy periods."
+			},
+			{
+				"id": "lab",
+				"text": "Blood count, PTT, PT, fibrinogen; strong history: also von Willebrand tests at once."
+			},
+			{
+				"id": "ref",
+				"text": "Unclear or abnormal: specialist for clotting."
+			}
+		]
+	},
+	{
+		"id": "kalymnos-2026",
+		"authority": "kalymnos",
+		"title": "The Kalymnos Consultation Concept – a Longitudinal Qualitative Framework for General Practice Communication Training",
+		"short": "Kalymnos consultation model",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13823556/",
+		"published": "2026-11-25",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source describes a teaching method, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "three",
+				"text": "Three parts, kept apart: the part of the patient, the part of the doctor, the shared part."
+			},
+			{
+				"id": "rec",
+				"text": "In the part of the patient only \"receipts\": short signs that you heard; no medical questions yet."
+			},
+			{
+				"id": "ice",
+				"text": "Then ideas, concerns and expectations."
+			},
+			{
+				"id": "sum",
+				"text": "Summarise at the end of the part of the patient."
+			},
+			{
+				"id": "doc",
+				"text": "Part of the doctor: medical questions that complete the story, and examination."
+			},
+			{
+				"id": "why",
+				"text": "Early questions pull the talk away from what the patient came for."
+			}
+		]
+	},
+	{
+		"id": "ccd-history-2020",
+		"authority": "mededpub",
+		"title": "Using the Chief Complaint Driven Medical History: Theoretical Background and Practical Steps for Student Clinicians",
+		"short": "Chief complaint driven history 2020",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10734793/",
+		"published": "2020-01-20",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is an article by one author on teaching, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "soc",
+				"text": "Characterise the complaint: site, onset, character, radiation, associated features, timing, what worsens and eases (SOCRATES)."
+			},
+			{
+				"id": "diff",
+				"text": "Early on, list the possible causes and let them guide the questions."
+			},
+			{
+				"id": "sem",
+				"text": "For each cause ask the question that separates it from the others."
+			},
+			{
+				"id": "trad",
+				"text": "The traditional way asks everything in fixed order before thinking of causes."
+			},
+			{
+				"id": "ex",
+				"text": "Example, pain in the upper belly: does it go to the back, alcohol, gallstones, earlier pancreatitis?"
+			},
+			{
+				"id": "base",
+				"text": "Altered mind: first find out how the person is normally."
+			}
+		]
 	}
 ]

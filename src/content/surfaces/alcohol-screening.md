@@ -4,6 +4,7 @@ license: uspstf
 diagram:
   summary: "How adults are asked about alcohol, and what follows a positive answer."
   topic: Mental health and substance use
+  anamnesis: "Habits, home, work and travel"
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: Alcohol drinking }, { name: Alcohol-related disorders }]

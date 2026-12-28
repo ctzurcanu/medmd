@@ -4,6 +4,7 @@ license: uspstf
 diagram:
   summary: "Who is asked about violence, and which help follows."
   topic: Mental health and substance use
+  anamnesis: "Habits, home, work and travel"
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: Intimate partner violence }, { name: Elder abuse }]

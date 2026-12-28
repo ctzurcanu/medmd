@@ -4,6 +4,7 @@ license: cdc-public-domain
 diagram:
   summary: 'Six situations that are certain enough.'
   topic: Sexual health
+  anamnesis: Sexual and reproductive history
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Contraception' }]

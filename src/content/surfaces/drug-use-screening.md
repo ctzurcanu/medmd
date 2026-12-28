@@ -4,6 +4,7 @@ license: uspstf
 diagram:
   summary: "When adults are asked about drug use, and what follows."
   topic: Mental health and substance use
+  anamnesis: "Habits, home, work and travel"
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: Substance-related disorders }]

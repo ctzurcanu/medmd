@@ -4,6 +4,7 @@ license: cc-by-4.0
 diagram:
   summary: 'Who can be tested without an allergist, and removing the label.'
   topic: Infections
+  anamnesis: Medicines and allergies
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Penicillin allergy' }]

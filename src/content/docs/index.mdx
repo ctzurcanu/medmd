@@ -3,7 +3,8 @@ title: medmd
 description: A linked library of clinical guideline diagrams.
 tableOfContents: false
 ---
-import { base, diagrams, tools, topics } from '../../lib/library';
+import { base, diagrams, tools, tree } from '../../lib/library';
+import HomeGroup from '../../components/HomeGroup.astro';
 
 A linked library of clinical guideline diagrams. Each box of a diagram leads to the recommendation it comes from, and to the anatomy it concerns.
 
@@ -13,14 +14,7 @@ A linked library of clinical guideline diagrams. Each box of a diagram leads to 
 
 <p>{diagrams.length} diagrams, {diagrams.filter((d) => d.diagram.status === 'draft').length} of them drafts.</p>
 
-{topics.map((t) => (
-	<details>
-		<summary>{t.name} ({t.entries.length})</summary>
-		<ul>
-			{t.entries.map((d) => <li><a href={d.href}>{d.title}</a>{d.diagram.status === 'draft' && ' (draft)'}<br />{d.diagram.summary}</li>)}
-		</ul>
-	</details>
-))}
+{tree.map((t) => <HomeGroup {...t} />)}
 
 ## Find your way
 

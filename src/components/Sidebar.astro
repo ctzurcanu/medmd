@@ -4,8 +4,9 @@
  * (checkboxes show/hide them on study surfaces).
  */
 import MobileMenuFooter from 'virtual:starlight/components/MobileMenuFooter';
-import { base, diagrams, index, tools, topics } from '../lib/library';
+import { base, diagrams, index, tools, tree } from '../lib/library';
 import { relationTree } from '../lib/relation-tree';
+import DiagramGroup from './DiagramGroup.astro';
 import RelationNode from './RelationNode.astro';
 
 const roots = await relationTree('en');
@@ -22,14 +23,7 @@ const pages = [
 	<details open class="tree">
 		<summary>Diagrams ({diagrams.length})</summary>
 		<ul class="texts-tree wrap">
-			{topics.map((t) => (
-				<li>
-					<details open={t.entries.some((d) => current(d.href))}>
-						<summary>{t.name} ({t.entries.length})</summary>
-						<ul>{t.entries.map((d) => <li><a href={d.href} title={d.title} aria-current={current(d.href)}>{d.title}</a></li>)}</ul>
-					</details>
-				</li>
-			))}
+			{tree.map((t) => <li><DiagramGroup {...t} here={here} /></li>)}
 		</ul>
 	</details>
 	<details open class="tree">
@@ -102,7 +96,7 @@ const pages = [
 		cursor: pointer;
 		padding: 0.25rem 0;
 	}
-	.tree ul {
+	.tree :global(ul) {
 		list-style: none;
 		padding-left: 0.55rem;
 		margin: 0;
@@ -110,7 +104,7 @@ const pages = [
 	.rel-tree {
 		color: var(--sl-color-white);
 	}
-	.texts-tree ul {
+	.texts-tree :global(ul) {
 		list-style: none;
 		margin: 0;
 		padding-left: 0.55rem;

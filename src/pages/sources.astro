@@ -30,7 +30,7 @@ const STATUS = { found: 'Found, licence not checked', allowed: 'Licence allows d
 			{[...documents].map(([, d]) => (
 				<tr>
 					<td><a href={d.url}>{d.title}</a> ({authorities.get(d.authority)!.short}){d.note && <><br /><small>{d.note}</small></>}</td>
-					<td class="date">{day(d.published)}</td>
+					<td class="date">{d.published ? day(d.published) : 'no date'}</td>
 					<td><a href={license(d.license.id, d.short).href}>{license(d.license.id, d.short).name}</a></td>
 					<td>{STATUS[d.status]}</td>
 					<td>{diagrams.filter((x) => x.documents.includes(d)).map((x, i) => <>{i > 0 && ', '}<a href={x.href}>{x.title}</a></>)}</td>

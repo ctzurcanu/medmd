@@ -4,6 +4,7 @@ license: uspstf
 diagram:
   summary: "Which children are screened for anxiety, and what follows a positive screen."
   topic: Children and adolescents
+  anamnesis: Children and adolescents
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: Anxiety disorders }]

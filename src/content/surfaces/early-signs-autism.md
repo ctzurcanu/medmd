@@ -4,6 +4,7 @@ license: cc-by-nc-4.0
 diagram:
   summary: 'What to look for before the age of 3.'
   topic: Children and adolescents
+  anamnesis: Children and adolescents
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Autism spectrum disorder' }]

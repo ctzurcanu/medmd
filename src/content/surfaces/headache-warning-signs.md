@@ -4,6 +4,7 @@ license: cc-by-4.0
 diagram:
   summary: 'The features in the history that point to a serious cause.'
   topic: Brain and nerves
+  anamnesis: Warning signs
   status: draft
   drafted: 2026-12-27
   conditions: [{ name: 'Headache' }]
