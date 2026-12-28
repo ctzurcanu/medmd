@@ -9154,6 +9154,22 @@
 			{
 				"id": "ear",
 				"text": "Look into the ears of every dizzy patient."
+			},
+			{
+				"id": "time",
+				"text": "Ask first how long and how often: once and lasting, in attacks, or always; and what triggers it."
+			},
+			{
+				"id": "trig",
+				"text": "Tell what starts the dizziness from what only makes it worse."
+			},
+			{
+				"id": "who",
+				"text": "Attacks of minutes to hours: vestibular migraine or Menière’s disease; a first attack may be a small stroke."
+			},
+			{
+				"id": "thi",
+				"text": "Vomiting and not eating for long: lack of vitamin B1; give it in high dose at once."
 			}
 		]
 	},
@@ -9697,6 +9713,10 @@
 			{
 				"id": "rcc",
 				"text": "Cough with no cause found, or not responding, is treated as a disease of its own: physiotherapy, speech therapy, medicines."
+			},
+			{
+				"id": "spu",
+				"text": "Phlegm: slimy in smokers, foamy in water on the lungs, yellow or green in infection, COPD or asthma, blood is a warning sign."
 			}
 		]
 	},
@@ -13367,6 +13387,18 @@
 				"id": "no",
 				"text": "No ginkgo, supplements, laser or medicines for the tinnitus itself.",
 				"grade": "Weak against"
+			},
+			{
+				"id": "ask",
+				"text": "Ask: how often, which side, pulsing or not, how loud; when and how it began; effect on sleep, day and quality of life."
+			},
+			{
+				"id": "also",
+				"text": "Ask about hearing, pressure in the ear, noise or blast, head or neck injury, jaw and neck, dizziness, medicines harmful to the ear, stress, low mood, sleep."
+			},
+			{
+				"id": "short",
+				"text": "A tone of less than 5 minutes in one ear is common and needs no care."
 			}
 		]
 	},
@@ -29554,6 +29586,22 @@
 			{
 				"id": "pw",
 				"text": "Before pregnancy: earlier preterm birth, caesarean, miscarriage, stillbirth; smoking, alcohol, drugs; medicines that harm; genetic conditions; family."
+			},
+			{
+				"id": "ptpos",
+				"text": "Pregnancy test positive: estimate how far along; an examination if the last period is uncertain; ask about social support."
+			},
+			{
+				"id": "ptneg",
+				"text": "Test negative: ask why she thought she was pregnant, and about trouble with contraception."
+			},
+			{
+				"id": "pthist",
+				"text": "Ask about her plans for children, and about illness, disability or mental illness."
+			},
+			{
+				"id": "malep",
+				"text": "Before a pregnancy ask the man too: inherited illness, varicocele, overweight, diabetes, smoking and substances."
 			}
 		]
 	},
@@ -30235,6 +30283,18 @@
 			{
 				"id": "ponv",
 				"text": "Bad vomiting after an earlier operation: prevent it."
+			},
+			{
+				"id": "joint",
+				"text": "Rheumatoid arthritis, ankylosing spondylitis and scleroderma can stiffen jaw and neck."
+			},
+			{
+				"id": "weak",
+				"text": "Heart attack, stroke, heart failure, breathlessness at rest or lying flat, hospital stays: poor reserve. Uncontrolled illness: care by specialists in a larger hospital."
+			},
+			{
+				"id": "elect",
+				"text": "Planned operations wait until the illness is under control; emergencies cannot."
 			}
 		]
 	},
@@ -30349,6 +30409,1258 @@
 			{
 				"id": "base",
 				"text": "Altered mind: first find out how the person is normally."
+			}
+		]
+	},
+	{
+		"id": "nci-risk-assessment",
+		"authority": "nci",
+		"title": "Cancer genetics risk assessment and counselling",
+		"short": "NCI: family history of cancer",
+		"url": "https://www.cancer.gov/publications/pdq/information-summaries/genetics/risk-assessment-hp-pdq",
+		"license": "nci-text",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. The date of the version read is not known; the page is updated regularly.",
+		"recommendations": [
+			{
+				"id": "three",
+				"text": "Take a family tree over at least three generations, both sides, first- and second-degree relatives."
+			},
+			{
+				"id": "spec",
+				"text": "Note adoption, donor conception, parents who are blood relatives, and where the grandparents came from."
+			},
+			{
+				"id": "rel",
+				"text": "For each relative with cancer: where it started, age at diagnosis, other cancers, preventive operations, exposures, earlier gene tests, present age or age and cause of death."
+			},
+			{
+				"id": "well",
+				"text": "For relatives without cancer: present age or age and cause of death, operations, screening, special features."
+			},
+			{
+				"id": "acc",
+				"text": "Reports of breast cancer in the family are the most reliable; cancers of the womb, ovary and bowel less so. Pathology reports are best; ask more than one relative."
+			},
+			{
+				"id": "sign",
+				"text": "Signs of an inherited cancer: young age, several cancers in one person, both sides of a paired organ, the same cancer in several close relatives or generations, rare tumours."
+			},
+			{
+				"id": "pre",
+				"text": "Before a test talk about reasons, beliefs, fears, how the person copes, support, earlier mental illness, recent deaths, and who in the family will be told."
+			},
+			{
+				"id": "cons",
+				"text": "Consent covers the possible results, the risks, the benefits and the limits of the test."
+			}
+		]
+	},
+	{
+		"id": "nsgc-hcm-2024",
+		"authority": "nsgc",
+		"title": "Genetic testing and counseling for hypertrophic cardiomyopathy: An evidence‐based practice resource of the National Society of Genetic Counselors",
+		"short": "NSGC hypertrophic cardiomyopathy 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12041840/",
+		"published": "2024-11-01",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "attack",
+				"text": "Families often say \"heart attack\" for many events. Ask what happened: on exertion, at rest, in hospital; stent, bypass, defibrillator; earlier heart disease; smoking, blood pressure, diabetes, cholesterol."
+			},
+			{
+				"id": "death",
+				"text": "Sudden death: circumstances, witnesses, defibrillator used, earlier rhythm trouble, other illnesses, autopsy result."
+			},
+			{
+				"id": "fail",
+				"text": "Heart failure: the reason, transplant and age, earlier infarction."
+			},
+			{
+				"id": "big",
+				"text": "\"Enlarged heart\": wide or thick? Was family screening advised? Athlete, high blood pressure?"
+			},
+			{
+				"id": "well",
+				"text": "Healthy first-degree relatives: chest pain, short of breath, palpitations? Ever seen by a cardiologist, and why?"
+			},
+			{
+				"id": "valve",
+				"text": "Valve disease: which valve, was it operated?"
+			}
+		]
+	},
+	{
+		"id": "aphrs-sud-2020",
+		"authority": "aphrs",
+		"title": "2020 APHRS/HRS expert consensus statement on the investigation of decedents with sudden unexplained death and patients with sudden cardiac arrest, and of their families",
+		"short": "APHRS/HRS sudden death 2020",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8194370/",
+		"published": "2020-10-19",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "three",
+				"text": "Take a detailed personal history and a family history over at least three generations, with witness accounts.",
+				"grade": "Class 1, level B-NR"
+			},
+			{
+				"id": "rec",
+				"text": "Get the earlier records and tests of the person who died and of the family.",
+				"grade": "Class 1, level B-NR"
+			},
+			{
+				"id": "last",
+				"text": "Ask about the 24 to 48 hours before: a virus infection, fever, medicines, drugs of abuse."
+			},
+			{
+				"id": "odd",
+				"text": "Other clues: epilepsy that did not answer to treatment, muscle weakness, curled hair with thick skin on palms and soles, collapsed lung, rupture of vessels, bowel or womb."
+			},
+			{
+				"id": "hid",
+				"text": "Also count drowning of good swimmers, car crashes without a cause, sudden infant death and late loss of a pregnancy."
+			},
+			{
+				"id": "team",
+				"text": "A team with experience in inherited heart disease should investigate the family."
+			}
+		]
+	},
+	{
+		"id": "bsg-hereditary-crc-2019",
+		"authority": "bsg",
+		"title": "Guidelines for the management of hereditary colorectal cancer from the British Society of Gastroenterology (BSG)/Association of Coloproctology of Great Britain and Ireland (ACPGBI)/United Kingdom Cancer Genetics Group (UKCGG)",
+		"short": "BSG hereditary bowel cancer 2019",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7034349/",
+		"published": "2019-11-28",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "mod",
+				"text": "Moderate risk: one first-degree relative with bowel cancer under 50, or two first-degree relatives at any age."
+			},
+			{
+				"id": "high",
+				"text": "High risk: at least three first-degree relatives in a cluster, over at least two generations, at any age."
+			},
+			{
+				"id": "ref",
+				"text": "Moderate risk is the least that calls for a referral from primary care.",
+				"grade": "Strong, very low certainty"
+			},
+			{
+				"id": "col",
+				"text": "Moderate risk: one colonoscopy at age 55.",
+				"grade": "Strong, moderate certainty"
+			},
+			{
+				"id": "hcol",
+				"text": "High risk: colonoscopy every 5 years from 40 to 75."
+			},
+			{
+				"id": "lynch",
+				"text": "Lynch syndrome is looked for first; its carriers have their own plan."
+			}
+		]
+	},
+	{
+		"id": "prime-2020",
+		"authority": "prime-it",
+		"title": "Perioperative Management of Elderly patients (PriME): recommendations from an Italian intersociety consensus",
+		"short": "PriME: older people and surgery 2020",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7508736/",
+		"published": "2020-07-10",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "cog",
+				"text": "Test thinking and memory in everyone over 65, also without earlier complaints."
+			},
+			{
+				"id": "dep",
+				"text": "Suggested: screen for depression, for example with the Geriatric Depression Scale.",
+				"grade": "Low certainty, grade B"
+			},
+			{
+				"id": "frail",
+				"text": "Suggested: use a frailty scale to find what can be improved before the operation.",
+				"grade": "Low certainty, grade B"
+			},
+			{
+				"id": "nut",
+				"text": "Assess nutrition and correct what is missing, above all before major surgery. Loss of more than 10–15% of weight in 6 months means severe risk.",
+				"grade": "Moderate certainty, grade A"
+			},
+			{
+				"id": "fall",
+				"text": "Assess the risk of falls, above all with poor mobility, blood pressure that drops on standing, or fainting.",
+				"grade": "Low certainty, grade A"
+			},
+			{
+				"id": "soc",
+				"text": "Ask about family and social support, to plan help in time.",
+				"grade": "Low certainty, grade A"
+			},
+			{
+				"id": "swal",
+				"text": "Check swallowing after trouble swallowing or a pneumonia from aspiration.",
+				"grade": "Moderate certainty, grade A"
+			},
+			{
+				"id": "pain",
+				"text": "Take a standard pain history and examination from every older patient."
+			},
+			{
+				"id": "pre",
+				"text": "Training before the operation improves function.",
+				"grade": "Low certainty, grade A"
+			},
+			{
+				"id": "del",
+				"text": "Find the risk factors for confusion after surgery beforehand."
+			}
+		]
+	},
+	{
+		"id": "ija-osa-child-2010",
+		"authority": "apollo-ped",
+		"title": "Obstructive sleep apnoea syndrome in children and anaesthesia",
+		"short": "Child with sleep apnoea and anaesthesia 2010",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2876895/",
+		"published": "2010-01-01",
+		"license": "cc-by-2.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is a review article in a medical journal, not a formal guideline. From 2010: newer guidelines exist. Only the year of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "night",
+				"text": "At night: snoring, hard breathing, pauses, restless, sweating, sleeps sitting or with the neck stretched, bed-wetting; worse with a cold."
+			},
+			{
+				"id": "day",
+				"text": "By day: mouth breathing, trouble at school, sleepy, headache in the morning, tired, restless, aggressive, withdrawn."
+			},
+			{
+				"id": "fat",
+				"text": "In children overweight is not a common cause; large tonsils are."
+			},
+			{
+				"id": "hist",
+				"text": "The history alone cannot prove it; a sleep study is the best test, but is often not available."
+			},
+			{
+				"id": "care",
+				"text": "Such children need special care with the airway and close watching after the operation."
+			}
+		]
+	},
+	{
+		"id": "ohid-ageing-2022",
+		"authority": "ohid",
+		"title": "Healthy ageing: applying All Our Health",
+		"short": "UK healthy ageing 2022",
+		"url": "https://www.gov.uk/government/publications/healthy-ageing/healthy-ageing-applying-all-our-health",
+		"published": "2022-04-20",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "body",
+				"text": "Raise eating and drinking, movement with strength and balance, falls, smoking and alcohol."
+			},
+			{
+				"id": "sense",
+				"text": "Ask about sight and hearing, and when they were last checked."
+			},
+			{
+				"id": "mind",
+				"text": "Ask about mood and loneliness, and speak of what lowers the risk of dementia."
+			},
+			{
+				"id": "home",
+				"text": "Ask about a cold home, relationships and support; know the local services."
+			},
+			{
+				"id": "med",
+				"text": "Look at medicines: do they clash, can the person manage them?"
+			},
+			{
+				"id": "carer",
+				"text": "Ask whether the person cares for someone, or needs a carer."
+			},
+			{
+				"id": "prev",
+				"text": "Vaccinations, screening and health check up to date?"
+			}
+		]
+	},
+	{
+		"id": "openrn-adl-2023",
+		"authority": "openrn",
+		"title": "Nursing Skills, second edition: 2.8 Functional Health and Activities of Daily Living",
+		"short": "Open RN daily activities 2023",
+		"url": "https://wtcs.pressbooks.pub/nursingskills/chapter/2-8-functional-health-and-activities-of-daily-living/",
+		"published": "2023-01-01",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Only the year of publication is known, not the day. Only the running text was used, not the table, which has another licence.",
+		"recommendations": [
+			{
+				"id": "adl",
+				"text": "Basic activities: washing, toilet, dressing, eating, moving."
+			},
+			{
+				"id": "iadl",
+				"text": "Harder ones: money, cooking, household, medicines, transport. They matter most for older people with several illnesses and young adults who just left home."
+			},
+			{
+				"id": "open",
+				"text": "Say that everybody is asked these questions; ask openly and without judging."
+			},
+			{
+				"id": "abuse",
+				"text": "Suspected abuse or neglect of a child or an older person must be reported; act at once in danger."
+			},
+			{
+				"id": "risk",
+				"text": "Needs follow-up: burning urine, black stool, falls, sleeping tablets, an unsafe home."
+			},
+			{
+				"id": "self",
+				"text": "Thoughts of suicide: ask how soon and how strong. With a plan, never leave the person alone."
+			}
+		]
+	},
+	{
+		"id": "tr-dysphagia-2022",
+		"authority": "tr-dysphagia",
+		"title": "Best Practice Recommendations for Geriatric Dysphagia Management with 5 Ws and 1H",
+		"short": "Swallowing trouble in older people 2022",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9271401/",
+		"published": "2022-05-09",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "who",
+				"text": "Screen for swallowing trouble once a year from 80, and from 65 with a risk factor or a sign.",
+				"grade": "Strong agreement"
+			},
+			{
+				"id": "risk",
+				"text": "Risk factors: stroke and other brain disease, memory loss, radiation or surgery of head, neck or gullet, frailty, medicines, recent breathing tube.",
+				"grade": "Strong agreement"
+			},
+			{
+				"id": "sign",
+				"text": "Signs: eats less or softer food, hard to chew, food falls out or stays in the mouth, cough, choking or wet voice when eating, throat clearing, food stuck behind the breastbone, more than 3 pneumonias a year.",
+				"grade": "Strong agreement"
+			},
+			{
+				"id": "gullet",
+				"text": "Food stuck behind the breastbone, painful and slowly worse: think of the gullet."
+			},
+			{
+				"id": "tool",
+				"text": "EAT-10, a short questionnaire, is suitable for screening.",
+				"grade": "Strong agreement"
+			}
+		]
+	},
+	{
+		"id": "ips-psychosis-elderly-2018",
+		"authority": "ips-india",
+		"title": "Clinical Practice Guideline for Management of Psychoses in Elderly",
+		"short": "Indian psychoses in the elderly 2018",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5840910/",
+		"published": "2018-02-01",
+		"license": "cc-by-nc-sa-3.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Only the month of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "first",
+				"text": "First rule out body and surroundings: deafness, poor sight, pain, lack of water, metabolism, constipation, medicines."
+			},
+			{
+				"id": "org",
+				"text": "Points to a bodily cause: no earlier mental illness in person or family, sudden change of personality, other illnesses, trouble with memory or consciousness."
+			},
+			{
+				"id": "risk",
+				"text": "Risk: isolation, poor senses, falling memory, many medicines."
+			},
+			{
+				"id": "mis",
+				"text": "Ask whether the person misreads the surroundings or the intentions of the carer."
+			},
+			{
+				"id": "burden",
+				"text": "Treat with medicine only if the signs distress or endanger; signs that harm no one may need none."
+			}
+		]
+	},
+	{
+		"id": "vision-loss-2026",
+		"authority": "au-eye",
+		"title": "A Five-Step Approach to Acute Vision Loss: A Practical Narrative Review for Clinicians",
+		"short": "Acute vision loss in five steps 2026",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12953027/",
+		"published": "2026-02-26",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is a review article in a medical journal, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "eye",
+				"text": "First: one eye or both? One eye: the eye or its nerve. Both: the brain. Test each eye alone, people often mistake it."
+			},
+			{
+				"id": "pain",
+				"text": "Second: does it hurt? Painful: acute glaucoma, inflamed nerve, cornea, inside the eye. Painless: vessels, retina, bleeding."
+			},
+			{
+				"id": "fast",
+				"text": "Within seconds: blocked vessel or injury. Over hours to days: inflammation or infection."
+			},
+			{
+				"id": "sym",
+				"text": "Flashes, floaters, a curtain: retina. Halos: glaucoma. Pain on moving the eye: inflamed nerve."
+			},
+			{
+				"id": "gca",
+				"text": "Over 50 with headache, sore scalp or jaw pain on chewing: giant cell arteritis, also with normal blood tests."
+			},
+			{
+				"id": "op",
+				"text": "Eye operation or injection a few days before: infection inside the eye, an emergency."
+			},
+			{
+				"id": "dis",
+				"text": "Ask about diabetes, blood pressure, smoking, rheumatic disease."
+			},
+			{
+				"id": "brief",
+				"text": "Loss that came back is as urgent as loss that stays."
+			}
+		]
+	},
+	{
+		"id": "red-eye-2021",
+		"authority": "nott-eye",
+		"title": "Virtual consultation for red eye",
+		"short": "Red eye by telephone or video 2021",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11957481/",
+		"published": "2021-06-25",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "A practice article in The BMJ, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "red",
+				"text": "Danger: strong or growing pain, headache on that side, loss of sight, light hurts, contact lenses, injury or eye operation, new double vision, fever and feeling ill."
+			},
+			{
+				"id": "pain",
+				"text": "No pain or little: mostly heals by itself."
+			},
+			{
+				"id": "side",
+				"text": "One eye only: call it conjunctivitis only after all dangers are ruled out."
+			},
+			{
+				"id": "dis",
+				"text": "Watery: virus. Pus and stuck lashes: bacteria. Itching: conjunctivitis."
+			},
+			{
+				"id": "lens",
+				"text": "Contact lenses out; painful red eye: infection of the cornea."
+			},
+			{
+				"id": "back",
+				"text": "Come back if it does not improve or gets worse."
+			},
+			{
+				"id": "shin",
+				"text": "Blisters on the forehead or the tip of the nose: shingles of the eye."
+			}
+		]
+	},
+	{
+		"id": "who-afro-eye-2018",
+		"authority": "who",
+		"title": "Primary Eye Care Training Manual (WHO Regional Office for Africa)",
+		"short": "WHO Africa primary eye care 2018",
+		"url": "https://www.afro.who.int/sites/default/files/2018-06/WEB-2835-OMS-Afro-PrimaryEyeCaretrainingmanual-20180406.pdf",
+		"published": "2018-01-01",
+		"license": "cc-by-nc-sa-3.0-igo",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Only the year of publication is known, not the day. The flowcharts were read as text only.",
+		"recommendations": [
+			{
+				"id": "open",
+				"text": "Begin: why did you come and see me? Then: which eye; pain, redness, loss of sight, injury or a lump?"
+			},
+			{
+				"id": "loss",
+				"text": "Loss of sight that came suddenly: refer urgently. Slowly: refer."
+			},
+			{
+				"id": "red",
+				"text": "Red eye with moderate or severe pain: refer urgently."
+			},
+			{
+				"id": "lump",
+				"text": "A growth on the eyeball, or the whole eye or lid swollen: refer urgently."
+			},
+			{
+				"id": "inj",
+				"text": "Injury with changed sight, or an open eye; burns by chemicals, fire or hot liquid: refer urgently."
+			},
+			{
+				"id": "baby",
+				"text": "Baby up to 3 months with swollen eyes and pus: refer at once. A child who does not follow a face or light, or whose eye looks abnormal: refer urgently."
+			}
+		]
+	},
+	{
+		"id": "es-cough-2023",
+		"authority": "es-cough",
+		"title": "Basic assessment of chronic cough in primary care and referral pathways of patients to different specialists",
+		"short": "Spanish chronic cough in primary care 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10291707/",
+		"published": "2023-06-21",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "char",
+				"text": "Ask what the cough is like, about phlegm, and whether there is an urge to cough.",
+				"grade": "98.7% agreement"
+			},
+			{
+				"id": "trig",
+				"text": "Ask about triggers, at home and at work.",
+				"grade": "100% agreement"
+			},
+			{
+				"id": "up",
+				"text": "Ask about nose and voice, wheeze and breath, heartburn and swallowing, fever and tiredness."
+			},
+			{
+				"id": "flag",
+				"text": "Danger: blood; smoker over 45 with new or changed cough; hoarse; breathless at rest or at night; weight loss, swelling; trouble swallowing; vomiting; pneumonia again and again.",
+				"grade": "100% agreement"
+			},
+			{
+				"id": "life",
+				"text": "Ask how much it disturbs life.",
+				"grade": "81.8% agreement"
+			}
+		]
+	},
+	{
+		"id": "aku-ent-2026",
+		"authority": "aku",
+		"title": "Development of Clinical Practice Guidelines and Primary Care Referral Pathways for the Management of Otorhinolaryngological Conditions in Pakistan",
+		"short": "Aga Khan ear, nose and throat pathways 2026",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13109012/",
+		"published": "2026-04-24",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The pathways combine adapted American guidelines with advice from other sources.",
+		"recommendations": [
+			{
+				"id": "nb1",
+				"text": "Nosebleed: how much blood, spitting or vomiting blood, dizzy, confused, weak, fainting?"
+			},
+			{
+				"id": "nb2",
+				"text": "Ask about injury, nose operation, CPAP mask, kidney or liver disease."
+			},
+			{
+				"id": "nb3",
+				"text": "Causes to avoid: dry heat, picking, hard blowing, effort, wrong use of nose medicines and drugs."
+			},
+			{
+				"id": "nb4",
+				"text": "Blood count and clotting tests when a bleeding disorder is suspected."
+			},
+			{
+				"id": "nm1",
+				"text": "Neck lump: since when, does it grow; hoarse, trouble or pain on swallowing, sore throat, weight loss, short of breath?"
+			},
+			{
+				"id": "nm2",
+				"text": "Ask about smoking, alcohol, earlier cancer of head or neck, tuberculosis in the person or a contact, medicines, family."
+			},
+			{
+				"id": "nm3",
+				"text": "Tests for tuberculosis when it is suspected."
+			},
+			{
+				"id": "ear1",
+				"text": "Outer ear infection: strong pain, itching, fullness, sore when pressed, worse hearing, jaw pain, discharge."
+			},
+			{
+				"id": "ear2",
+				"text": "Ask about water in the ear, objects put into it, skin disease."
+			}
+		]
+	},
+	{
+		"id": "vadod-opioid-2022",
+		"authority": "va-dod",
+		"title": "VA/DoD Clinical Practice Guideline for the Use of Opioids in the Management of Chronic Pain: pocket card",
+		"short": "VA/DoD pain assessment 2022",
+		"url": "https://www.healthquality.va.gov/guidelines/Pain/cot/VADODOpioidsCPGPocketCard.pdf",
+		"published": "2022-05-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "char",
+				"text": "Pain: onset, place, duration, what makes it worse or better, spreading, course over 24 hours, quality."
+			},
+			{
+				"id": "tried",
+				"text": "Which treatments were tried, and what did they do?"
+			},
+			{
+				"id": "fun",
+				"text": "What does pain do to family, work, social life and sleep? Which goals does the person have?"
+			},
+			{
+				"id": "psy",
+				"text": "Ask about suicide, avoiding movement for fear of pain, and expecting the worst."
+			},
+			{
+				"id": "soc",
+				"text": "Ask about work and housing."
+			},
+			{
+				"id": "bel",
+				"text": "What does the person think causes the pain, and which treatment do they want?"
+			},
+			{
+				"id": "risk",
+				"text": "Risk with opioids: other sedating medicines, addiction, earlier overdose, high dose, suicide risk."
+			}
+		]
+	},
+	{
+		"id": "utah-axspa-2025",
+		"authority": "utah-rheum",
+		"title": "Early diagnosis of axial spondyloarthritis among patients with chronic back pain using a clinical screening tool and referral strategy",
+		"short": "Back pain questions for spondyloarthritis 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12401578/",
+		"published": "2025-07-28",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "A study of one centre, not a guideline; the questions themselves are the usual ones.",
+		"recommendations": [
+			{
+				"id": "pre",
+				"text": "Start before 45, longer than 3 months, began slowly."
+			},
+			{
+				"id": "q",
+				"text": "Eight questions: better with movement; wakes at night; better within 24 to 48 hours of an anti-inflammatory; heel pain; swollen joints; psoriasis, Crohn’s disease or ulcerative colitis; eye inflammation; relatives with these."
+			},
+			{
+				"id": "cut",
+				"text": "Three or more yes: see a rheumatologist. In the study about one in three of those referred had the disease."
+			},
+			{
+				"id": "lim",
+				"text": "One centre, 86 people: a larger study is needed."
+			}
+		]
+	},
+	{
+		"id": "safp-arthritis-2020",
+		"authority": "safp",
+		"title": "A primary care approach to the management of Arthritis",
+		"short": "South African arthritis in primary care 2020",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8378144/",
+		"published": "2020-02-17",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "The source is a review article in a medical journal, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "art",
+				"text": "In the joint: diffuse pain, also when someone else moves it. Beside the joint: pain at one spot, mostly when moving it yourself."
+			},
+			{
+				"id": "ask",
+				"text": "Ask where, how strong, what kind, and its course; stiffness, tiredness, weakness, swelling."
+			},
+			{
+				"id": "dia",
+				"text": "A diary of pain, stiffness, tiredness and mood helps."
+			},
+			{
+				"id": "early",
+				"text": "Early diagnosis and referral prevent disability."
+			}
+		]
+	},
+	{
+		"id": "openrn-reason-2023",
+		"authority": "openrn",
+		"title": "Nursing Skills, second edition: 2.5 Reason for Seeking Health Care",
+		"short": "Open RN reason for the visit 2023",
+		"url": "https://wtcs.pressbooks.pub/nursingskills/chapter/2-5-reason-for-seeking-health-care/",
+		"published": "2023-01-01",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Only the year of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "own",
+				"text": "Write the main complaint in the patient’s own words."
+			},
+			{
+				"id": "most",
+				"text": "With several problems, begin with the most pressing."
+			},
+			{
+				"id": "crit",
+				"text": "Act at once: chest pain, trouble breathing, sudden change of sight or speech, sudden weakness or paralysis, bleeding that does not stop, thoughts of self-harm."
+			},
+			{
+				"id": "pq",
+				"text": "PQRSTU: what provokes or eases, quality, region, severity 0–10, timing and treatment, and what the patient thinks it is."
+			},
+			{
+				"id": "open",
+				"text": "Ask open questions; follow up when answers do not fit together."
+			}
+		]
+	},
+	{
+		"id": "openrn-parts-2023",
+		"authority": "openrn",
+		"title": "Nursing Skills, second edition: 2.3 Components of a Health History",
+		"short": "Open RN parts of the history 2023",
+		"url": "https://wtcs.pressbooks.pub/nursingskills/chapter/2-3-components-of-a-health-history/",
+		"published": "2023-01-01",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Only the year of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "six",
+				"text": "Six parts: person and background; reason for coming; present and past illnesses; family; daily life and function; review of the body systems."
+			},
+			{
+				"id": "who",
+				"text": "It is taken from the patient or those who care for them, on admission or at the first visit."
+			},
+			{
+				"id": "again",
+				"text": "At later visits it is checked for accuracy, not started again."
+			}
+		]
+	},
+	{
+		"id": "openrn-systems-2023",
+		"authority": "openrn",
+		"title": "Nursing Skills, second edition: 2.9 Review of Body Systems",
+		"short": "Open RN review of systems 2023",
+		"url": "https://wtcs.pressbooks.pub/nursingskills/chapter/2-9-review-of-body-systems/",
+		"published": "2023-01-01",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Only the year of publication is known, not the day. The page names the systems but gives no questions.",
+		"recommendations": [
+			{
+				"id": "sys",
+				"text": "The review goes through the body systems, among them heart, breathing, nerves, stomach and bowel, urine, muscles and joints."
+			},
+			{
+				"id": "foc",
+				"text": "Where something is found, ask the focused questions for that system."
+			}
+		]
+	},
+	{
+		"id": "ohid-interpreter-2021",
+		"authority": "ohid",
+		"title": "Language interpreting and translation: migrant health guide",
+		"short": "UK working with interpreters 2021",
+		"url": "https://www.gov.uk/guidance/language-interpretation-migrant-health-guide",
+		"published": "2021-03-22",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "pro",
+				"text": "Offer a professional interpreter, not family or friends; never use a child."
+			},
+			{
+				"id": "ins",
+				"text": "If the patient still wants a relative: confirm it with the patient alone and write it down."
+			},
+			{
+				"id": "must",
+				"text": "Always with an interpreter: worries about the safety of a child, or violence."
+			},
+			{
+				"id": "time",
+				"text": "Plan about twice the time; check language, dialect and gender; brief the interpreter first."
+			},
+			{
+				"id": "talk",
+				"text": "Speak to the patient, look at them, one or two short sentences at a time; have it said back."
+			},
+			{
+				"id": "app",
+				"text": "Avoid automatic translation tools in health care."
+			},
+			{
+				"id": "rec",
+				"text": "Write down language, dialect, reading skills and the name of the interpreter; pass it on in referrals."
+			},
+			{
+				"id": "after",
+				"text": "Afterwards talk briefly with the interpreter; what they hear can burden them."
+			}
+		]
+	},
+	{
+		"id": "ukhsa-donor-2024",
+		"authority": "ukhsa",
+		"title": "Guidance on the microbiological safety of human organs, tissues and cells used in transplantation. Chapter 5: donor assessment",
+		"short": "UK donor assessment 2024",
+		"url": "https://www.gov.uk/government/publications/guidance-on-the-microbiological-safety-of-human-organs-tissues-and-cells-used-in-transplantation/chapter-5-donor-assessment",
+		"published": "2024-05-21",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "med",
+				"text": "Medical history: recent treatment, vaccinations, blood products or grafts, large infusions, weak defences, cancer, recent infection or contact."
+			},
+			{
+				"id": "beh",
+				"text": "Behaviour: drugs, sex with a higher risk of infection, acupuncture, tattoos, piercing."
+			},
+			{
+				"id": "tra",
+				"text": "Travel or living abroad, contact with animals: malaria, West Nile virus, rabies."
+			},
+			{
+				"id": "fam",
+				"text": "After a death: ask the partner or closest relative; also the family doctor and the hospital."
+			},
+			{
+				"id": "tse",
+				"text": "Ask for risks of prion disease."
+			}
+		]
+	},
+	{
+		"id": "ohid-msk-2022",
+		"authority": "ohid",
+		"title": "Musculoskeletal health: applying All Our Health",
+		"short": "UK bones and muscles 2022",
+		"url": "https://www.gov.uk/government/publications/musculoskeletal-health-applying-all-our-health/musculoskeletal-health-applying-all-our-health",
+		"published": "2022-03-01",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "move",
+				"text": "Goal: 150 minutes of moderate movement a week and strength on 2 days. Many wrongly believe that movement makes it worse."
+			},
+			{
+				"id": "fall",
+				"text": "Ask about falls: one makes the next more likely."
+			},
+			{
+				"id": "diet",
+				"text": "Ask about weight, vitamin D and calcium; vitamin D in autumn and winter, and for people who get little sun or have darker skin."
+			},
+			{
+				"id": "smoke",
+				"text": "Smoking goes with more back, neck and leg pain, bone loss and fractures."
+			},
+			{
+				"id": "work",
+				"text": "Ask whether pain limits work and daily life, and about mood."
+			}
+		]
+	},
+	{
+		"id": "ohid-drugs-2022",
+		"authority": "ohid",
+		"title": "Misuse of illicit drugs and medicines: applying All Our Health",
+		"short": "UK drugs: ask and advise 2022",
+		"url": "https://www.gov.uk/government/publications/misuse-of-illicit-drugs-and-medicines-applying-all-our-health/misuse-of-illicit-drugs-and-medicines-applying-all-our-health",
+		"published": "2022-02-23",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "when",
+				"text": "Ask when the problem may come from drugs: chest pain in the young, acute psychosis, mood or sleep trouble."
+			},
+			{
+				"id": "how",
+				"text": "Ask simply and neutrally, and link it to the health problem. ASSIST-Lite is a short tool."
+			},
+			{
+				"id": "det",
+				"text": "If yes: which way taken, how often, how much."
+			},
+			{
+				"id": "harm",
+				"text": "Think of overdose, mood and psychosis, heart and lungs, hepatitis and HIV, veins, sexually transmitted infections."
+			},
+			{
+				"id": "adv",
+				"text": "Short advice, written material, tests for people who inject, specialist help when it does harm."
+			},
+			{
+				"id": "stop",
+				"text": "Strong dependence: specialist advice, not sudden stopping."
+			}
+		]
+	},
+	{
+		"id": "cdc-hbv-testing-2026",
+		"authority": "cdc",
+		"title": "Clinical Testing and Diagnosis for Hepatitis B",
+		"short": "CDC hepatitis B: who to test 2026",
+		"url": "https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html",
+		"published": "2026-08-14",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "once",
+				"text": "Every adult: three blood tests (surface antigen, surface antibody, core antibody) once in life."
+			},
+			{
+				"id": "born",
+				"text": "Born where 2% or more have hepatitis B, or not vaccinated as a baby with parents from where 8% or more have it."
+			},
+			{
+				"id": "risk",
+				"text": "Injected drugs ever, hepatitis C or HIV, sexually transmitted infection or several partners, men who have sex with men, prison, dialysis, raised liver values."
+			},
+			{
+				"id": "home",
+				"text": "Lives or lived with, had sex with or shared needles with someone who has hepatitis B; baby of a mother with it."
+			},
+			{
+				"id": "rep",
+				"text": "Test again from time to time as long as the risk goes on and there is no protection."
+			},
+			{
+				"id": "preg",
+				"text": "In every pregnancy, best in the first three months."
+			}
+		]
+	},
+	{
+		"id": "cdc-prep-2026",
+		"authority": "cdc",
+		"title": "Clinical Guidance for PrEP",
+		"short": "CDC PrEP guidance 2026",
+		"url": "https://www.cdc.gov/hivnexus/hcp/prep/",
+		"published": "2026-04-30",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "ask",
+				"text": "Take a sexual history and a drug history from everyone, also from people who do not ask for PrEP."
+			},
+			{
+				"id": "sex",
+				"text": "Ask about several partners, and partners with HIV whose virus is not surely suppressed."
+			},
+			{
+				"id": "inj",
+				"text": "Ask people who inject drugs about shared equipment and other risks."
+			},
+			{
+				"id": "acute",
+				"text": "With a negative or unclear HIV test: any signs of a fresh HIV infection in the past month?"
+			},
+			{
+				"id": "tests",
+				"text": "Before: HIV test, kidney value and hepatitis B for tablets, blood fats for one of them, chlamydia, gonorrhoea, syphilis."
+			},
+			{
+				"id": "wt",
+				"text": "Weight at least 35 kg; in pregnancy and breastfeeding weigh benefit and risk together."
+			}
+		]
+	},
+	{
+		"id": "ohid-women-2021",
+		"authority": "ohid",
+		"title": "Women’s health: migrant health guide",
+		"short": "UK migrant women 2021",
+		"url": "https://www.gov.uk/guidance/womens-health-migrant-health-guide",
+		"published": "2021-09-21",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "space",
+				"text": "Private talk, woman alone, female trained interpreter; never a child."
+			},
+			{
+				"id": "preg",
+				"text": "Ask about pregnancy and plans; explain maternity care, which must not be refused or delayed because of status or money."
+			},
+			{
+				"id": "viol",
+				"text": "Look for signs of violence, cutting of the genitals and trafficking; mind safety; offer specialised help."
+			},
+			{
+				"id": "inf",
+				"text": "Offer tests by country of origin and history: sexually transmitted infections, Chagas disease for women from Latin America."
+			},
+			{
+				"id": "scr",
+				"text": "Ask about cervical and breast screening and explain it."
+			},
+			{
+				"id": "fp",
+				"text": "Ask whether she is comfortable talking about family planning."
+			}
+		]
+	},
+	{
+		"id": "ohid-mh-migrant-2022",
+		"authority": "ohid",
+		"title": "Mental health: migrant health guide",
+		"short": "UK migrant mental health 2022",
+		"url": "https://www.gov.uk/guidance/mental-health-migrant-health-guide",
+		"published": "2022-09-28",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "hist",
+				"text": "Ask about earlier mental illness, epilepsy and substances."
+			},
+			{
+				"id": "body",
+				"text": "Distress often shows in the body."
+			},
+			{
+				"id": "now",
+				"text": "Ask about today’s strains: status, money, access to help, discrimination."
+			},
+			{
+				"id": "tra",
+				"text": "Think of flight, trafficking, torture and sexual violence; signs may come months or years later."
+			},
+			{
+				"id": "sign",
+				"text": "Signs: reliving, avoiding, always on guard, numb, anger, substances, pain without a cause."
+			},
+			{
+				"id": "child",
+				"text": "In children, trouble with behaviour or bed-wetting may be the only sign."
+			},
+			{
+				"id": "tool",
+				"text": "Use a short tested questionnaire and a trained interpreter, not family."
+			}
+		]
+	},
+	{
+		"id": "ukaan-aqas-2024",
+		"authority": "ukaan",
+		"title": "The adult ADHD assessment quality assurance standard",
+		"short": "UKAAN adult ADHD assessment 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11327143/",
+		"published": "2024-08-02",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"recommendations": [
+			{
+				"id": "when",
+				"text": "Signs began in childhood and stayed; they do not come in episodes.",
+				"grade": "Essential"
+			},
+			{
+				"id": "where",
+				"text": "Signs in several settings, with at least moderate trouble in two areas, such as work, study or relationships.",
+				"grade": "Essential"
+			},
+			{
+				"id": "int",
+				"text": "A half-structured interview asks for all 18 signs, now and as a child, with examples; not a tick list.",
+				"grade": "Essential"
+			},
+			{
+				"id": "life",
+				"text": "Life story: school, exclusions, friends, trauma, jobs, relationships.",
+				"grade": "Essential"
+			},
+			{
+				"id": "birth",
+				"text": "Pregnancy, birth, early development.",
+				"grade": "Highly recommended"
+			},
+			{
+				"id": "mim",
+				"text": "Mental illnesses that look alike or come along; also autism, tics, dyslexia.",
+				"grade": "Essential"
+			},
+			{
+				"id": "heart",
+				"text": "Before medicine: heart and blood pressure history, heart disease in the family; measure pressure, pulse and weight.",
+				"grade": "Essential"
+			},
+			{
+				"id": "sub",
+				"text": "Substances, and the risk that medicine is misused.",
+				"grade": "Essential"
+			},
+			{
+				"id": "body",
+				"text": "Sleep, food, fits and head injuries.",
+				"grade": "Highly recommended"
+			}
+		]
+	},
+	{
+		"id": "ips-adhd-2019",
+		"authority": "ips-india",
+		"title": "Clinical Practice Guidelines for the Assessment and Management of Attention-Deficit/Hyperactivity Disorder",
+		"short": "Indian ADHD in children 2019",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6345138/",
+		"published": "2019-01-01",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Only the month of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "src",
+				"text": "Ask the parents, the child and, with consent, the teacher; look at school reports; grandparents too in large families."
+			},
+			{
+				"id": "set",
+				"text": "Signs in two or more places, and trouble at least in one area of life."
+			},
+			{
+				"id": "age",
+				"text": "Compare with the mental age. Preschool: whirlwind, no sense of danger, play under 3 minutes. School: cannot stay seated, attention under 10 minutes, forgetful."
+			},
+			{
+				"id": "dev",
+				"text": "Take the whole development; look for learning, speech, sleep, mood and conduct problems."
+			},
+			{
+				"id": "fam",
+				"text": "Ask about quarrels, upbringing and substances in the family."
+			},
+			{
+				"id": "heart",
+				"text": "Before medicine: breathless or fainting on effort or fright, heart defect or surgery, palpitations, sudden death in the family under 40. If yes, first a cardiologist."
+			},
+			{
+				"id": "alone",
+				"text": "Speak with older children alone, also about substances."
+			}
+		]
+	},
+	{
+		"id": "ohid-child-2021",
+		"authority": "ohid",
+		"title": "Children’s health: migrant health guide",
+		"short": "UK migrant children 2021",
+		"url": "https://www.gov.uk/guidance/childrens-health-migrant-health-guide",
+		"published": "2021-06-28",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-28",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "grow",
+				"text": "Ask about newborn screening; check feeding, growth and development."
+			},
+			{
+				"id": "def",
+				"text": "Think of anaemia and lack of vitamins A and D and iodine."
+			},
+			{
+				"id": "sens",
+				"text": "Check teeth, sight and hearing."
+			},
+			{
+				"id": "dis",
+				"text": "Ask about disabilities found abroad; look for those not yet found."
+			},
+			{
+				"id": "vac",
+				"text": "Bring vaccinations up to date; ask about trips to family abroad."
+			},
+			{
+				"id": "safe",
+				"text": "Take time for the story of the journey; think of children alone, trafficking, cutting and abuse."
+			},
+			{
+				"id": "int",
+				"text": "Never use a child as interpreter."
 			}
 		]
 	}

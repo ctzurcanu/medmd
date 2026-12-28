@@ -3,7 +3,7 @@ title: Which sources have been checked
 description: Publishers of medical guidelines, by country, with what each allows and what is still to do.
 ---
 
-State on 28 December 2026: 815 diagrams from 656 documents of 284 publishers. No list of "everything on the internet" exists, so this page shows what was checked and what was not.
+State on 28 December 2026: 858 diagrams from 688 documents of 295 publishers. No list of "everything on the internet" exists, so this page shows what was checked and what was not.
 
 A diagram is an adaptation. It can only be made when the publisher or the licence of the article allows adaptations. The full list of documents is under [Sources](/medmd/sources/).
 
@@ -14,7 +14,7 @@ A diagram is an adaptation. It can only be made when the publisher or the licenc
 | Americas | PAHO |
 | Asia and the Pacific | APHRS |
 | Asia-Pacific | APAC XLH group |
-| Australia | AADPA, AHCDO, Darwin melioidosis group, Diabetes Feet Australia, NEDC, NHMRC |
+| Australia | AADPA, AHCDO, Darwin melioidosis group, Diabetes Feet Australia, John Hunter and Westmead eye departments, NEDC, NHMRC |
 | Australia and New Zealand | ANZJP panel, ANZSSFR, Australasian HS group, TSANZ |
 | Belgium | Belgian Bone Club, Belgian pharmacist panel, UZ Leuven |
 | Brazil | ABN, ABP, AMIB group, Brazil MoH, Brazilian ENT panel, Brazilian TB screening group, FBG, FEBRASGO, SBACV, SBD, SBEM, SBI, SBN, SBO, SBR |
@@ -30,15 +30,16 @@ A diagram is an adaptation. It can only be made when the publisher or the licenc
 | Germany, Austria and Switzerland | DACH cardiac rehabilitation, DGN, MSTCG |
 | Gulf countries | Gulf TTP group |
 | Hong Kong | HK-DADI, Hong Kong dry eye group |
-| India | AIOS, Annals IAN, DHR-ICMR, ECTODERM India, ICS–NCCP, IPS, ISA, ISCCM, Indian dry eye group, Indian myopia group, Indian paediatric cough experts, Indian pressure ulcer group |
+| India | AIOS, Annals IAN, Apollo Kolkata, DHR-ICMR, ECTODERM India, ICS–NCCP, IPS, ISA, ISCCM, Indian dry eye group, Indian myopia group, Indian paediatric cough experts, Indian pressure ulcer group |
 | International | AEACN, AO Spine–Praxis, ARIA, Achondroplasia group, B12 expert panel, Bariatric pregnancy group, Caesarean PPH panel, Chagas consensus, Chiari consensus, DSRD panel, Delphi panel, EAACI/GA²LEN urticaria, EHDN, ERAS Society, EXTRIP, Enuresis group, FAPD expert group, FIGO (AUB), FIGO preterm birth committee, Fasting consensus, Global Andrology Forum, Granulomatous mastitis group, HerniaSurge, IGFS, IPNA, ISHAM, ISPAD, ISUOG, LWA, MASCC, MedEdPublish, Panther ACL group, Pituitary Society, Sarcoidosis Delphi panel, Spasticity panel |
 | Ireland | Galway review |
-| Italy | AICE, Emilia-Romagna headache group, ISPED, Italian CGA guideline group, Italian MRONJ consensus, Italian fever panel, Italian hip dysplasia group, Italian paediatric societies, Milan syncope authors, SIAMS, SICCR, SINePe, SIOMMMS, SIP, SIP–SITIP–SITOP, SIRM–SIC, SISET, SIUCP |
+| Italy | AICE, Emilia-Romagna headache group, ISPED, Italian CGA guideline group, Italian MRONJ consensus, Italian fever panel, Italian hip dysplasia group, Italian paediatric societies, Milan syncope authors, PriME Italy, SIAMS, SICCR, SINePe, SIOMMMS, SIP, SIP–SITIP–SITOP, SIRM–SIC, SISET, SIUCP |
 | Italy and Netherlands | Neck red flags review |
 | Italy and United States | Red flags review group |
 | Japan | J-SSCG, JES, JSA, JSCO, JSC–JSTDM, JSGE, JSPU, JSW, Japanese AKI committee |
 | Latin America | LATS, Latin American melasma group |
 | Netherlands | Dutch Still panel, SWAB |
+| Pakistan | Aga Khan University |
 | Poland | PTG-E |
 | Rwanda | Caesarean aftercare group |
 | Saudi Arabia | SANEM, SASLT, STS, Saudi Health Council |
@@ -48,13 +49,13 @@ A diagram is an adaptation. It can only be made when the publisher or the licenc
 | South Africa | SA Family Practice, South Africa NDoH |
 | South Korea | KACAP, KARM, KASL, KES, KHRS, KORL-HNS, KSE, KSHF, KSLPL, KSM, KSMFM, KSNM, KSPE, KSSMA, KSVS, KSoLA, KTA, KUA, Korean Pediatric Society journal, Korean SAH guideline group, Korean polyp group |
 | Southern Africa | SAHCS |
-| Spain | GEIS, SEOM |
+| Spain | GEIS, SEOM, Spanish cough panel |
 | Sub-Saharan Africa | SSA fever group |
 | Switzerland | Swiss neonatal group, Swiss paediatric societies |
-| Türkiye | TNS, Turkish Fabry panel |
-| United Kingdom | BAP, BSAC, BSG, BSH, BSP, BSPED, BSR, BTS, British Sarcoma Group, DAS, English PCD group, FPHC, Heel pain guide, IIH group, JBDS, NOGG, OHID, RCP Clinical Medicine, UK pessary group, UKHSA, UKKA |
+| Türkiye | TNS, Turkish Fabry panel, Turkish swallowing panel |
+| United Kingdom | BAP, BSAC, BSG, BSH, BSP, BSPED, BSR, BTS, British Sarcoma Group, DAS, English PCD group, FPHC, Heel pain guide, IIH group, JBDS, NOGG, OHID, RCP Clinical Medicine, UK pessary group, UKAAN, UKHSA, UKKA, University of Nottingham |
 | United Kingdom and Ireland | PSGBI |
-| United States | ASAM, ATS, ATSDR, AVF–AVLS–SVM, CDC, CFF, Hyponatraemia guideline review, IDSA/ASTMH, NCI, NHLBI, NIA, NIAAA, NIDDK, NIMH, RSDSA, USPSTF, VA, VA/DoD, WMS guidelines review |
+| United States | ASAM, ATS, ATSDR, AVF–AVLS–SVM, CDC, CFF, Hyponatraemia guideline review, IDSA/ASTMH, NCI, NHLBI, NIA, NIAAA, NIDDK, NIMH, NSGC, Open RN, RSDSA, USPSTF, University of Utah, VA, VA/DoD, WMS guidelines review |
 | United States and Europe | ATA–ETA, Endocrine Society–ESE |
 | United States and Germany | NCS–DGNI |
 | Worldwide | ADA/EASD, International PCOS guideline, WHO, WSES |
@@ -134,26 +135,26 @@ Most medical societies publish in journals. A public catalogue of 465 million wo
 
 | Field | Diagrams now | Open articles to look at |
 |---|---|---|
-| Cardiology | 39 | 425 |
-| Oncology | 117 | 378 |
-| Infectious diseases | 119 | 703 |
-| Surgery and orthopaedics | 112 | 997 |
-| Emergency and intensive care | 182 | 239 |
-| Lungs | 42 | 594 |
-| Brain and nerves | 66 | 220 |
-| Mental health | 50 | 275 |
-| Digestion and liver | 60 | 233 |
+| Cardiology | 41 | 425 |
+| Oncology | 120 | 378 |
+| Infectious diseases | 122 | 703 |
+| Surgery and orthopaedics | 119 | 997 |
+| Emergency and intensive care | 190 | 239 |
+| Lungs | 43 | 594 |
+| Brain and nerves | 70 | 220 |
+| Mental health | 55 | 275 |
+| Digestion and liver | 62 | 233 |
 | Hormones and metabolism | 66 | 399 |
-| Kidneys and urology | 57 | 137 |
-| Women and pregnancy | 106 | 166 |
-| Children | 122 | 116 |
+| Kidneys and urology | 58 | 137 |
+| Women and pregnancy | 109 | 166 |
+| Children | 126 | 116 |
 | Blood | 38 | 181 |
-| Joints and immune system | 44 | 344 |
+| Joints and immune system | 47 | 344 |
 | Skin | 39 | 173 |
-| Eyes, ears and teeth | 45 | 197 |
-| Anaesthesia and pain | 22 | 95 |
+| Eyes, ears and teeth | 55 | 197 |
+| Anaesthesia and pain | 27 | 95 |
 | Rehabilitation | 7 | 198 |
 | Radiology and laboratory | 9 | 316 |
-| Public health and general practice | 303 | 1,101 |
+| Public health and general practice | 343 | 1,101 |
 
 A diagram can count in more than one field.
