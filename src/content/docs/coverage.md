@@ -3,7 +3,7 @@ title: Which sources have been checked
 description: Publishers of medical guidelines, by country, with what each allows and what is still to do.
 ---
 
-State on 28 December 2026: 858 diagrams from 688 documents of 295 publishers. No list of "everything on the internet" exists, so this page shows what was checked and what was not.
+State on 28 December 2026: 902 diagrams from 730 documents of 310 publishers. No list of "everything on the internet" exists, so this page shows what was checked and what was not.
 
 A diagram is an adaptation. It can only be made when the publisher or the licence of the article allows adaptations. The full list of documents is under [Sources](/medmd/sources/).
 
@@ -15,6 +15,7 @@ A diagram is an adaptation. It can only be made when the publisher or the licenc
 | Asia and the Pacific | APHRS |
 | Asia-Pacific | APAC XLH group |
 | Australia | AADPA, AHCDO, Darwin melioidosis group, Diabetes Feet Australia, John Hunter and Westmead eye departments, NEDC, NHMRC |
+| Australia and Canada | Austin–McGill allergy authors |
 | Australia and New Zealand | ANZJP panel, ANZSSFR, Australasian HS group, TSANZ |
 | Belgium | Belgian Bone Club, Belgian pharmacist panel, UZ Leuven |
 | Brazil | ABN, ABP, AMIB group, Brazil MoH, Brazilian ENT panel, Brazilian TB screening group, FBG, FEBRASGO, SBACV, SBD, SBEM, SBI, SBN, SBO, SBR |
@@ -24,16 +25,16 @@ A diagram is an adaptation. It can only be made when the publisher or the licenc
 | Denmark and Sweden | Kalymnos model |
 | Europe | EAACI, EAPD, EASD, EASL–EASD–EASO, ECCI, EFCD–ESE–ORCA, EHA–ESMO, EHF, EHS, EHTG–ESCP, ELN, ERA, ERN-EYE, ERN-ITHACA, ERS, ESAIC, ESE, ESGAR–EAES–EFISDS–ESGE, ESGO–ESTRO–ESP, ESHRE, ESICM, ESO, ESSKA, ESUR, ETA and BTA, EULAR, EUROMENE, Endo-ERN, EuroGuiDerm, European PKU group, European RDS group, European child sleep experts, European pancreatic cyst group, European trauma bleeding guideline, Scaphoid guide (EFORT), UEG–ESNM, Vertigo guidance group |
 | Europe and North America | ESPGHAN/NASPGHAN |
-| France | French Behçet group, French insomnia Delphi, French toxoplasmosis group, SPLF and partners, SRLF–SFAR |
+| France | French Behçet group, French insomnia Delphi, French toxoplasmosis group, SFMU, SPLF and partners, SRLF–SFAR |
 | Germany | AGIHO/DGHO, DDG (S3), DDG and DGGG, DGAI (S2k), DGAKI, DGG and partners, DGHNO-KHC, DGP, DGP phlebology, DTG, GTÜM, German FASD group, JDDG |
 | Germany and Greece | Child abuse review group |
 | Germany, Austria and Switzerland | DACH cardiac rehabilitation, DGN, MSTCG |
 | Gulf countries | Gulf TTP group |
 | Hong Kong | HK-DADI, Hong Kong dry eye group |
-| India | AIOS, Annals IAN, Apollo Kolkata, DHR-ICMR, ECTODERM India, ICS–NCCP, IPS, ISA, ISCCM, Indian dry eye group, Indian myopia group, Indian paediatric cough experts, Indian pressure ulcer group |
-| International | AEACN, AO Spine–Praxis, ARIA, Achondroplasia group, B12 expert panel, Bariatric pregnancy group, Caesarean PPH panel, Chagas consensus, Chiari consensus, DSRD panel, Delphi panel, EAACI/GA²LEN urticaria, EHDN, ERAS Society, EXTRIP, Enuresis group, FAPD expert group, FIGO (AUB), FIGO preterm birth committee, Fasting consensus, Global Andrology Forum, Granulomatous mastitis group, HerniaSurge, IGFS, IPNA, ISHAM, ISPAD, ISUOG, LWA, MASCC, MedEdPublish, Panther ACL group, Pituitary Society, Sarcoidosis Delphi panel, Spasticity panel |
+| India | AIOS, Annals IAN, Apollo Kolkata, DHR-ICMR, ECTODERM India, ESB, ICS–NCCP, IPS, ISA, ISCCM, ISSP, Indian J Anaesthesia, Indian dry eye group, Indian myopia group, Indian paediatric cough experts, Indian pressure ulcer group |
+| International | AEACN, AO Spine–Praxis, ARIA, Achondroplasia group, B12 expert panel, Bariatric pregnancy group, Caesarean PPH panel, Chagas consensus, Chiari consensus, DSRD panel, Delphi panel, EAACI/GA²LEN urticaria, EHDN, ERAS Society, EXTRIP, Enuresis group, FAPD expert group, FIGO (AUB), FIGO preterm birth committee, Fasting consensus, Global Andrology Forum, Granulomatous mastitis group, HerniaSurge, ICI-RS, IGFS, IPNA, ISHAM, ISPAD, ISUOG, LWA, MASCC, MedEdPublish, Panther ACL group, Pituitary Society, Sarcoidosis Delphi panel, Spasticity panel |
 | Ireland | Galway review |
-| Italy | AICE, Emilia-Romagna headache group, ISPED, Italian CGA guideline group, Italian MRONJ consensus, Italian fever panel, Italian hip dysplasia group, Italian paediatric societies, Milan syncope authors, PriME Italy, SIAMS, SICCR, SINePe, SIOMMMS, SIP, SIP–SITIP–SITOP, SIRM–SIC, SISET, SIUCP |
+| Italy | AICE, Emilia-Romagna headache group, ISPED, Italian CGA guideline group, Italian MRONJ consensus, Italian deprescribing group, Italian fever panel, Italian hip dysplasia group, Italian paediatric societies, Milan syncope authors, PriME Italy, SIAMS, SICCR, SINePe, SIOMMMS, SIP, SIP–SITIP–SITOP, SIRM–SIC, SISET, SIUCP |
 | Italy and Netherlands | Neck red flags review |
 | Italy and United States | Red flags review group |
 | Japan | J-SSCG, JES, JSA, JSCO, JSC–JSTDM, JSGE, JSPU, JSW, Japanese AKI committee |
@@ -51,11 +52,12 @@ A diagram is an adaptation. It can only be made when the publisher or the licenc
 | Southern Africa | SAHCS |
 | Spain | GEIS, SEOM, Spanish cough panel |
 | Sub-Saharan Africa | SSA fever group |
-| Switzerland | Swiss neonatal group, Swiss paediatric societies |
-| Türkiye | TNS, Turkish Fabry panel, Turkish swallowing panel |
-| United Kingdom | BAP, BSAC, BSG, BSH, BSP, BSPED, BSR, BTS, British Sarcoma Group, DAS, English PCD group, FPHC, Heel pain guide, IIH group, JBDS, NOGG, OHID, RCP Clinical Medicine, UK pessary group, UKAAN, UKHSA, UKKA, University of Nottingham |
+| Switzerland | Geneva–Lausanne obstetric pharmacy, Swiss neonatal group, Swiss paediatric societies |
+| Taiwan | Taiwan contrast allergy authors |
+| Türkiye | Istanbul Faculty of Medicine, TNS, Turkish Fabry panel, Turkish swallowing panel |
+| United Kingdom | Association of Anaesthetists, BAP, BSAC, BSG, BSH, BSP, BSPED, BSR, BTS, British Sarcoma Group, DAS, English PCD group, FPHC, Heel pain guide, IIH group, JBDS, NOGG, OHID, RCP Clinical Medicine, UK pessary group, UKAAN, UKHSA, UKKA, University of Nottingham |
 | United Kingdom and Ireland | PSGBI |
-| United States | ASAM, ATS, ATSDR, AVF–AVLS–SVM, CDC, CFF, Hyponatraemia guideline review, IDSA/ASTMH, NCI, NHLBI, NIA, NIAAA, NIDDK, NIMH, NSGC, Open RN, RSDSA, USPSTF, University of Utah, VA, VA/DoD, WMS guidelines review |
+| United States | ASAM, ATS, ATSDR, AVF–AVLS–SVM, CDC, CFF, Cancer fatigue guideline group, Hyponatraemia guideline review, IDSA/ASTMH, NCI, NHLBI, NIA, NIAAA, NIDDK, NIMH, NINDS, NSGC, Open RN, RSDSA, Runner Health Consortium, USPSTF, University of Pennsylvania, University of Utah, VA, VA/DoD, WMS guidelines review |
 | United States and Europe | ATA–ETA, Endocrine Society–ESE |
 | United States and Germany | NCS–DGNI |
 | Worldwide | ADA/EASD, International PCOS guideline, WHO, WSES |
@@ -135,26 +137,26 @@ Most medical societies publish in journals. A public catalogue of 465 million wo
 
 | Field | Diagrams now | Open articles to look at |
 |---|---|---|
-| Cardiology | 41 | 425 |
-| Oncology | 120 | 378 |
-| Infectious diseases | 122 | 703 |
-| Surgery and orthopaedics | 119 | 997 |
-| Emergency and intensive care | 190 | 239 |
-| Lungs | 43 | 594 |
-| Brain and nerves | 70 | 220 |
-| Mental health | 55 | 275 |
-| Digestion and liver | 62 | 233 |
-| Hormones and metabolism | 66 | 399 |
-| Kidneys and urology | 58 | 137 |
-| Women and pregnancy | 109 | 166 |
-| Children | 126 | 116 |
-| Blood | 38 | 181 |
-| Joints and immune system | 47 | 344 |
+| Cardiology | 42 | 425 |
+| Oncology | 126 | 378 |
+| Infectious diseases | 124 | 703 |
+| Surgery and orthopaedics | 123 | 997 |
+| Emergency and intensive care | 200 | 239 |
+| Lungs | 46 | 594 |
+| Brain and nerves | 73 | 220 |
+| Mental health | 61 | 275 |
+| Digestion and liver | 68 | 233 |
+| Hormones and metabolism | 69 | 399 |
+| Kidneys and urology | 61 | 137 |
+| Women and pregnancy | 113 | 166 |
+| Children | 132 | 116 |
+| Blood | 39 | 181 |
+| Joints and immune system | 49 | 344 |
 | Skin | 39 | 173 |
-| Eyes, ears and teeth | 55 | 197 |
-| Anaesthesia and pain | 27 | 95 |
+| Eyes, ears and teeth | 57 | 197 |
+| Anaesthesia and pain | 29 | 95 |
 | Rehabilitation | 7 | 198 |
-| Radiology and laboratory | 9 | 316 |
-| Public health and general practice | 343 | 1,101 |
+| Radiology and laboratory | 10 | 316 |
+| Public health and general practice | 380 | 1,101 |
 
 A diagram can count in more than one field.

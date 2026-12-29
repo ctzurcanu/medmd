@@ -31663,5 +31663,1713 @@
 				"text": "Never use a child as interpreter."
 			}
 		]
+	},
+	{
+		"id": "ips-badnews-2023",
+		"authority": "ips-india",
+		"title": "Clinical Practice Guidelines on Breaking Bad News",
+		"short": "Breaking bad news 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10096205/",
+		"published": "2023-01-30",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"recommendations": [
+			{
+				"id": "prep",
+				"text": "Prepare: know the facts, find a private place and enough time, agree who will be present."
+			},
+			{
+				"id": "know",
+				"text": "Find out what the person already knows or suspects about the illness."
+			},
+			{
+				"id": "want",
+				"text": "Ask whether the person wants to know the details; accept the right not to know, and offer to answer later."
+			},
+			{
+				"id": "warn",
+				"text": "Give a warning that bad news is coming before telling it."
+			},
+			{
+				"id": "tell",
+				"text": "Use plain words, small pieces, and check often that the person understands. Avoid “there is nothing more we can do”."
+			},
+			{
+				"id": "feel",
+				"text": "Watch for the feelings, name them, and show that you understand."
+			},
+			{
+				"id": "next",
+				"text": "Discuss the next steps and plans."
+			}
+		]
+	},
+	{
+		"id": "ohid-vulnerable-2022",
+		"authority": "ohid",
+		"title": "Vulnerabilities: applying All Our Health",
+		"short": "UK vulnerabilities 2022",
+		"url": "https://www.gov.uk/government/publications/vulnerabilities-applying-all-our-health/vulnerabilities-applying-all-our-health",
+		"published": "2022-03-29",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "think",
+				"text": "Think of what has happened to the person, not what is wrong with them. Trauma may not be visible."
+			},
+			{
+				"id": "safe",
+				"text": "Ask what the person needs to feel safe, what they want, and how the place can feel safer."
+			},
+			{
+				"id": "cult",
+				"text": "Ask about culture, preferred language, and how decisions on health are made in the family."
+			},
+			{
+				"id": "who",
+				"text": "More at risk: children in care or custody, special needs at school, teenage parents, poverty or poor housing, witnesses of violence, lonely older people."
+			},
+			{
+				"id": "serv",
+				"text": "Know the local services that can help."
+			}
+		]
+	},
+	{
+		"id": "ohid-learning-2025",
+		"authority": "ohid",
+		"title": "Learning disability: applying All Our Health",
+		"short": "UK learning disability 2025",
+		"url": "https://www.gov.uk/government/publications/learning-disability-applying-all-our-health/learning-disabilities-applying-all-our-health",
+		"published": "2025-01-06",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "speak",
+				"text": "Speak to the person, not only to the carer; include the carer without leaving the person out."
+			},
+			{
+				"id": "plain",
+				"text": "Plain words, short sentences, pictures; less noise."
+			},
+			{
+				"id": "pass",
+				"text": "Ask about a hospital passport and other ways of communicating, such as signs or picture cards."
+			},
+			{
+				"id": "wait",
+				"text": "Give about 7 seconds to answer; check understanding with open questions."
+			},
+			{
+				"id": "shadow",
+				"text": "Do not blame the disability for new signs: physical illness is missed this way."
+			},
+			{
+				"id": "behav",
+				"text": "Difficult behaviour has a reason; it may be an unmet need such as pain."
+			},
+			{
+				"id": "check",
+				"text": "Is the yearly health check done? Vaccinations and screening?"
+			}
+		]
+	},
+	{
+		"id": "it-deprescribe-2023",
+		"authority": "it-deprescribe",
+		"title": "Medication review and deprescribing in different healthcare settings: a position statement from an Italian scientific consortium",
+		"short": "Italian medicines review and deprescribing",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10923734/",
+		"published": "2024-03-08",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Position paper of ten Italian societies.",
+		"recommendations": [
+			{
+				"id": "when",
+				"text": "Review the list on admission, before discharge, and regularly in a care home, for example every two months."
+			},
+			{
+				"id": "taper",
+				"text": "Reduce slowly, and one medicine at a time, so that new symptoms can be traced."
+			},
+			{
+				"id": "plan",
+				"text": "Decide together with the person or relatives, and follow up."
+			},
+			{
+				"id": "classes",
+				"text": "Classes most often in need of a new look in older people: sleeping pills, heart rhythm medicines, blood thinners, antipsychotics, antidepressants, blood pressure and diabetes medicines, painkillers of the NSAID type, stomach acid blockers, opioids."
+			},
+			{
+				"id": "benzo",
+				"text": "Sleeping pills: drowsy by day, falls, confusion, dependence."
+			},
+			{
+				"id": "bp",
+				"text": "Blood pressure medicines and diuretics: low pressure, dizziness, falls, fainting, kidney failure, salt imbalance."
+			},
+			{
+				"id": "dm",
+				"text": "Diabetes medicines: low sugar, weight change, swollen legs."
+			},
+			{
+				"id": "nsaid",
+				"text": "NSAID: stomach ulcer or bleeding, acute kidney failure."
+			},
+			{
+				"id": "opi",
+				"text": "Opioids: drowsiness, nausea, constipation, weak breathing."
+			},
+			{
+				"id": "psy",
+				"text": "Antipsychotics: weight gain, drowsiness, memory loss, movements. Antidepressants: drowsiness, stomach upset, salt imbalance."
+			},
+			{
+				"id": "ppi",
+				"text": "Stomach acid blockers: diarrhoea, headache, infections, fractures, lack of vitamin B12."
+			},
+			{
+				"id": "ac",
+				"text": "Blood thinners: bleeding."
+			}
+		]
+	},
+	{
+		"id": "va-obesity-2025",
+		"authority": "va-dod",
+		"title": "Management of Overweight and Obesity in Adults: pocket card",
+		"short": "VA/DoD obesity 2025",
+		"url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/obesity/OBE-CPG_2025-Pocket-Card_final_20251105.pdf",
+		"published": "2025-09-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Dated by month.",
+		"recommendations": [
+			{
+				"id": "drugs",
+				"text": "Medicines that add weight: mirtazapine, some SSRI, tricyclics, most antipsychotics, steroids, progestogen-only hormones, some beta-blockers, insulin, sulfonylureas, glitazones."
+			},
+			{
+				"id": "cond",
+				"text": "Ask about depression, disordered eating, food insecurity, menopause, hypothyroidism, brain injury, sleep apnoea."
+			},
+			{
+				"id": "bmi",
+				"text": "Obesity: BMI 30 or more; in people of Asian origin overweight counts from 23."
+			}
+		]
+	},
+	{
+		"id": "swiss-obs-2016",
+		"authority": "swiss-obs",
+		"title": "Utility of an Algorithm to Increase the Accuracy of Medication History in an Obstetrical Setting",
+		"short": "Medicines history in pregnancy 2016",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4801413/",
+		"published": "2016-03-21",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "The source is one study in a prenatal unit, not a guideline.",
+		"recommendations": [
+			{
+				"id": "struct",
+				"text": "Structured questions found about 90% of the medicines that a pregnant woman really took; open questions about 25%."
+			},
+			{
+				"id": "prompt",
+				"text": "Memory is better when names, reasons for taking or pictures of medicines are used."
+			},
+			{
+				"id": "ref",
+				"text": "Best list: the woman, her prescribers and her pharmacy together."
+			}
+		]
+	},
+	{
+		"id": "tw-contrast-2022",
+		"authority": "tw-contrast",
+		"title": "Hypersensitivity Reactions to Iodinated Contrast Media",
+		"short": "Contrast medium reactions 2022",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9138609/",
+		"published": "2022-04-30",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "The source is a review article in a medical journal, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "risk",
+				"text": "The main risk is an earlier reaction to an iodinated contrast medium."
+			},
+			{
+				"id": "early",
+				"text": "Immediate reaction: within 1 hour. Hives, swelling, vomiting, belly pain, wheeze, fall of blood pressure."
+			},
+			{
+				"id": "late",
+				"text": "Later reaction: more than 1 hour, mostly 3 hours to 2 days; usually gone in a week."
+			},
+			{
+				"id": "avoid",
+				"text": "After a severe reaction avoid the same medium; if contrast is needed, tests may find a safer one."
+			},
+			{
+				"id": "break",
+				"text": "Premedication does not prevent every new reaction."
+			},
+			{
+				"id": "test",
+				"text": "Skin tests are best within 6 months of the reaction."
+			}
+		]
+	},
+	{
+		"id": "low-risk-label-2024",
+		"authority": "austin-allergy",
+		"title": "How to Define and Manage Low-Risk Drug Allergy Labels",
+		"short": "Low-risk drug allergy labels",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11493333/",
+		"published": "2024-05-01",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "The source is a review article in a medical journal, not a formal guideline. Only the month of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "low",
+				"text": "Lower risk with penicillin: no anaphylaxis, name of the medicine unknown, more than 1 year ago, reaction not within the first hour."
+			},
+			{
+				"id": "none",
+				"text": "Seen as low risk in published tools: side effects only, itching without rash, unknown reaction more than 10 years ago, only a relative was allergic."
+			},
+			{
+				"id": "test",
+				"text": "With a low-risk history a test dose by mouth removes the label in 96 to 99% of people."
+			},
+			{
+				"id": "severe",
+				"text": "Severe skin reactions are not low risk."
+			},
+			{
+				"id": "nsaid",
+				"text": "Asthma, long-lasting sinus trouble and nasal polyps: painkillers of the NSAID type may cause attacks. Hives that last for months may flare with them."
+			}
+		]
+	},
+	{
+		"id": "issp-cancer-pain-2020",
+		"authority": "issp",
+		"title": "Indian Society for Study of Pain, Cancer Pain Special Interest Group Guidelines, for the Diagnosis and Assessment of Cancer Pain",
+		"short": "ISSP cancer pain assessment 2020",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7444567/",
+		"published": "2020-01-01",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Only the year of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "self",
+				"text": "The person’s own report is the most reliable measure; family or staff help when speech or memory fail."
+			},
+			{
+				"id": "site",
+				"text": "Ask for every place of pain, and every type; some pains are not from the cancer (about 5 to 10% of patients)."
+			},
+			{
+				"id": "scale",
+				"text": "Rate it 0 to 10, or with faces."
+			},
+			{
+				"id": "time",
+				"text": "Onset, duration, change; constant or in attacks; on movement; at the end of the dose?"
+			},
+			{
+				"id": "type",
+				"text": "Sharp, aching, stabbing: from tissue. Cramping, diffuse: from organs. Burning, pins and needles, numb, shooting: from nerves."
+			},
+			{
+				"id": "life",
+				"text": "Effect on activity, sleep, mood, appetite."
+			},
+			{
+				"id": "drug",
+				"text": "Painkillers now and before: which, dose, how often, how long, who prescribed, effect, side effects, why stopped."
+			},
+			{
+				"id": "fear",
+				"text": "Ask about fears: addiction, side effects, that an opioid means the end. 28 to 38% do not take painkillers as prescribed."
+			},
+			{
+				"id": "mood",
+				"text": "Screen for distress."
+			},
+			{
+				"id": "goal",
+				"text": "Ask what the person expects from treatment."
+			}
+		]
+	},
+	{
+		"id": "aoa-glp1-2025",
+		"authority": "aoa-periop",
+		"title": "Elective peri‐operative management of adults taking glucagon‐like peptide‐1 receptor agonists, glucose‐dependent insulinotropic peptide agonists and sodium‐glucose cotransporter‐2 inhibitors: a multidisciplinary consensus statement",
+		"short": "Weight and diabetes medicines before surgery 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11885194/",
+		"published": "2025-01-09",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"recommendations": [
+			{
+				"id": "glp",
+				"text": "GLP-1 medicines (for diabetes or weight) are continued before the operation."
+			},
+			{
+				"id": "why",
+				"text": "Judge the risk of stomach contents entering the lungs for each person: medicine, dose, start, reason, other illnesses, other medicines, operation."
+			},
+			{
+				"id": "sym",
+				"text": "Stomach symptoms alone do not show whether the stomach is full."
+			},
+			{
+				"id": "fast",
+				"text": "Follow the usual fasting rules."
+			},
+			{
+				"id": "echo",
+				"text": "Ultrasound of the stomach before the anaesthetic, and regional anaesthesia, can lower the risk."
+			},
+			{
+				"id": "sglt",
+				"text": "SGLT2 medicines are left out the day before and the day of the operation: risk of ketoacidosis. Avoid long fasting."
+			},
+			{
+				"id": "diet",
+				"text": "On a low-energy diet before surgery with diabetes: stop SGLT2 medicines when the diet starts."
+			},
+			{
+				"id": "hf",
+				"text": "SGLT2 medicines are also used for heart failure and kidney disease, without diabetes."
+			},
+			{
+				"id": "rest",
+				"text": "Restart when eating and drinking normally, usually after 24 to 48 hours."
+			}
+		]
+	},
+	{
+		"id": "ija-preop-2023",
+		"authority": "ija-preop",
+		"title": "Update on preoperative evaluation and optimisation",
+		"short": "Preoperative evaluation update 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10034939/",
+		"published": "2023-01-21",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "The source is a review article in a medical journal, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "ana",
+				"text": "Ask about earlier trouble with anaesthesia, difficult veins or airway, slow waking, vomiting, delirium."
+			},
+			{
+				"id": "med",
+				"text": "Ask about medicines without prescription, herbs, drugs, addiction, malignant hyperthermia."
+			},
+			{
+				"id": "gen",
+				"text": "Recent fever or infection, night sweats, motion sickness."
+			},
+			{
+				"id": "heart",
+				"text": "Heart: heart attack, stents or bypass, rhythm trouble, implanted device, recent tests."
+			},
+			{
+				"id": "lung",
+				"text": "Lungs: inhalers, steroids, home oxygen, attacks, ever on a ventilator, recent infection, smoking, sleep apnoea."
+			},
+			{
+				"id": "blood",
+				"text": "Easy bruising or bleeding, blood clots, blood thinners."
+			},
+			{
+				"id": "gut",
+				"text": "Reflux, last meal."
+			},
+			{
+				"id": "neck",
+				"text": "Unstable neck, stiff joints, rheumatic disease with steroids."
+			},
+			{
+				"id": "pain",
+				"text": "Pain before the operation: score, painkillers and dose; long opioid use means more need."
+			}
+		]
+	},
+	{
+		"id": "niddk-prostate-2024",
+		"authority": "niddk",
+		"title": "Enlarged Prostate (Benign Prostatic Hyperplasia)",
+		"short": "NIDDK enlarged prostate 2024",
+		"url": "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia",
+		"published": "2024-06-01",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. The page gives the month of the last review, not the day.",
+		"recommendations": [
+			{
+				"id": "sym",
+				"text": "Trouble starting, weak or broken stream, dribbling, up at night, urgent, often, pain."
+			},
+			{
+				"id": "ask",
+				"text": "Ask when it began and how often, urinary infections, all medicines, how much and what is drunk with caffeine and alcohol, illnesses and operations, family."
+			},
+			{
+				"id": "urg",
+				"text": "At once: cannot pass urine, fever or chills with painful frequent urination, blood in urine, great pain."
+			},
+			{
+				"id": "med",
+				"text": "Can make it worse: decongestants, antihistamines, tranquillisers, antidepressants, diuretics."
+			}
+		]
+	},
+	{
+		"id": "ici-rs-neuro-2025",
+		"authority": "ici-rs",
+		"title": "Can We Improve Our Routine Urological Assessment to Exclude Neurogenic Causes for Lower Urinary Tract Dysfunction? ICI‐RS 2024",
+		"short": "ICI-RS: nerve causes of bladder trouble 2025",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11920931/",
+		"published": "2025-03-10",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"recommendations": [
+			{
+				"id": "neuro",
+				"text": "Suspicious with bladder trouble: numbness, weakness, trouble with speech, walking or memory, autonomic symptoms."
+			},
+			{
+				"id": "full",
+				"text": "Bladder, bowel and sexual trouble together suggest a disease of the nerves."
+			},
+			{
+				"id": "auto",
+				"text": "Autonomic signs: dry eyes and mouth, cold blue hands or feet, constipation, trouble swallowing, fall of blood pressure on standing (20 systolic or 10 diastolic within 3 minutes)."
+			},
+			{
+				"id": "back",
+				"text": "Narrow spine or a vessel malformation there: early treatment helps, but other signs may be missing."
+			},
+			{
+				"id": "ms",
+				"text": "In multiple sclerosis bladder trouble may be the only sign."
+			},
+			{
+				"id": "known",
+				"text": "Ask about conditions often forgotten: cerebral palsy, Down syndrome, Guillain–Barré, earlier inflammation of the spinal cord, pelvic operations."
+			},
+			{
+				"id": "con",
+				"text": "Long constipation makes bladder trouble worse, and is often not noticed."
+			}
+		]
+	},
+	{
+		"id": "niddk-stones-2017",
+		"authority": "niddk",
+		"title": "Diagnosis of Kidney Stones",
+		"short": "NIDDK kidney stones 2017",
+		"url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/diagnosis",
+		"published": "2017-05-01",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. The page gives the month of the last review, not the day.",
+		"recommendations": [
+			{
+				"id": "cond",
+				"text": "Ask about illnesses that make stones more likely."
+			},
+			{
+				"id": "fam",
+				"text": "Ask about stones in the family."
+			},
+			{
+				"id": "food",
+				"text": "Ask what the person usually eats."
+			},
+			{
+				"id": "sym",
+				"text": "Ask about the symptoms."
+			},
+			{
+				"id": "test",
+				"text": "Urine test, blood test, X-ray or CT."
+			}
+		]
+	},
+	{
+		"id": "niddk-coeliac-2020",
+		"authority": "niddk",
+		"title": "Diagnosis of Celiac Disease",
+		"short": "NIDDK coeliac disease 2020",
+		"url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis",
+		"published": "2020-10-01",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. The page gives the month of the last review, not the day.",
+		"recommendations": [
+			{
+				"id": "sym",
+				"text": "Ask about symptoms and about illnesses that go together with coeliac disease."
+			},
+			{
+				"id": "fam",
+				"text": "Ask whether a relative has coeliac disease."
+			},
+			{
+				"id": "exam",
+				"text": "Look at weight and growth, an itchy rash with blisters, tooth enamel, sores in the mouth."
+			},
+			{
+				"id": "keep",
+				"text": "Do not start a gluten-free diet before the tests: they may turn out falsely normal."
+			},
+			{
+				"id": "test",
+				"text": "Antibodies in blood, sometimes a gene test, samples of the small intestine."
+			}
+		]
+	},
+	{
+		"id": "niddk-constipation-2018",
+		"authority": "niddk",
+		"title": "Diagnosis of Constipation",
+		"short": "NIDDK constipation 2018",
+		"url": "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/diagnosis",
+		"published": "2018-05-01",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. The page gives the month of the last review, not the day.",
+		"recommendations": [
+			{
+				"id": "stool",
+				"text": "How often, since when, what the stool looks like, red streaks or blood."
+			},
+			{
+				"id": "past",
+				"text": "Operations on the bowel, weight change, anaemia."
+			},
+			{
+				"id": "life",
+				"text": "Food, activity, all medicines, supplements and remedies."
+			},
+			{
+				"id": "fam",
+				"text": "Family: blocked bowel, malformations, diverticula, cancer of the bowel."
+			},
+			{
+				"id": "test",
+				"text": "Examination with rectal exam; blood tests for anaemia, thyroid, coeliac disease; endoscopy when needed."
+			}
+		]
+	},
+	{
+		"id": "niddk-leak-2017",
+		"authority": "niddk",
+		"title": "Diagnosis of Bowel Control Problems (Fecal Incontinence)",
+		"short": "NIDDK bowel control 2017",
+		"url": "https://www.niddk.nih.gov/health-information/digestive-diseases/bowel-control-problems-fecal-incontinence/diagnosis",
+		"published": "2017-07-01",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. The page gives the month of the last review, not the day.",
+		"recommendations": [
+			{
+				"id": "start",
+				"text": "When did it start: after a birth, an accident, a fall, an illness?"
+			},
+			{
+				"id": "how",
+				"text": "How often, how much, liquid or solid, mucus?"
+			},
+			{
+				"id": "urge",
+				"text": "A strong urge before, or without knowing?"
+			},
+			{
+				"id": "with",
+				"text": "With diarrhoea or constipation; after meals; certain foods?"
+			},
+			{
+				"id": "life",
+				"text": "Effect on daily life."
+			},
+			{
+				"id": "diary",
+				"text": "A stool diary helps."
+			},
+			{
+				"id": "test",
+				"text": "Rectal exam, in women pelvic exam; then tests of muscles and nerves."
+			}
+		]
+	},
+	{
+		"id": "niddk-cvs-2017",
+		"authority": "niddk",
+		"title": "Diagnosis of Cyclic Vomiting Syndrome",
+		"short": "NIDDK cyclic vomiting 2017",
+		"url": "https://www.niddk.nih.gov/health-information/digestive-diseases/cyclic-vomiting-syndrome/diagnosis",
+		"published": "2017-12-01",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. The page gives the month of the last review, not the day.",
+		"recommendations": [
+			{
+				"id": "same",
+				"text": "Attacks that look alike: same time, same length, same symptoms."
+			},
+			{
+				"id": "adult",
+				"text": "Adults: 3 or more attacks in a year and 2 in the last 6 months, at least a week apart, each shorter than a week, no vomiting between."
+			},
+			{
+				"id": "child",
+				"text": "Children: at least 5 attacks, or 3 in 6 months; 1 hour to 10 days; at least a week apart; vomiting at least 4 times an hour for an hour."
+			},
+			{
+				"id": "mig",
+				"text": "Migraine in the person or the family supports it."
+			},
+			{
+				"id": "ask",
+				"text": "Ask about irritable bowel, slow stomach, mental health, cannabis, smoking."
+			},
+			{
+				"id": "rule",
+				"text": "Other causes are ruled out by blood, urine and pictures."
+			}
+		]
+	},
+	{
+		"id": "niddk-appendix-2021",
+		"authority": "niddk",
+		"title": "Diagnosis of Appendicitis",
+		"short": "NIDDK appendicitis 2021",
+		"url": "https://www.niddk.nih.gov/health-information/digestive-diseases/appendicitis/diagnosis",
+		"published": "2021-07-01",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. The page gives the month of the last review, not the day.",
+		"recommendations": [
+			{
+				"id": "pain",
+				"text": "When the pain began, exactly where, how bad."
+			},
+			{
+				"id": "other",
+				"text": "When the other symptoms began."
+			},
+			{
+				"id": "past",
+				"text": "Other illnesses and operations."
+			},
+			{
+				"id": "med",
+				"text": "Medicines and alcohol."
+			},
+			{
+				"id": "rule",
+				"text": "Could also be: bladder infection, kidney stone, adhesions, bowel inflammation, blocked bowel, infection or trouble of the womb and ovaries."
+			},
+			{
+				"id": "preg",
+				"text": "Pregnancy test in women."
+			},
+			{
+				"id": "pic",
+				"text": "Ultrasound first in children, young adults and pregnant women."
+			}
+		]
+	},
+	{
+		"id": "niddk-nafld-2021",
+		"authority": "niddk",
+		"title": "Diagnosis of NAFLD & NASH",
+		"short": "NIDDK fatty liver 2021",
+		"url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash/diagnosis",
+		"published": "2021-04-01",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. The page gives the month of the last review, not the day.",
+		"recommendations": [
+			{
+				"id": "cond",
+				"text": "Ask about overweight, insulin resistance or type 2 diabetes, high blood fats, metabolic syndrome."
+			},
+			{
+				"id": "food",
+				"text": "Ask about movement, sugar in food and sweet drinks."
+			},
+			{
+				"id": "alc",
+				"text": "Ask about alcohol and other causes of liver disease."
+			},
+			{
+				"id": "exam",
+				"text": "Look for a large liver or spleen, dark skin folds, fluid in the belly, loss of muscle."
+			},
+			{
+				"id": "test",
+				"text": "Blood tests with a fibrosis score; ultrasound, CT, MRI or elastography."
+			}
+		]
+	},
+	{
+		"id": "ninds-rls-2026",
+		"authority": "ninds",
+		"title": "Restless Legs Syndrome",
+		"short": "NINDS restless legs 2026",
+		"url": "https://www.ninds.nih.gov/health-information/disorders/restless-legs-syndrome",
+		"published": "2026-03-13",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "core",
+				"text": "Urge to move the legs with an unpleasant feeling; starts or worsens at rest; better with movement; worse in the evening and at night."
+			},
+			{
+				"id": "ask",
+				"text": "Ask how often, how long, how strong; illnesses, medicines, family."
+			},
+			{
+				"id": "med",
+				"text": "Can worsen it: some medicines against nausea, antipsychotics, antidepressants that raise serotonin, some antihistamines."
+			},
+			{
+				"id": "sub",
+				"text": "Alcohol, nicotine, caffeine."
+			},
+			{
+				"id": "cond",
+				"text": "Kidney failure and dialysis, nerve damage, lack of sleep, sleep apnoea, pregnancy, above all the last three months."
+			},
+			{
+				"id": "iron",
+				"text": "Blood test for low iron and kidney function."
+			}
+		]
+	},
+	{
+		"id": "va-asthma-2025",
+		"authority": "va-dod",
+		"title": "Primary Care Management of Asthma: pocket card",
+		"short": "VA/DoD asthma 2025",
+		"url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/asthma/Asthma-CPG_2025-Pocket-Card_final_20250324.pdf",
+		"published": "2025-03-24",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "pat",
+				"text": "Ask for the pattern: day or night, effect on sleep, work and sport."
+			},
+			{
+				"id": "trig",
+				"text": "Triggers: exercise, allergens, cold air, laughter."
+			},
+			{
+				"id": "risk",
+				"text": "Raises the risk: overweight, allergy, smoke of others, smoking, depression, some jobs."
+			},
+			{
+				"id": "hosp",
+				"text": "Ask about hospital and intensive care stays."
+			},
+			{
+				"id": "use",
+				"text": "Check at every visit whether the inhaler is used, and how."
+			},
+			{
+				"id": "co",
+				"text": "Look for reflux, sleep apnoea and nose trouble."
+			},
+			{
+				"id": "act",
+				"text": "A control questionnaire such as the Asthma Control Test helps."
+			}
+		]
+	},
+	{
+		"id": "va-sleep-2025",
+		"authority": "va-dod",
+		"title": "Chronic Insomnia Disorder and Obstructive Sleep Apnea: pocket card",
+		"short": "VA/DoD insomnia and sleep apnoea 2025",
+		"url": "https://www.healthquality.va.gov/guidelines/CD/insomnia/I-OSA-2025-Pocket-Card_final_20250205.pdf",
+		"published": "2025-02-05",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "sym",
+				"text": "Sleep apnoea: sleepy by day, loud snoring, pauses in breathing seen by others, waking with gasping."
+			},
+			{
+				"id": "risk",
+				"text": "More likely with BMI over 30, high blood pressure that resists treatment, age over 50, menopause, thick neck, crowded throat, family."
+			},
+			{
+				"id": "stop",
+				"text": "STOP questions: snoring, tired, observed pauses, high pressure. Two or more yes: high risk."
+			},
+			{
+				"id": "ins",
+				"text": "Insomnia: at least 3 nights a week for 3 months or more."
+			}
+		]
+	},
+	{
+		"id": "crf-2022",
+		"authority": "apta-onc-crf",
+		"title": "Screening and Assessment of Cancer-Related Fatigue: A Clinical Practice Guideline for Health Care Providers",
+		"short": "Cancer-related fatigue guideline 2022",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9525018/",
+		"published": "2022-09-30",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"recommendations": [
+			{
+				"id": "def",
+				"text": "A distressing, lasting tiredness of body, feelings or thinking, linked to cancer or its treatment, out of proportion to activity, and not relieved by rest."
+			},
+			{
+				"id": "crit",
+				"text": "Proposed signs: 2 weeks of daily fatigue with weakness, poor concentration, less drive, sleep that does not refresh, poor memory, tasks left unfinished."
+			},
+			{
+				"id": "dep",
+				"text": "Depression can look alike, but is less common (9 to 17%)."
+			},
+			{
+				"id": "screen",
+				"text": "Screen with the EORTC QLQ-C30.",
+				"grade": "A"
+			},
+			{
+				"id": "one",
+				"text": "A one-item fatigue scale is a possible screen; one study only.",
+				"grade": "P"
+			},
+			{
+				"id": "full",
+				"text": "Assess fully with FACIT-F, the revised Piper scale or PROMIS Fatigue.",
+				"grade": "A"
+			}
+		]
+	},
+	{
+		"id": "sfmu-distress-2026",
+		"authority": "sfmu",
+		"title": "Guidelines for the Initial Assessment of Respiratory Distress in the Emergency Department",
+		"short": "SFMU respiratory distress 2026",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12934415/",
+		"published": "2026-01-20",
+		"license": "cc-by-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"recommendations": [
+			{
+				"id": "phone",
+				"text": "On the phone look for: more than 25 breaths a minute, chest and belly moving against each other, no full sentences, blue lips or fingers, heavy sweating, clouded mind. They may justify an ambulance with a doctor.",
+				"grade": "Expert opinion"
+			},
+			{
+				"id": "by",
+				"text": "Ask the person or someone beside them; video can help.",
+				"grade": "Expert opinion"
+			},
+			{
+				"id": "count",
+				"text": "Counting aloud in one breath: not reaching 20, or lasting less than 7 seconds, points to distress."
+			}
+		]
+	},
+	{
+		"id": "cdc-hearher-2026",
+		"authority": "cdc",
+		"title": "Hear Her: urgent maternal warning signs",
+		"short": "CDC urgent maternal warning signs",
+		"url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+		"published": "2024-05-15",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "ask",
+				"text": "Ask every patient: are you pregnant, or were you in the last year? The risk lasts for a year, and few think of saying it."
+			},
+			{
+				"id": "head",
+				"text": "Headache that does not go or gets worse, dizziness or fainting, changes in sight."
+			},
+			{
+				"id": "heart",
+				"text": "Trouble breathing, chest pain, fast or uneven heartbeat."
+			},
+			{
+				"id": "fever",
+				"text": "Fever of 38 °C or more."
+			},
+			{
+				"id": "mind",
+				"text": "Thoughts of harming oneself or the baby; overwhelming tiredness."
+			},
+			{
+				"id": "belly",
+				"text": "Severe belly pain; vomiting with no drink for 8 hours or no food for 24 hours."
+			},
+			{
+				"id": "baby",
+				"text": "The baby moves less or not at all."
+			},
+			{
+				"id": "bleed",
+				"text": "In pregnancy: more than spotting, or leaking fluid. After: a pad or more in an hour, clots bigger than an egg, bad smell."
+			},
+			{
+				"id": "swell",
+				"text": "Great swelling of face or hands; a red, swollen, painful leg or arm, mostly one side, up to 6 weeks after birth."
+			},
+			{
+				"id": "bp",
+				"text": "Pressure over 140/90 in pregnancy or after birth: assess and treat promptly."
+			},
+			{
+				"id": "ob",
+				"text": "Consult an obstetrician when a pregnant or recently pregnant patient has one of these signs."
+			}
+		]
+	},
+	{
+		"id": "va-suicide-card-2024",
+		"authority": "va-dod",
+		"title": "Assessment and Management of Patients at Risk for Suicide: pocket card",
+		"short": "VA/DoD suicide risk pocket card 2024",
+		"url": "https://www.healthquality.va.gov/guidelines/MH/srb/VADoD-CPG-Suicide-Risk-Pocket-Card-2024_Final_508.pdf",
+		"published": "2024-01-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Only the year of publication is known, not the day.",
+		"recommendations": [
+			{
+				"id": "direct",
+				"text": "Direct warning signs: speaks or writes of suicide, prepares, looks for means."
+			},
+			{
+				"id": "indirect",
+				"text": "Indirect signs: more alcohol or drugs, no hope, no purpose, anger, reckless acts, feels trapped, withdraws, restless, mood change, sleep trouble, guilt."
+			},
+			{
+				"id": "risk",
+				"text": "Ask about risk and about what protects the person."
+			},
+			{
+				"id": "means",
+				"text": "Make access to means harder."
+			},
+			{
+				"id": "care",
+				"text": "Keep contact afterwards, for example by caring messages."
+			}
+		]
+	},
+	{
+		"id": "smj-dysmen-2023",
+		"authority": "smj",
+		"title": "Approach to dysmenorrhoea in primary care",
+		"short": "Period pain in primary care, Singapore",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10071860/",
+		"published": "2023-02-28",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"recommendations": [
+			{
+				"id": "pain",
+				"text": "Age at first period, when pain began, timing in the cycle, where it spreads, how often."
+			},
+			{
+				"id": "cyc",
+				"text": "Length, amount, regular or not."
+			},
+			{
+				"id": "tried",
+				"text": "What was tried, painkillers, heat, exercise, other remedies, and how it worked."
+			},
+			{
+				"id": "sex",
+				"text": "Sexual activity, infections, contraception, abuse."
+			},
+			{
+				"id": "red",
+				"text": "Points to another cause: began more than 2 years after the first period or gets worse; bleeding between periods or heavy; pain at mid-cycle or without pattern; deep pain at sex; trouble conceiving; discharge; no help from NSAID or hormones after 3 cycles."
+			},
+			{
+				"id": "fam",
+				"text": "Endometriosis or adenomyosis in the family."
+			},
+			{
+				"id": "other",
+				"text": "Fever, urinary or bowel trouble, weight loss, strain from sport."
+			},
+			{
+				"id": "life",
+				"text": "Effect on school, work, activities; mood and substances."
+			},
+			{
+				"id": "exam",
+				"text": "Never sexually active and typical story: no vaginal examination."
+			}
+		]
+	},
+	{
+		"id": "ist-aub-2020",
+		"authority": "ist-adol",
+		"title": "Approach to Abnormal Uterine Bleeding in Adolescents",
+		"short": "Abnormal bleeding in adolescents, Istanbul",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053441/",
+		"published": "2020-02-06",
+		"license": "cc-by-2.5",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "The source is a review article in a medical journal, not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "cyc",
+				"text": "Age at first period, length and changes of the cycle, amount of blood."
+			},
+			{
+				"id": "priv",
+				"text": "Ask about sexual activity in a suitable setting; think of pregnancy."
+			},
+			{
+				"id": "scr",
+				"text": "Bleeding disorder screen is positive with heavy periods since the first one, plus: bleeding after birth, surgery or dental work; or two of: bruises once or twice a month, nosebleeds once or twice a month, often bleeding gums, bleeding in the family."
+			},
+			{
+				"id": "up",
+				"text": "Up to 36% of adolescents with abnormal bleeding may have a clotting problem."
+			},
+			{
+				"id": "pcos",
+				"text": "Polycystic ovary syndrome is often missed at this age."
+			},
+			{
+				"id": "other",
+				"text": "Bleeding between periods: infection of the cervix or hormonal contraception."
+			},
+			{
+				"id": "ane",
+				"text": "Young people may look well in spite of severe anaemia."
+			},
+			{
+				"id": "haem",
+				"text": "Positive screen: see a haematologist."
+			}
+		]
+	},
+	{
+		"id": "ips-sex-medical-2022",
+		"authority": "ips-india",
+		"title": "Psychosexual Health and Sexual Medicine in Consultation–Liaison Psychiatry",
+		"short": "IPS sexual health in medical illness 2022",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9122165/",
+		"published": "2022-03-23",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"recommendations": [
+			{
+				"id": "med",
+				"text": "Ask about the illness now, movement, pain and continence."
+			},
+			{
+				"id": "pre",
+				"text": "Compare with sexual life before the illness."
+			},
+			{
+				"id": "drug",
+				"text": "Go through all medicines: did a change of medicine change sex?"
+			},
+			{
+				"id": "dys",
+				"text": "Which problem, since when, always or in some situations; treatment so far."
+			},
+			{
+				"id": "body",
+				"text": "Ask about morning erections, lubrication, pain during or after sex, orgasm."
+			},
+			{
+				"id": "fear",
+				"text": "Ask about fear, for example of a heart attack during sex; after a heart attack the risk is low."
+			},
+			{
+				"id": "self",
+				"text": "Ask how the illness changed the picture of oneself and one’s body."
+			},
+			{
+				"id": "pair",
+				"text": "Ask about the couple: quality, talk, support."
+			},
+			{
+				"id": "mood",
+				"text": "Look for depression, anxiety and stress."
+			},
+			{
+				"id": "ill",
+				"text": "Often involved: heart and vessel disease, diabetes, thyroid, stroke, Parkinson’s disease, multiple sclerosis, cancer and its treatment, kidney disease, lasting pain."
+			}
+		]
+	},
+	{
+		"id": "niddk-child-diarrhoea-2017",
+		"authority": "niddk",
+		"title": "Diagnosis of Chronic Diarrhea in Children",
+		"short": "NIDDK chronic diarrhoea in children 2017",
+		"url": "https://www.niddk.nih.gov/health-information/digestive-diseases/chronic-diarrhea-children/diagnosis",
+		"published": "2017-02-01",
+		"license": "us-government-work",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. The page gives the month of the last review, not the day.",
+		"recommendations": [
+			{
+				"id": "how",
+				"text": "How long, how much, how often, colour and firmness, other symptoms."
+			},
+			{
+				"id": "food",
+				"text": "What the child eats and drinks; keep a diary."
+			},
+			{
+				"id": "fam",
+				"text": "Family with Crohn’s disease or ulcerative colitis."
+			},
+			{
+				"id": "exam",
+				"text": "Look for dehydration and poor absorption."
+			},
+			{
+				"id": "test",
+				"text": "Stool and blood tests, breath tests for sugars, leaving out a food as a test, endoscopy."
+			}
+		]
+	},
+	{
+		"id": "esb-rickets-2024",
+		"authority": "esb",
+		"title": "Diagnostic approach to rickets: an Endocrine Society of Bengal (ESB) consensus statement",
+		"short": "ESB rickets diagnosis 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11541088/",
+		"published": "2024-10-31",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"recommendations": [
+			{
+				"id": "hist",
+				"text": "Ask about food, sunlight, the same illness in the family, medicines, poor absorption, the course, and signs outside the bones.",
+				"grade": "EB"
+			},
+			{
+				"id": "sib",
+				"text": "Brothers or sisters are often affected, in rickets from lack of vitamin D and in inherited forms."
+			},
+			{
+				"id": "fam",
+				"text": "No illness in the family does not rule out an inherited form."
+			},
+			{
+				"id": "teeth",
+				"text": "Tooth abscess without decay, poor enamel or early start point to an inherited loss of phosphate."
+			},
+			{
+				"id": "other",
+				"text": "Look at hair, teeth and hearing for clues to the form."
+			},
+			{
+				"id": "tumour",
+				"text": "Severe bone pain, weak muscles or a lump: think of a tumour that loses phosphate."
+			},
+			{
+				"id": "sign",
+				"text": "Infants: soft skull, large fontanelle. Crawlers: thick wrists. Walkers: bow legs or knock knees."
+			},
+			{
+				"id": "xray",
+				"text": "Confirm with X-rays of wrists, knees and ankles."
+			},
+			{
+				"id": "fit",
+				"text": "Early vitamin D-dependent form: floppy, irritable, cramps or seizures at 2 to 24 months."
+			}
+		]
+	},
+	{
+		"id": "ips-crisis-2023",
+		"authority": "ips-india",
+		"title": "Clinical Practice Guidelines for Assessment and Management of Patients Presenting with Psychosocial Crisis",
+		"short": "IPS psychosocial crisis 2023",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10096203/",
+		"published": "2023-01-30",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"recommendations": [
+			{
+				"id": "first",
+				"text": "First judge the danger: has a suicide attempt begun, is there intent, danger to others, need for medical care, drugs and alcohol?"
+			},
+			{
+				"id": "event",
+				"text": "Find the event that set off the crisis."
+			},
+			{
+				"id": "react",
+				"text": "Look at three sides: feelings (anger, fear, sadness), thoughts (threat, loss, wrong done), acts (approaching, avoiding, frozen)."
+			},
+			{
+				"id": "vuln",
+				"text": "Ask what makes the person vulnerable: early life, illness, disability, belonging to a minority."
+			},
+			{
+				"id": "cope",
+				"text": "Ask how the person coped before, and why it does not work now."
+			},
+			{
+				"id": "sup",
+				"text": "Ask who and what can support them; culture and traditions."
+			},
+			{
+				"id": "plan",
+				"text": "Agree on simple steps, and follow up."
+			},
+			{
+				"id": "near",
+				"text": "Help early, close by, brief and simple."
+			}
+		]
+	},
+	{
+		"id": "ips-cancer-psych-2022",
+		"authority": "ips-india",
+		"title": "Management of psychiatric disorders in patients with cancer",
+		"short": "IPS mental health in cancer 2022",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9122176/",
+		"published": "2022-03-23",
+		"license": "cc-by-nc-sa-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"recommendations": [
+			{
+				"id": "freq",
+				"text": "Mental disorders affect 30 to 40% of people with cancer, and are often not found."
+			},
+			{
+				"id": "dur",
+				"text": "Depression: at least 2 weeks of low mood with feelings of being helpless, hopeless or worthless."
+			},
+			{
+				"id": "adj",
+				"text": "Adjustment disorder: begins within about a month of a stressful event or change."
+			},
+			{
+				"id": "demo",
+				"text": "Demoralisation: loss of meaning and purpose, feeling trapped."
+			},
+			{
+				"id": "risk",
+				"text": "Higher risk: pain not controlled, losses, earlier depression, disability, substance use, lung, stomach, throat or brain cancer, family."
+			},
+			{
+				"id": "drug",
+				"text": "Medicines that can cause low mood: steroids, hormone treatment such as tamoxifen and aromatase inhibitors, some chemotherapy, interferon, opioids. Compare the dates."
+			},
+			{
+				"id": "soma",
+				"text": "Tiredness, poor sleep and appetite may come from the cancer; ask more about thoughts and feelings."
+			},
+			{
+				"id": "del",
+				"text": "Sudden, changing confusion with poor attention: delirium."
+			}
+		]
+	},
+	{
+		"id": "va-mdd-2022",
+		"authority": "va-dod",
+		"title": "Management of Major Depressive Disorder: pocket card",
+		"short": "VA/DoD depression 2022",
+		"url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/mdd/VADODMDDCPG_PocketCard_Final_508_updated.pdf",
+		"published": "2022-02-01",
+		"license": "us-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word. Dated by month.",
+		"recommendations": [
+			{
+				"id": "phq",
+				"text": "Consider the PHQ-9."
+			},
+			{
+				"id": "dsm",
+				"text": "Five or more symptoms in the same 2 weeks, with low mood or loss of interest, that cause suffering or trouble in life."
+			},
+			{
+				"id": "med",
+				"text": "Rule out other causes: low thyroid, lack of vitamin B12, syphilis, pain, chronic disease, substances."
+			},
+			{
+				"id": "past",
+				"text": "Ask about earlier treatment and how it worked, illnesses, family, daily functioning."
+			},
+			{
+				"id": "risk",
+				"text": "Ask about thoughts of suicide or of harming others, and earlier attempts."
+			},
+			{
+				"id": "psy",
+				"text": "Note psychosis and other mental illness."
+			}
+		]
+	},
+	{
+		"id": "penn-disclosure-2024",
+		"authority": "penn-memory",
+		"title": "Applying recommendations for diagnostic disclosure of mild cognitive impairment and dementia: Practical guidance for clinicians",
+		"short": "Telling a dementia diagnosis 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11772705/",
+		"published": "2024-12-30",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Practical guidance for clinicians that applies published recommendations; not a formal guideline.",
+		"recommendations": [
+			{
+				"id": "early",
+				"text": "The talk begins when the memory check begins: ask what the person hopes to learn, and include someone close."
+			},
+			{
+				"id": "set",
+				"text": "Private, quiet room; say what the visit is for; ask what else should be discussed."
+			},
+			{
+				"id": "perc",
+				"text": "Ask whether the person still sees the symptoms as before, and what they think is the cause."
+			},
+			{
+				"id": "inv",
+				"text": "Ask whether the person wants to know the cause, and what else: stage, future."
+			},
+			{
+				"id": "calm",
+				"text": "If the talk upsets the person, find out why; with great agitation tell less."
+			},
+			{
+				"id": "know",
+				"text": "Tell the results with empathy; stop for questions."
+			},
+			{
+				"id": "emo",
+				"text": "Give room for the feelings of both; the person is still the same person."
+			},
+			{
+				"id": "sum",
+				"text": "Plan, date of the next visit, and a written summary."
+			}
+		]
+	},
+	{
+		"id": "ohid-homeless-2026",
+		"authority": "ohid",
+		"title": "Homelessness: applying All Our Health",
+		"short": "UK homelessness 2026",
+		"url": "https://www.gov.uk/government/publications/homelessness-applying-all-our-health/homelessness-applying-all-our-health",
+		"published": "2026-11-17",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "ask",
+				"text": "Ask regularly about housing, and whether it is suitable; about benefits and support; write it down."
+			},
+			{
+				"id": "reg",
+				"text": "Registered with a family doctor and dentist?"
+			},
+			{
+				"id": "rough",
+				"text": "Sleeping rough: outreach team, mental health, drug and alcohol services."
+			},
+			{
+				"id": "duty",
+				"text": "England: refer, with consent, when someone is homeless or may be within 56 days."
+			},
+			{
+				"id": "disc",
+				"text": "Nobody is discharged from hospital to the street."
+			},
+			{
+				"id": "safe",
+				"text": "Think of protection; offer an interpreter."
+			}
+		]
+	},
+	{
+		"id": "ohid-dental-2021",
+		"authority": "ohid",
+		"title": "Dental health: migrant health guide",
+		"short": "UK dental health 2021",
+		"url": "https://www.gov.uk/guidance/dental-health-migrant-health-guide",
+		"published": "2021-08-17",
+		"license": "ogl-3.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "visit",
+				"text": "Ask about dentist visits so far: for a check, or for a problem?"
+			},
+			{
+				"id": "sym",
+				"text": "Ask about present trouble in teeth and mouth."
+			},
+			{
+				"id": "clean",
+				"text": "Ask how teeth are cleaned."
+			},
+			{
+				"id": "sugar",
+				"text": "Ask about sugar in food and drink."
+			},
+			{
+				"id": "smoke",
+				"text": "Ask about tobacco."
+			},
+			{
+				"id": "alc",
+				"text": "Ask about alcohol."
+			}
+		]
+	},
+	{
+		"id": "atsdr-lead-2023",
+		"authority": "atsdr",
+		"title": "Lead Toxicity: Clinical Assessment, Exposure History",
+		"short": "ATSDR lead exposure history 2023",
+		"url": "https://archive.cdc.gov/www_atsdr_cdc_gov/csem/leadtoxicity/clinical_assessment.html",
+		"published": "2023-05-24",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "home",
+				"text": "Age of the home (before 1978 in the United States), old or peeling paint, repairs."
+			},
+			{
+				"id": "water",
+				"text": "Pipes and water, also for baby milk; soil; waste sites nearby."
+			},
+			{
+				"id": "work",
+				"text": "Work of all adults; dust brought home on clothes, shoes, hair."
+			},
+			{
+				"id": "hobby",
+				"text": "Hobbies: leaded glass, fishing weights, ammunition."
+			},
+			{
+				"id": "pot",
+				"text": "Glazed or imported pottery, herbal or Ayurvedic remedies, cosmetics, skin creams."
+			},
+			{
+				"id": "kid",
+				"text": "Brothers, sisters or playmates with lead poisoning; sick pets."
+			},
+			{
+				"id": "abroad",
+				"text": "Earlier homes, above all abroad. Refugee children: test on arrival, under 6 years again after 6 months."
+			},
+			{
+				"id": "food",
+				"text": "Is the child’s food good enough?"
+			}
+		]
+	},
+	{
+		"id": "cdc-legionella-2025",
+		"authority": "cdc",
+		"title": "Clinical Guidance for Legionella Infections",
+		"short": "CDC Legionella 2025",
+		"url": "https://www.cdc.gov/legionella/hcp/clinical-guidance/index.html",
+		"published": "2025-06-09",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "days",
+				"text": "Ask about the 14 days before the illness began."
+			},
+			{
+				"id": "trip",
+				"text": "Nights away from home."
+			},
+			{
+				"id": "care",
+				"text": "Stay in a hospital or care home."
+			},
+			{
+				"id": "who",
+				"text": "Test when pneumonia does not improve with antibiotics, is severe or needs intensive care, with weak immunity, or after a stay away or in health care."
+			},
+			{
+				"id": "link",
+				"text": "Link to a known problem with a building or water system."
+			}
+		]
+	},
+	{
+		"id": "cdc-rabies-screen-2026",
+		"authority": "cdc",
+		"title": "Clinical Screening for Rabies PEP",
+		"short": "CDC rabies screening 2026",
+		"url": "https://www.cdc.gov/rabies/hcp/diagnosis/index.html",
+		"published": "2026-09-11",
+		"license": "cdc-public-domain",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "Drafted from a reading of the publisher's page or PDF made with a summarising web reader, not word for word.",
+		"recommendations": [
+			{
+				"id": "bat",
+				"text": "Direct contact with a bat, unless a bite or scratch can be ruled out: assess at once."
+			},
+			{
+				"id": "animal",
+				"text": "High risk in the United States: bat, raccoon, skunk, fox, mongoose. In many other countries: dogs."
+			},
+			{
+				"id": "where",
+				"text": "Which place, and is there rabies?"
+			},
+			{
+				"id": "behav",
+				"text": "Bite without reason, or a sick animal, makes rabies more likely."
+			},
+			{
+				"id": "sev",
+				"text": "Many bites, head or neck, or a young child: assess at once."
+			},
+			{
+				"id": "pep",
+				"text": "Protection after contact: wash the wound, antibodies, four vaccine doses."
+			},
+			{
+				"id": "ask",
+				"text": "The health office helps to judge the risk."
+			}
+		]
+	},
+	{
+		"id": "rhc-runners-2024",
+		"authority": "rhc",
+		"title": "Standardising health history and injury surveillance of participants in endurance events: a modified Delphi consensus statement from the AMSSM runner health consortium",
+		"short": "Runner health questions 2024",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11874359/",
+		"published": "2024-11-01",
+		"license": "cc-by-nc-4.0",
+		"status": "drafted",
+		"checked": "2026-12-29",
+		"note": "A list of questions agreed by experts for research on runners, not a screening guideline.",
+		"recommendations": [
+			{
+				"id": "inj",
+				"text": "Injury: pain from running that changed training for 7 days or 3 sessions in a row."
+			},
+			{
+				"id": "past",
+				"text": "Pain in the last 12 months, where; bone stress injuries ever."
+			},
+			{
+				"id": "load",
+				"text": "Days, distance and longest run in 4 weeks; breaks; strength training; surface."
+			},
+			{
+				"id": "shoe",
+				"text": "New shoes, plate shoes, insoles."
+			},
+			{
+				"id": "cyc",
+				"text": "First period, periods in 12 months, 3 or more missed in a row, less with training; pregnancy, birth in the last year."
+			},
+			{
+				"id": "eat",
+				"text": "Meals skipped, training after more than 8 hours without food, less carbohydrate, weight loss over 5% in 3 months, wish to be thin, eating disorder."
+			},
+			{
+				"id": "rest",
+				"text": "Rested on waking; days affected by poor sleep; illness or mental health problem in 2 weeks."
+			},
+			{
+				"id": "leak",
+				"text": "Urine leakage while running."
+			},
+			{
+				"id": "para",
+				"text": "Para athletes: impairment, equipment, changes to it before the pain."
+			}
+		]
 	}
 ]
