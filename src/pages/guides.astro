@@ -1,0 +1,199 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import raw from '../data/catalogues.json';
+import authorities from '../data/authorities.json';
+import documents from '../data/documents.json';
+import { checkCatalogues } from '../lib/catalogues.mjs';
+
+const publishers = checkCatalogues(raw, authorities, documents);
+const regions = [...new Set(publishers.map((p) => p.region))].sort((a, b) => a.localeCompare(b, 'en'));
+const collections = publishers.flatMap((p) => p.collections);
+const links = collections.reduce((n, c) => n + c.guides.length, 0);
+const formats = { algorithms: 'Algorithms and charts', pathways: 'Care pathways', guidelines: 'Guidelines and manuals' };
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+
+<StarlightPage frontmatter={{ title: 'Guidelines and pathways', tableOfContents: false, prev: false, next: false, pagefind: false }}>
+	<section class="directory not-content" aria-label="External clinical resources">
+		<p>Search by topic, publisher or guide title. Some titles are in the publisher’s language. Check the edition and local scope before use. These links carry no clinical endorsement or permission to adapt the material.</p>
+		<p>Find diagrams by <a href={`${base}medical-index`}>condition, specialty or patient group</a>. See also <a href={`${base}sources`}>Sources</a> and <a href={`${base}coverage`}>search coverage</a>.</p>
+		<form role="search" hidden>
+			<label>Topic or publisher
+				<input type="search" name="q" dir="auto" placeholder="e.g. asthma, EsSalud, stroke" />
+			</label>
+			<label>Country or region
+				<select name="region">
+					<option value="">All regions ({regions.length})</option>
+					{regions.map((r) => <option>{r}</option>)}
+				</select>
+			</label>
+			<label>Collection type
+				<select name="kind">
+					<option value="">All types</option>
+					{Object.entries(formats).map(([id, name]) => <option value={id}>{name}</option>)}
+				</select>
+			</label>
+			<button type="reset">Clear</button>
+		</form>
+		<p class="counts" role="status">{publishers.length} publishers · {collections.length} collections · {links.toLocaleString('en')} individual titles</p>
+		<p class="empty" hidden>No matches. Try a shorter term, a local spelling or a wider region.</p>
+		{publishers.map((p) => (
+			<article data-region={p.region} data-short={p.short}>
+				<header>
+					<h2>{p.name}</h2>
+					<span>{p.region}</span>
+				</header>
+				{p.collections.map((c) => (
+					<div class="collection" data-kind={c.kind}>
+						<a href={c.url} dir="auto">{c.title}</a>
+						<p>{c.scope}</p>
+						<small>{formats[c.kind]} · Source checked <time datetime={p.checked}>{p.checked}</time></small>
+						{c.guides.length > 0 && (
+							<details>
+								<summary>Browse titles (<span>{c.guides.length}</span>)</summary>
+								<ul>{c.guides.map((guide) => (
+									<li dir="auto">
+										<a href={guide.url}>{guide.title}</a>
+										{guide.variants?.map((v) => (
+											<small class="variant">
+												{v.kind === 'setting' ? 'Specific setting' : v.kind === 'translation' ? 'Translation' : 'Same guide'} · <a href={v.url} dir="auto">{v.title}</a>
+											</small>
+										))}
+									</li>
+								))}</ul>
+							</details>
+						)}
+					</div>
+				))}
+			</article>
+		))}
+	</section>
+</StarlightPage>
+
+<script>
+	const root = document.querySelector<HTMLElement>('.directory')!;
+	const form = root.querySelector('form')!;
+	const query = form.querySelector('input')!;
+	const region = form.querySelector<HTMLSelectElement>('[name=region]')!;
+	const kind = form.querySelector<HTMLSelectElement>('[name=kind]')!;
+	const status = root.querySelector<HTMLElement>('.counts')!;
+	const empty = root.querySelector<HTMLElement>('.empty')!;
+	const fold = (s: string) => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+	const rows = [...root.querySelectorAll('article')].map((row) => {
+		const name = row.querySelector('h2')!.textContent;
+		const groups = [...row.querySelectorAll<HTMLElement>('.collection')].map((group) => {
+			const title = group.querySelector('a')!;
+			const publisher = fold([name, row.dataset.short, row.dataset.region, title.hostname].join(' '));
+			const description = fold([title.textContent, group.querySelector('p')!.textContent].join(' '));
+			const items = [...group.querySelectorAll('li')].map((li) => ({ li, key: fold(li.textContent ?? '') }));
+			return { group, publisher, description, items, details: group.querySelector('details'), count: group.querySelector('summary span') };
+		});
+		return { row, groups };
+	});
+
+	const label = (n: number, word: string) => n.toLocaleString('en') + ' ' + word + (n === 1 ? '' : 's');
+	function filter() {
+		const words = fold(query.value).split(' ').filter(Boolean);
+		let publishers = 0, collections = 0, links = 0;
+		for (const { row, groups } of rows) {
+			const inRegion = !region.value || region.value === row.dataset.region;
+			let visible = false;
+			for (const { group, publisher, description, items, details, count } of groups) {
+				group.hidden = !inRegion || (!!kind.value && group.dataset.kind !== kind.value);
+				if (group.hidden) continue;
+				// Terms may be split between a publisher and a single title, never across unrelated titles.
+				const topic = words.filter((term) => !publisher.includes(term));
+				// Prefer specific titles even when the collection description also mentions the term.
+				const remaining = topic.filter((term) => !description.includes(term) || items.some(({ key }) => key.includes(term)));
+				let hits = 0;
+				for (const { li, key } of items) {
+					li.hidden = !remaining.every((term) => key.includes(term));
+					if (!li.hidden) hits++;
+				}
+				group.hidden = !!remaining.length && !hits;
+				if (group.hidden) continue;
+				if (details && count) {
+					count.textContent = String(hits);
+					details.open = !!remaining.length;
+				}
+				visible = true;
+				collections++;
+				links += hits;
+			}
+			row.hidden = !visible;
+			if (visible) publishers++;
+		}
+		status.textContent = [label(publishers, 'publisher'), label(collections, 'collection'), label(links, 'individual title')].join(' · ');
+		empty.hidden = publishers > 0;
+		const url = new URL(location.href);
+		for (const input of [query, region, kind]) {
+			if (input.value) url.searchParams.set(input.name, input.value);
+			else url.searchParams.delete(input.name);
+		}
+		history.replaceState(history.state, '', url);
+	}
+	const params = new URLSearchParams(location.search);
+	query.value = params.get('q') ?? '';
+	for (const select of [region, kind]) {
+		select.value = params.get(select.name) ?? '';
+		if (select.selectedIndex < 0) select.selectedIndex = 0;
+	}
+	form.addEventListener('input', filter);
+	form.addEventListener('submit', (event) => event.preventDefault());
+	form.addEventListener('reset', () => requestAnimationFrame(() => { filter(); query.focus(); }));
+	filter();
+	form.hidden = false;
+</script>
+
+<style>
+	.directory {
+		--ink: #00675f;
+		--rule: var(--sl-color-gray-5);
+		font-size: var(--sl-text-base);
+		overflow-wrap: anywhere;
+	}
+	:global([data-theme="dark"]) .directory { --ink: #83ded1; }
+	.directory [hidden] { display: none; }
+	p { margin: 0 0 0.45rem; line-height: 1.45; }
+	form {
+		display: grid;
+		grid-template-columns: 1.45fr 1fr 1fr auto;
+		gap: 0.75rem;
+		align-items: end;
+		margin-block: 1.25rem 0.75rem;
+	}
+	label { min-width: 0; font-weight: 600; font-size: var(--sl-text-sm); }
+	input, select, button {
+		font: 400 1rem var(--sl-font);
+		color: var(--sl-color-white);
+		background: var(--sl-color-bg);
+		width: 100%;
+		height: 2.65rem;
+		margin-top: 0.2rem;
+		padding: 0 0.5rem;
+		border: 1px solid var(--sl-color-gray-3);
+		border-radius: 0.25rem;
+	}
+	input { border-color: var(--ink); }
+	button, summary { color: var(--ink); font-weight: 600; cursor: pointer; }
+	:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+	.counts { font-weight: 600; border-bottom: 2px solid var(--ink); padding-block: 0.25rem 0.6rem; margin: 0; }
+	.empty { padding-top: 1rem; }
+	article { display: grid; grid-template-columns: 32% minmax(0, 1fr); gap: 0.8rem 1.5rem; padding: 1.15rem 0; border-bottom: 1px solid var(--rule); }
+	h2 { font-size: 1.06rem; line-height: 1.25; margin: 0; color: var(--sl-color-white); }
+	header span, small { font-size: var(--sl-text-sm); color: var(--sl-color-gray-2); }
+	.collection { grid-column: 2; }
+	.collection > a { font-size: 1.06rem; font-weight: 600; line-height: 1.25; }
+	.collection p { margin-block: 0.25rem; }
+	summary { padding-block: 0.35rem; }
+	ul { list-style: none; padding: 0; margin: 0; }
+	li { padding-block: 0.35rem; line-height: 1.3; border-top: 1px solid var(--rule); }
+	.variant { display: block; margin-block-start: 0.2rem; }
+	@media (max-width: 48rem) {
+		form { grid-template-columns: minmax(0, 1fr) auto; gap: 0.45rem; }
+		label:nth-child(2), label:nth-child(3) { grid-column: 1 / -1; }
+		button { grid-area: 1 / 2; }
+		article { grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
+		.collection { grid-column: 1; }
+	}
+</style>

@@ -7,7 +7,7 @@ const STATUS = { found: 'Found, licence not checked', allowed: 'Licence allows d
 ---
 
 <StarlightPage frontmatter={{ title: 'Sources', prev: false, next: false }} headings={headings}>
-	<p>See also <a href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/coverage/`}>which sources have been checked</a>, by country and field.</p>
+	<p>Search <a href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/guides/`}>external guidelines and pathways</a> or see <a href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/coverage/`}>which sources have been checked</a>.</p>
 	<h2 id="authorities">Authorities</h2>
 	<table>
 		<thead><tr><th>Authority</th><th>Region</th><th>Licence</th><th>Use here</th><th>Checked</th></tr></thead>
@@ -29,7 +29,11 @@ const STATUS = { found: 'Found, licence not checked', allowed: 'Licence allows d
 		<tbody>
 			{[...documents].map(([, d]) => (
 				<tr>
-					<td><a href={d.url}>{d.title}</a> ({authorities.get(d.authority)!.short}){d.note && <><br /><small>{d.note}</small></>}</td>
+					<td>
+						<a href={d.url}>{d.title}</a> ({authorities.get(d.authority)!.short})
+						{d.variants?.map((v) => <><br /><small>{v.kind === 'translation' ? 'Translation' : 'Also available'} · <a href={v.url} dir="auto">{v.title}</a></small></>)}
+						{d.note && <><br /><small>{d.note}</small></>}
+					</td>
 					<td class="date">{d.published ? day(d.published) : 'no date'}</td>
 					<td><a href={license(d.license.id, d.short).href}>{license(d.license.id, d.short).name}</a></td>
 					<td>{STATUS[d.status]}</td>

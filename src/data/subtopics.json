@@ -1,0 +1,2117 @@
+{
+	"Pregnancy and newborn": {
+		"Fertility and preparing for pregnancy": [
+			"endometriosis-infertility",
+			"infertility-assessment",
+			"unexplained-infertility",
+			"folic-acid",
+			"valproate-and-pregnancy"
+		],
+		"Antenatal visits and screening": [
+			"pregnancy-visits",
+			"prenatal-screening",
+			"asymptomatic-bacteriuria-screening",
+			"hepatitis-b-pregnancy-screening",
+			"gestational-diabetes-screening",
+			"hypertension-pregnancy-screening",
+			"rhd-incompatibility-screening",
+			"syphilis-pregnancy-screening",
+			"argentina-gestational-glucose-thresholds",
+			"bacterial-vaginosis-preterm-screening",
+			"chlamydia-gonorrhoea-pregnancy-canada",
+			"hiv-antenatal-retesting",
+			"pregnancy-anaemia-test"
+		],
+		"Fetal cardiac screening": [
+			"fetal-heart-orientation",
+			"fetal-heart-four-chambers",
+			"fetal-septum-artifact",
+			"fetal-heart-outflows",
+			"fetal-heart-three-vessels",
+			"fetal-heart-colour",
+			"fetal-heart-rhythm",
+			"fetal-echo-findings",
+			"fetal-echo-history"
+		],
+		"Fetal magnetic resonance imaging": [
+			"fetal-mri-referral",
+			"fetal-mri-timing",
+			"fetal-mri-preparation",
+			"fetal-mri-sequences",
+			"fetal-mri-body-planes",
+			"fetal-mri-report"
+		],
+		"Third-trimester ultrasound": [
+			"third-trimester-scan-timing",
+			"third-trimester-small-fetus",
+			"third-trimester-renal-pelvis",
+			"third-trimester-brain",
+			"amniotic-fluid-measurement",
+			"polyhydramnios-cause"
+		],
+		"Placental location and fetal vessels": [
+			"placenta-previa-scan",
+			"placenta-accreta-imaging",
+			"vasa-previa-scan"
+		],
+		"Vaccination in pregnancy and after birth": [
+			"pertussis-vaccine-pregnancy",
+			"rsv-pregnancy",
+			"vaccine-after-rhig",
+			"yellow-fever-pregnancy"
+		],
+		"Nutrition in pregnancy": [
+			"iron-deficiency-pregnancy",
+			"pregnancy-after-weight-loss-surgery",
+			"pregnancy-weight-gain",
+			"pregnancy-caffeine",
+			"pregnancy-energy-protein",
+			"pregnancy-vitamin-a",
+			"maternal-vitamin-a-indications",
+			"pregnancy-calcium",
+			"pregnancy-preventive-iron",
+			"pregnancy-supplement-selection",
+			"us-pregnancy-iron-screening",
+			"pregnancy-anaemia-referral"
+		],
+		"Common symptoms and medical care in pregnancy": [
+			"diabetes-before-and-in-pregnancy",
+			"mood-anxiety-pregnancy",
+			"severe-vomiting-pregnancy",
+			"pregnancy-heartburn-constipation",
+			"pregnancy-back-pelvic-pain",
+			"ost-pregnancy"
+		],
+		"Lupus and kidney disease in pregnancy": [
+			"lupus-conception",
+			"lupus-pregnancy-surveillance",
+			"glomerular-pregnancy-plan",
+			"glomerular-after-birth"
+		],
+		"Pregnancy complications and infections": [
+			"pregnancy-deworming",
+			"cmv-in-pregnancy",
+			"eclampsia",
+			"preeclampsia-aspirin",
+			"rash-contact-in-pregnancy",
+			"rash-in-pregnancy",
+			"severe-hypertension-pregnancy",
+			"toxoplasmosis-in-pregnancy",
+			"twin-pregnancy",
+			"genital-herpes-prevention-pregnancy",
+			"malaria-prevention-pregnancy",
+			"syphilis-pregnancy-follow-up",
+			"maternal-sepsis-screen",
+			"antepartum-bleeding-transfer",
+			"gestational-hypertension-monitoring",
+			"pregnancy-urinary-infection-referral",
+			"preterm-membrane-rupture"
+		],
+		"Ectopic pregnancy, miscarriage and abortion": [
+			"abortion-care",
+			"miscarriage",
+			"ectopic-pregnancy",
+			"early-bleeding-primary-referral",
+			"abortion-review-referral"
+		],
+		"Labour, birth and bleeding": [
+			"early-labour",
+			"preterm-birth-prevention",
+			"starting-labour",
+			"postpartum-haemorrhage-caesarean",
+			"postpartum-haemorrhage",
+			"cord-clamping-timing",
+			"postpartum-shock-index",
+			"preterm-magnesium-neuroprotection",
+			"term-membrane-rupture",
+			"labour-analgesia-stages",
+			"birth-after-caesarean",
+			"induction-after-caesarean"
+		],
+		"Postpartum care and breastfeeding": [
+			"breast-engorgement-mastitis",
+			"postpartum-perineal-uterine-pain",
+			"fever-after-birth",
+			"home-after-caesarean",
+			"breastfeeding-support",
+			"granulomatous-mastitis",
+			"baby-friendly-maternity-care",
+			"breastfed-infant-vitamin-d",
+			"ebola-breastfeeding",
+			"first-breastfeed",
+			"newborn-alternative-feeding",
+			"newborn-vitamin-a",
+			"postpartum-preventive-iron",
+			"zika-infant-feeding",
+			"postpartum-hypertension-kidney-review",
+			"postnatal-rhesus-review"
+		],
+		"Newborn infections and urgent care": [
+			"chickenpox-contact-newborn",
+			"congenital-syphilis-follow-up",
+			"neonatal-early-sepsis",
+			"newborn-eye-prophylaxis",
+			"newborn-gonorrhoea-exposure",
+			"necrotising-enterocolitis",
+			"bcg-newborn-eligibility",
+			"newborn-eye-discharge",
+			"ost-newborn-observation",
+			"young-infant-infection-referral",
+			"newborn-ductus-review",
+			"newborn-ductus-medicine-review",
+			"newborn-post-asphyxia-review",
+			"neonatal-sepsis-lumbar-review",
+			"newborn-transition-check",
+			"newborn-distress-workup",
+			"neonatal-ventilation-review",
+			"neonatal-apnoea-assessment",
+			"newborn-central-cyanosis",
+			"newborn-vitamin-k-bleeding",
+			"neonatal-pain-interpretation",
+			"newborn-examination-referral",
+			"newborn-hbv-serology"
+		],
+		"Newborn jaundice": [
+			"neonatal-jaundice-assessment",
+			"neonatal-phototherapy-review",
+			"neonatal-haemolysis-escalation",
+			"neonatal-cholestasis",
+			"neonatal-prolonged-jaundice"
+		],
+		"Newborn glucose and calcium": [
+			"neonatal-glucose-monitoring",
+			"neonatal-dextrose-review",
+			"neonatal-calcium-onset"
+		],
+		"Preterm and low-birth-weight babies": [
+			"apnoea-of-prematurity",
+			"kangaroo-care",
+			"newborn-breathing-distress",
+			"preterm-extubation",
+			"preterm-family-support",
+			"preterm-feed-advancement",
+			"preterm-first-feed",
+			"preterm-micronutrients",
+			"preterm-milk-choice",
+			"preterm-skin-oils",
+			"preterm-hepatitis-b-birth",
+			"preterm-retinal-screening-access",
+			"vaccination-preterm-monitoring",
+			"preterm-gut-perfusion",
+			"preterm-thermal-support",
+			"preterm-feeding-intolerance"
+		],
+		"Preterm discharge and follow-up": [
+			"late-preterm-discharge-screening",
+			"preterm-cerebral-palsy-detection",
+			"preterm-complementary-feeding",
+			"preterm-cranial-ultrasound",
+			"preterm-discharge-caffeine",
+			"preterm-discharge-tube-feeding",
+			"preterm-discharge-weight-temperature",
+			"preterm-growth-follow-up",
+			"preterm-hearing-discharge",
+			"preterm-home-readiness",
+			"preterm-iron-timing",
+			"preterm-retinopathy-treatment",
+			"retinopathy-after-treatment"
+		],
+		"HIV in pregnancy and at birth": [
+			"hiv-pregnancy-rna",
+			"hiv-pregnancy-cd4",
+			"hiv-labour-test",
+			"hiv-intrapartum-zidovudine",
+			"hiv-birth-planning",
+			"hiv-labour-procedures",
+			"hiv-uterotonic-interactions"
+		],
+		"Infant HIV exposure and testing": [
+			"hiv-breastfed-testing",
+			"hiv-infant-positive-test",
+			"hiv-breastfeeding-viraemia"
+		]
+	},
+	"Children and adolescents": {
+		"Infant feeding and growth": [
+			"complementary-food-drinks",
+			"complementary-food-variety",
+			"infant-growth-follow-up",
+			"breastfeeding-duration",
+			"first-fish-eggs-grains-legumes",
+			"infant-growth-admission",
+			"infant-growth-transfer",
+			"infant-wasting-hospital-feeds",
+			"infant-yoghurt-cheese-desserts"
+		],
+		"Obesity in children and adolescents": [
+			"high-bmi-children",
+			"adolescent-bariatric-assessment",
+			"adolescent-obesity-care",
+			"adolescent-obesity-medicines"
+		],
+		"Wasting and nutritional recovery": [
+			"moderate-wasting-food",
+			"severe-wasting-recovery",
+			"wasting-classification",
+			"moderate-wasting-supplement",
+			"wasting-aftercare",
+			"wasting-community-assessment",
+			"wasting-outpatient-antibiotics",
+			"wasting-outpatient-food",
+			"wasting-transition-feeds",
+			"wasting-vitamin-a"
+		],
+		"Acute complications of wasting": [
+			"severe-wasting-transfer",
+			"severe-wasting-triage",
+			"wasting-glucose-temperature",
+			"wasting-rehydration",
+			"wasting-shock-monitoring"
+		],
+		"Nutrient deficiencies and food insecurity": [
+			"child-iron-prevention",
+			"child-micronutrient-powders",
+			"child-vitamin-a-prevention",
+			"wasting-food-insecurity"
+		],
+		"Development and mental health": [
+			"autism-support-anxiety",
+			"depression-children-adolescents",
+			"developmental-speech-and-learning",
+			"down-syndrome-regression",
+			"fetal-alcohol-disorders",
+			"motor-skills-developmental-disorders",
+			"ptsd-children-therapy",
+			"tobacco-children",
+			"adhd-methylphenidate-review",
+			"autism-questionnaire-follow-up",
+			"child-wellbeing-prevention",
+			"speech-language-screening",
+			"tuberous-sclerosis-neuropsychiatric-screening"
+		],
+		"Emergency assessment and injury": [
+			"adrenal-crisis-children",
+			"burns-children",
+			"cardiac-arrest-children",
+			"choking-children",
+			"concussion-children",
+			"fainting-children",
+			"febrile-seizure",
+			"shock-children",
+			"triage-children"
+		],
+		"Lungs and airways": [
+			"asthma-attack-children",
+			"asthma-children",
+			"bronchiectasis-children",
+			"bronchiolitis",
+			"croup",
+			"cystic-fibrosis-newborn-screening",
+			"epiglottitis-children",
+			"pneumonia-children",
+			"rsv-babies",
+			"child-pneumonia-place-of-care",
+			"child-asthma-pulmonary-score",
+			"child-covid-rehabilitation"
+		],
+		"Fever and infections": [
+			"bone-infection-children",
+			"fever-children",
+			"kawasaki-disease",
+			"otitis-media-children",
+			"scarlet-fever",
+			"acute-mastoiditis-children"
+		],
+		"Diabetes and hormones": [
+			"early-puberty",
+			"monogenic-diabetes",
+			"type-2-diabetes-young-people",
+			"diabetes-screening-children",
+			"precocious-puberty-treatment-safety"
+		],
+		"Type 1 diabetes and acute illness": [
+			"child-diabetes-presentation",
+			"child-diabetes-review",
+			"child-diabetes-kidney-follow-up",
+			"child-sick-day-ketones",
+			"child-sick-day-escalation",
+			"child-dka-triage",
+			"child-dka-brain",
+			"child-diabetes-transition",
+			"type-1-diabetes-early",
+			"exercise-type-1-diabetes",
+			"hypoglycaemia-children"
+		],
+		"Fluid and electrolyte disorders": [
+			"child-diabetes-insipidus",
+			"child-desmopressin-safety",
+			"child-hypocalcaemia",
+			"child-low-potassium",
+			"dehydration-oral-transition"
+		],
+		"Digestive problems": [
+			"belly-pain-children",
+			"constipation-children",
+			"diarrhoea-children",
+			"reflux-children",
+			"gastroenteritis-feeding",
+			"gastroschisis-start-feeding",
+			"paediatric-ibd-endoscopy"
+		],
+		"Kidneys, urinary and genital health": [
+			"bedwetting",
+			"undescended-testicle",
+			"urine-infection-children",
+			"daytime-bladder-symptoms-children",
+			"child-urine-sampling",
+			"child-urine-culture",
+			"child-uti-recurrence",
+			"child-ckd-growth-candidacy",
+			"child-transplant-growth",
+			"child-ckd-growth-interval",
+			"child-renal-bone-assessment",
+			"neonatal-bilateral-renal-dilation",
+			"renal-dilation-month-review",
+			"spina-bifida-bladder-assessment"
+		],
+		"Nephritis and nephrotic syndrome": [
+			"child-post-strep-nephritis",
+			"child-nephritis-escalation",
+			"child-nephritis-fluid-review",
+			"nephrotic-syndrome-children",
+			"child-nephrotic-pattern",
+			"child-nephrotic-volume",
+			"iga-vasculitis-children"
+		],
+		"Bone and joint development": [
+			"achondroplasia",
+			"hip-dysplasia-babies",
+			"rickets",
+			"x-linked-hypophosphataemia",
+			"adolescent-scoliosis-screening",
+			"juvenile-arthritis-referral"
+		],
+		"Screening and prevention": [
+			"dental-caries-prevention",
+			"lead-children",
+			"vision-children-screening",
+			"blood-pressure-screening-children",
+			"child-maltreatment-prevention",
+			"food-marketing-children",
+			"iron-deficiency-screening-infants",
+			"lipid-screening-children"
+		],
+		"Infant and childhood vaccination": [
+			"hib-age-catch-up",
+			"meningococcal-under-two",
+			"pneumococcal-high-risk-child",
+			"rotavirus-age-limits",
+			"rsv-infant-protection"
+		],
+		"Anaemia and bleeding disorders": [
+			"child-iron-deficiency",
+			"child-iron-response",
+			"child-aplastic-anaemia",
+			"child-macrocytosis",
+			"child-haemophilia-tests",
+			"child-haemophilia-support",
+			"child-von-willebrand"
+		],
+		"Candida auris in school and care settings": [
+			"auris-school-attendance",
+			"auris-school-privacy",
+			"auris-family-stays",
+			"auris-caregiver-visits",
+			"auris-infant-contact"
+		],
+		"HIV treatment in children": [
+			"hiv-child-treatment-checks",
+			"hiv-child-stable-cd4",
+			"hiv-child-unsuppressed",
+			"hiv-child-tenofovir-kidney",
+			"hiv-child-zidovudine-anaemia"
+		],
+		"Preventing infections in children with HIV": [
+			"hiv-infant-pcp",
+			"hiv-child-pcp-start",
+			"hiv-child-pcp-stop",
+			"hiv-child-cmv-eyes",
+			"hiv-child-varicella-exposure"
+		],
+		"Paediatric palliative care": [
+			"paediatric-palliative-pain-scale",
+			"paediatric-terminal-care-setting"
+		],
+		"Vascular tumours": [
+			"khe-coagulation-imaging",
+			"khe-without-coagulopathy",
+			"khe-relapse"
+		]
+	},
+	"Sexual health": {
+		"Sexual assault and safeguarding": [
+			"care-after-sexual-assault",
+			"child-sti-safeguarding",
+			"sti-follow-up-after-assault"
+		],
+		"STI screening and counselling": [
+			"chlamydia-gonorrhoea-screening",
+			"sti-counselling",
+			"syphilis-screening",
+			"chlamydia-gonorrhoea-interval-canada",
+			"genital-herpes-serology-screening",
+			"sti-screening-correctional-intake",
+			"sti-screening-female-partners",
+			"sti-screening-sites-men",
+			"sti-screening-transgender",
+			"sti-testing-consent"
+		],
+		"STI prevention and partner care": [
+			"doxy-pep",
+			"hiv-pep-southern-africa",
+			"hiv-prep-choices",
+			"condoms-for-sti-prevention",
+			"expedited-partner-therapy",
+			"hpv-partner-counselling",
+			"sti-partner-notification"
+		],
+		"Genital infections and pelvic pain": [
+			"bacterial-vaginosis",
+			"cervicitis",
+			"chlamydia-treatment",
+			"epididymitis-assessment",
+			"gonorrhoea-treatment",
+			"mycoplasma-genitalium-testing",
+			"pelvic-inflammatory-disease",
+			"sti-symptoms-persist",
+			"sti-syndromes",
+			"trichomoniasis-treatment",
+			"urethritis",
+			"vaginal-candidiasis",
+			"cervicitis-urethritis-pending-results",
+			"child-gonorrhoea-assessment",
+			"vaginal-discharge-assessment",
+			"endometriosis-negative-imaging"
+		],
+		"Test of cure and reassessment": [
+			"cervicitis-urethritis-reassessment",
+			"chlamydia-test-of-cure-canada",
+			"gonorrhoea-test-of-cure-canada",
+			"mycoplasma-genitalium-follow-up"
+		],
+		"Genital ulcers, warts and rectal symptoms": [
+			"acute-proctitis-assessment",
+			"anogenital-warts-assessment",
+			"chancroid-probable-diagnosis",
+			"donovanosis-follow-up",
+			"genital-herpes-treatment",
+			"genital-ulcer-persists",
+			"lymphogranuloma-venereum",
+			"pubic-lice-follow-up",
+			"external-anogenital-warts-treatment",
+			"genital-herpes-lesion-testing",
+			"initial-genital-ulcer-assessment",
+			"lgv-genotyping"
+		],
+		"Syphilis testing and treatment": [
+			"syphilis-tests",
+			"syphilis-treatment",
+			"early-syphilis-titre-response-canada",
+			"ocular-otic-syphilis",
+			"syphilis-hiv-follow-up",
+			"syphilis-indeterminate-screen",
+			"syphilis-partner-care",
+			"tertiary-syphilis-assessment"
+		],
+		"Contraception and complications": [
+			"bleeding-on-contraception",
+			"emergency-contraception",
+			"iud-pelvic-infection",
+			"iud-pregnancy",
+			"late-contraceptive-injection",
+			"missed-combined-pill",
+			"missed-progestin-only-pill",
+			"starting-combined-contraception"
+		],
+		"Menstrual health, menopause and sexual function": [
+			"bleeding-on-hrt",
+			"endometriosis",
+			"no-periods",
+			"period-pain",
+			"premature-ejaculation",
+			"va-genitourinary-menopause",
+			"va-hot-flushes-hormones",
+			"va-hot-flushes-nonhormonal",
+			"va-menopause-breast-cancer",
+			"va-menopause-mood",
+			"va-menopause-prevention"
+		],
+		"Contraception and reproductive history": [
+			"mec-abortion",
+			"mec-age",
+			"mec-breastfeeding",
+			"mec-history",
+			"mec-postpartum-iud",
+			"mec-postpartum"
+		],
+		"Contraception and chronic illness": [
+			"mec-anemia",
+			"mec-arthritis",
+			"mec-diabetes",
+			"mec-gallbladder",
+			"mec-headaches",
+			"mec-intestinal",
+			"mec-kidneys",
+			"mec-liver-tumors",
+			"mec-liver",
+			"mec-lupus",
+			"mec-neurology",
+			"mec-obesity",
+			"mec-transplant"
+		],
+		"Contraception and medicines": [
+			"mec-antidepressants",
+			"mec-antimicrobials",
+			"mec-antiseizure",
+			"mec-protease",
+			"mec-reverse-transcriptase"
+		],
+		"Contraception and pelvic and breast conditions": [
+			"mec-bleeding",
+			"mec-breast",
+			"mec-cervix",
+			"mec-endometrium",
+			"mec-pelvic-pain",
+			"mec-trophoblastic",
+			"mec-uterine-cavity"
+		],
+		"Contraception and vascular risk": [
+			"mec-cardiomyopathy",
+			"mec-hypertension",
+			"mec-ischemia",
+			"mec-smoking",
+			"mec-surgery",
+			"mec-thrombosis",
+			"mec-valves",
+			"mec-venous-risk"
+		],
+		"Contraception and infections": [
+			"mec-cervicitis",
+			"mec-hiv",
+			"mec-pid",
+			"mec-tuberculosis"
+		]
+	},
+	"Infections": {
+		"Antibiotic use and infection control": [
+			"antibiotics-drip-to-tablets",
+			"antibiotics-in-hospital",
+			"carbapenem-resistant-bacteria",
+			"central-line-infection",
+			"drip-infection",
+			"hand-hygiene",
+			"isolation-precautions",
+			"mrsa-serious-infection",
+			"vancomycin-dose",
+			"community-hand-hygiene"
+		],
+		"HIV testing, prevention and treatment": [
+			"hiv-infection-prevention",
+			"hiv-older-people",
+			"hiv-pep",
+			"hiv-prep",
+			"hiv-screening",
+			"hiv-starting-treatment",
+			"hiv-viral-load",
+			"worse-after-starting-hiv-treatment",
+			"hiv-child-nutrition",
+			"hiv-infant-feeding",
+			"hiv-severe-wasting",
+			"hiv-viral-suppression-sexual-transmission",
+			"suspected-acute-hiv"
+		],
+		"Advanced HIV and opportunistic infections": [
+			"advanced-hiv-quick-tests",
+			"advanced-hiv",
+			"cryptococcal-meningitis-hiv",
+			"cryptococcal-screening-hiv",
+			"histoplasmosis-hiv",
+			"toxoplasmosis-hiv",
+			"tropical-infections-hiv",
+			"hiv-pcp-prevention",
+			"hiv-pcp-primary-review",
+			"hiv-pcp-high-cd4",
+			"hiv-toxoplasma-prevention",
+			"hiv-mac-prevention",
+			"hiv-mac-maintenance",
+			"hiv-cmv-eye-referral",
+			"hiv-cmv-retinitis-follow-up",
+			"hiv-cmv-retinitis-maintenance",
+			"hiv-oesophageal-candida"
+		],
+		"Viral hepatitis": [
+			"hepatitis-b-screening",
+			"hepatitis-b-treatment-korea",
+			"hepatitis-b-treatment",
+			"hepatitis-c-screening",
+			"hepatitis-c-treatment",
+			"hepatitis-b-sexual-exposure",
+			"hepatitis-c-partner-care"
+		],
+		"TB testing and prevention": [
+			"latent-tuberculosis-screening",
+			"latent-tuberculosis-treatment",
+			"tuberculosis-before-biologics",
+			"tuberculosis-preventive-treatment",
+			"extrapulmonary-tb-testing",
+			"pulmonary-tb-initial-test",
+			"tb-screening-undernutrition",
+			"tuberculosis-concurrent-testing",
+			"tuberculosis-infection-or-disease"
+		],
+		"Tuberculosis treatment and support": [
+			"adult-pulmonary-tb-duration",
+			"child-tb-meningitis-duration",
+			"child-tb-treatment-duration",
+			"multidrug-resistant-tb-care-setting",
+			"tuberculosis-adherence-support",
+			"tuberculosis-palliative-support",
+			"tb-hiv-art-timing"
+		],
+		"Nutrition and tuberculosis": [
+			"tb-household-nutrition",
+			"tb-micronutrient-support",
+			"tb-nutrition-care"
+		],
+		"Meningitis, respiratory and local infections": [
+			"pneumonia-after-drowning",
+			"acute-bronchitis",
+			"acute-cystitis",
+			"acute-lymphadenitis",
+			"acute-sinusitis",
+			"meningitis-after-first-day",
+			"meningitis-first-hour",
+			"pyomyositis",
+			"strep-throat"
+		],
+		"Dengue, malaria and other vector-borne infections": [
+			"dengue-blood-thinners",
+			"dengue-chikungunya-zika",
+			"dengue-groups",
+			"dengue-low-platelets",
+			"dengue",
+			"fever-after-tick-bite",
+			"lyme-disease-rash",
+			"malaria-treatment",
+			"scrub-typhus",
+			"severe-malaria"
+		],
+		"Parasitic diseases": [
+			"chagas-newborn",
+			"intestinal-worms",
+			"loiasis",
+			"schistosomiasis",
+			"strongyloides",
+			"chagas-immunosuppression",
+			"preventive-deworming"
+		],
+		"Leishmaniasis": [
+			"leishmaniasis",
+			"leishmaniasis-cutaneous-risks",
+			"leishmaniasis-local-eligibility",
+			"leishmaniasis-pregnancy",
+			"post-kala-azar-skin-lesions",
+			"visceral-leishmaniasis-immunity",
+			"visceral-leishmaniasis-prophylaxis"
+		],
+		"Leprosy": [
+			"leprosy-contact-prevention",
+			"leprosy-diagnosis",
+			"leprosy-dose-completion",
+			"leprosy-follow-up",
+			"leprosy-household-bcg",
+			"leprosy-maternity",
+			"leprosy-nerve-checks",
+			"leprosy-treatment-warning-signs"
+		],
+		"Skin and neglected tropical diseases": [
+			"deep-skin-infection-patterns",
+			"filarial-lymphoedema-care",
+			"scabies-recognition",
+			"yaws-case-finding"
+		],
+		"Infections from animals, food and the environment": [
+			"brucellosis",
+			"melioidosis-pneumonia",
+			"plague-treatment",
+			"sporotrichosis",
+			"tularaemia",
+			"typhoid",
+			"adult-trichinellosis-care",
+			"ebola-nutrition",
+			"rabies-bat-contact"
+		],
+		"Rashes, immunisation and contact management": [
+			"chickenpox-adults",
+			"chickenpox-contact",
+			"invasive-strep-contact",
+			"meningococcal-contact",
+			"rabies-prophylaxis",
+			"tetanus-wounds"
+		],
+		"Mpox and measles exposure": [
+			"measles-contact",
+			"measles-suspected",
+			"mpox-contact",
+			"mpox-vaccine-completion"
+		],
+		"Vaccination schedules and records": [
+			"live-vaccine-spacing",
+			"missing-vaccine-records",
+			"vaccine-blood-products",
+			"vaccine-delayed-series",
+			"vaccine-dose-record",
+			"vaccine-follow-up-reminders",
+			"vaccine-overseas-records"
+		],
+		"Vaccine safety and administration": [
+			"report-vaccine-event",
+			"vaccination-acute-illness",
+			"vaccine-combinations",
+			"vaccine-counselling",
+			"vaccine-interchangeability",
+			"vaccine-observation",
+			"vaccine-oral-nasal-delivery"
+		],
+		"Routine vaccination by age": [
+			"covid-second-annual-dose",
+			"hpv-vaccine-course",
+			"meningococcal-routine",
+			"seasonal-flu-dose-count"
+		],
+		"Adult vaccination": [
+			"adult-tetanus-diphtheria",
+			"adult-varicella-vaccination",
+			"mmr-adult-protection",
+			"polio-vaccine-adult",
+			"rsv-adult-vaccination",
+			"shingles-vaccine"
+		],
+		"Vaccination in special populations": [
+			"ebola-vaccine-assessment",
+			"hepatitis-a-pre-exposure",
+			"hepatitis-b-vaccine-response",
+			"splenectomy-vaccination",
+			"vaccine-hospital-live",
+			"varicella-health-workers"
+		],
+		"Travel vaccines": [
+			"chikungunya-live-vaccine",
+			"cholera-series",
+			"japanese-encephalitis-booster",
+			"travel-vaccine-visit",
+			"typhoid-series",
+			"yellow-fever-response"
+		],
+		"HIV care during disasters": [
+			"hiv-disaster-oral",
+			"hiv-disaster-injections",
+			"hiv-disaster-infection-medicines"
+		],
+		"HIV monitoring and resistance": [
+			"hiv-rna-after-switch",
+			"hiv-cd4-interval",
+			"hiv-poor-cd4-recovery",
+			"hiv-persistent-viraemia",
+			"hiv-resistance-timing"
+		],
+		"HIV treatment changes and interruptions": [
+			"hiv-enteral-interruption",
+			"hiv-severe-drug-toxicity",
+			"hiv-transplant-medicines"
+		],
+		"HIV and hepatitis B": [
+			"hiv-chronic-hbv-switch",
+			"hiv-hbv-reactivation-watch",
+			"hiv-isolated-core-vaccine"
+		],
+		"Catheter and bloodstream infections": [
+			"central-line-therapy-review"
+		]
+	},
+	"Emergencies and surgery": {
+		"Resuscitation and shock": [
+			"anaphylaxis",
+			"cardiac-arrest-adults",
+			"cardiac-arrest-after-injury",
+			"cardiac-arrest-in-theatre",
+			"confused-drowsy-adult",
+			"sepsis-adults",
+			"shock-medicines"
+		],
+		"Head, neck and spinal injuries": [
+			"brain-aneurysm-bleeding",
+			"brain-injury-temperature",
+			"neck-vessel-injury",
+			"severe-brain-injury",
+			"spinal-cord-injury-first-days",
+			"cervical-collar-pressure-injury",
+			"cervical-imaging-reduced-consciousness",
+			"cervical-injury-exam-reliability",
+			"spinal-injury-thrombosis-prevention",
+			"spine-fracture-imaging-extent",
+			"child-tbi-perfusion"
+		],
+		"Abdominal trauma and bleeding": [
+			"kidney-injury",
+			"liver-injury",
+			"pancreas-duodenum-trauma",
+			"spleen-injury",
+			"trauma-bleeding",
+			"splenic-injury-child-activity"
+		],
+		"Pelvic and limb fractures": [
+			"arm-fracture-splints",
+			"limb-fracture-initial-care",
+			"lower-limb-fracture-splints",
+			"open-fracture-vascular-injury",
+			"pelvic-binder-imaging",
+			"pelvic-binder-pressure-injury",
+			"pelvic-fracture-associated-injuries",
+			"pelvic-fracture-haemorrhage",
+			"pelvic-packing-review"
+		],
+		"Thoracic trauma": [
+			"chest-trauma-hidden-injuries",
+			"rib-fracture-respiratory-care",
+			"thoracic-great-vessel-imaging",
+			"trauma-cardiac-tamponade",
+			"traumatic-haemothorax-surgical-review",
+			"traumatic-pneumothorax-imaging"
+		],
+		"Burns and environmental emergencies": [
+			"drowning-hospital-observation",
+			"burn-first-aid",
+			"burn-wound-infection",
+			"burns-first-day",
+			"diving-accident",
+			"frostbite",
+			"heat-stroke",
+			"mountain-sickness"
+		],
+		"Poisoning and envenomation": [
+			"beta-blocker-poisoning-dialysis",
+			"carbon-monoxide-poisoning",
+			"iron-overdose",
+			"opioid-overdose",
+			"organophosphate-poisoning",
+			"paracetamol-overdose",
+			"petrol-methanol-swallowed",
+			"poisoning-first-steps",
+			"scorpion-sting",
+			"snake-bite",
+			"tricyclic-overdose",
+			"child-opioid-exposure"
+		],
+		"Gastrointestinal bleeding and abdominal surgery": [
+			"bleeding-ulcer",
+			"bowel-cancer-emergency",
+			"emergency-laparotomy",
+			"incisional-hernia",
+			"mesenteric-ischaemia",
+			"perforated-ulcer",
+			"small-bowel-obstruction",
+			"strangulated-hernia",
+			"upper-gi-bleeding",
+			"variceal-bleeding",
+			"open-abdomen-compartment-syndrome",
+			"appendicitis-in-pregnancy"
+		],
+		"Wounds and severe soft tissue infections": [
+			"anorectal-abscess",
+			"contrast-leak",
+			"fournier-gangrene",
+			"necrotising-fasciitis",
+			"surgical-wound-infection",
+			"tetanus-treatment",
+			"negative-pressure-dressing-failure",
+			"negative-pressure-dressing-safety",
+			"negative-pressure-wound-bleeding",
+			"open-fracture-wound-review",
+			"infusion-site-extravasation"
+		],
+		"Anaesthesia and airway management": [
+			"difficult-intubation",
+			"fasting-before-anaesthesia",
+			"local-anaesthetic-poisoning",
+			"low-blood-pressure-anaesthesia",
+			"malignant-hyperthermia",
+			"rapid-sequence-intubation",
+			"child-procedural-sedation-risk",
+			"child-sedation-recovery"
+		],
+		"Before and after surgery": [
+			"antibiotics-before-surgery",
+			"haematoma-after-thyroid-surgery",
+			"pain-after-surgery",
+			"tests-before-surgery",
+			"vomiting-after-surgery",
+			"postoperative-pneumonia-prevention",
+			"preincision-skin",
+			"surgery-mrsa-prophylaxis"
+		],
+		"Pain and nausea after trauma": [
+			"pain-monitoring-after-trauma",
+			"patient-controlled-analgesia-trauma",
+			"nausea-after-trauma"
+		],
+		"Intensive care": [
+			"delirium-qt-monitoring-trauma",
+			"end-of-life-intensive-care",
+			"intensive-care-prevention",
+			"moving-in-intensive-care",
+			"sedation-intensive-care",
+			"tracheotomy-intensive-care",
+			"air-transport-enteral-feeding",
+			"air-transport-ventilation-desaturation",
+			"air-transport-ventilator-dyssynchrony",
+			"endotracheal-cuff-pressure-flight",
+			"spontaneous-breathing-trial-trauma",
+			"tracheostomy-suction-choice",
+			"ventilated-patient-aspiration-prevention",
+			"ventilator-circuit-care",
+			"icu-stress-ulcer-risk",
+			"icu-stress-ulcer-stop",
+			"sepsis-critical-care-transfer",
+			"picu-comfort-review",
+			"picu-thrombosis-duration",
+			"picu-infusion-checks",
+			"surgical-icu-fever-cultures"
+		],
+		"Gynaecological and urological emergencies": [
+			"acute-uterine-bleeding",
+			"testicular-torsion"
+		]
+	},
+	"Mental health and substance use": {
+		"Depression, bipolar disorder and suicide prevention": [
+			"bipolar-depression",
+			"bipolar-mania",
+			"depression-first-treatment",
+			"depression-next-steps",
+			"perinatal-depression-prevention",
+			"suicide-risk",
+			"bipolar-maintenance-monitoring",
+			"depression-switch-or-augment",
+			"mild-depression-psychotherapy"
+		],
+		"Psychosis, agitation and cognitive disorders": [
+			"dementia-carer-support",
+			"agitated-patient",
+			"antipsychotic-side-effects",
+			"catatonia",
+			"delirium-palliative-care",
+			"first-psychosis-remission",
+			"schizophrenia-treatment",
+			"psychosis-bipolar-carers",
+			"va-antipsychotic-effects",
+			"va-psychosis-adjuncts",
+			"va-psychosis-early",
+			"va-psychosis-function"
+		],
+		"Anxiety, trauma and sleep": [
+			"anxiety-panic-treatment",
+			"insomnia",
+			"obsessive-compulsive-disorder",
+			"ptsd",
+			"stopping-benzodiazepines",
+			"anxiety-benzodiazepine-limit",
+			"anxiety-therapy-format"
+		],
+		"Alcohol and drug use": [
+			"alcohol-limits",
+			"alcohol-use-disorder",
+			"alcohol-withdrawal",
+			"cannabis-stimulant-brief-intervention",
+			"harm-reduction",
+			"stimulant-cannabis-use-disorder",
+			"alcohol-after-detox",
+			"digital-substance-support",
+			"voluntary-drug-recovery",
+			"youth-drug-use-prevention"
+		],
+		"Opioid treatment and monitoring": [
+			"opioid-use-disorder",
+			"buprenorphine-hospital-pain",
+			"methadone-hospital-admission",
+			"methadone-qtc",
+			"naltrexone-emergency-pain",
+			"naltrexone-first-dose-safety",
+			"opioid-treatment-benzodiazepines",
+			"opioid-treatment-drug-testing",
+			"opioid-treatment-visit-frequency",
+			"ost-planned-withdrawal",
+			"ost-residential-care"
+		],
+		"Opioid dispensing and safety": [
+			"ost-dispensing-error",
+			"ost-missed-doses",
+			"ost-replacement",
+			"ost-take-home"
+		],
+		"Tobacco and nicotine": [
+			"tobacco-cessation-who",
+			"tobacco-cessation",
+			"va-nicotine-products",
+			"va-tobacco-engagement",
+			"va-tobacco-mental-health",
+			"va-tobacco-retreatment"
+		],
+		"Behaviour and eating disorders": [
+			"adhd",
+			"borderline-personality",
+			"eating-disorder-higher-weight",
+			"eating-disorder-screening"
+		]
+	},
+	"Cancer": {
+		"Bone and soft tissue tumours": [
+			"soft-tissue-lump",
+			"soft-tissue-sarcoma",
+			"rhabdomyosarcoma",
+			"osteosarcoma",
+			"ewing-sarcoma",
+			"chordoma",
+			"kaposi-sarcoma-hiv",
+			"soft-tissue-mass-referral"
+		],
+		"Brain, nerves and eyes": [
+			"brain-tumour",
+			"glioblastoma",
+			"glioma-children",
+			"medulloblastoma",
+			"ependymoma-children",
+			"rhabdoid-brain-tumour",
+			"craniopharyngioma",
+			"neuroblastoma",
+			"retinoblastoma",
+			"eye-melanoma",
+			"brain-cancer-referral",
+			"retinoblastoma-imaging-timing"
+		],
+		"Breast cancer": [
+			"breast-cancer-risk-reduction",
+			"breast-cancer-screening",
+			"breast-cancer-treatment",
+			"breast-cancer-in-pregnancy",
+			"male-breast-cancer",
+			"her2-stain-review",
+			"her2-reflex-testing",
+			"mammogram-probably-benign",
+			"nipple-change-referral",
+			"new-breast-lump-referral"
+		],
+		"Cervical cancer and HPV": [
+			"cervical-cancer-screening",
+			"hpv-positive",
+			"cervical-cancer-treatment",
+			"hpv-genotype-triage",
+			"hpv-screening-programme",
+			"cervical-fertility-surgery"
+		],
+		"Gynaecological cancers": [
+			"ovarian-mass",
+			"ovarian-cancer",
+			"womb-cancer",
+			"uterine-sarcoma",
+			"molar-pregnancy",
+			"vagina-cancer",
+			"vulva-cancer",
+			"ovarian-cancer-screening",
+			"ovarian-suspicion-referral",
+			"endometrial-bleeding-referral",
+			"lower-genital-cancer-referral"
+		],
+		"Stomach, oesophagus and small bowel": [
+			"oesophageal-cancer",
+			"stomach-cancer",
+			"small-bowel-cancer",
+			"gist",
+			"colon-stage-two-risk",
+			"upper-gi-alarm-referral"
+		],
+		"Colorectal and anal cancer": [
+			"colorectal-cancer-screening",
+			"lynch-syndrome",
+			"ibd-bowel-cancer-surveillance",
+			"colon-cancer",
+			"rectal-cancer",
+			"anal-cancer",
+			"early-hcc-ablation",
+			"colorectal-symptoms-fit"
+		],
+		"Liver, biliary and pancreatic cancers": [
+			"liver-cancer",
+			"hepatoblastoma",
+			"bile-duct-cancer",
+			"gallbladder-cancer",
+			"pancreatic-cancer",
+			"pancreatic-cancer-screening",
+			"hepatobiliary-alarm-referral"
+		],
+		"Endocrine and neuroendocrine tumours": [
+			"thyroid-cancer",
+			"anaplastic-thyroid-cancer",
+			"medullary-thyroid-cancer",
+			"parathyroid-cancer",
+			"adrenal-cancer",
+			"pituitary-tumour",
+			"gut-neuroendocrine-tumour",
+			"pancreas-neuroendocrine-tumour",
+			"thyroid-cancer-screening",
+			"thyroid-lump-referral"
+		],
+		"Germ cell tumours": [
+			"germ-cell-tumour-children",
+			"extragonadal-germ-cell-tumour",
+			"brain-germ-cell-tumour",
+			"ovarian-germ-cell-tumour",
+			"adult-all-protocol-assessment",
+			"testicular-change-referral"
+		],
+		"Head and neck": [
+			"mouth-cancer",
+			"throat-cancer",
+			"larynx-cancer",
+			"salivary-gland-cancer",
+			"nasal-sinus-cancer",
+			"nasopharynx-cancer",
+			"esthesioneuroblastoma",
+			"nut-carcinoma",
+			"oral-cancer-screening",
+			"persistent-throat-symptoms"
+		],
+		"Leukaemia and bone marrow disorders": [
+			"acute-lymphoblastic-leukaemia-adults",
+			"acute-lymphoblastic-leukaemia-children",
+			"acute-myeloid-leukaemia",
+			"acute-myeloid-leukaemia-children",
+			"chronic-lymphocytic-leukaemia",
+			"chronic-myeloid-leukaemia",
+			"hairy-cell-leukaemia",
+			"myelodysplastic-syndrome",
+			"mds-mpn-overlap",
+			"thrombocythaemia-myelofibrosis",
+			"blood-film-referral"
+		],
+		"Lung and chest": [
+			"lung-cancer-screening",
+			"lung-cancer-treatment",
+			"small-cell-lung-cancer",
+			"mesothelioma",
+			"thymoma",
+			"pleuropulmonary-blastoma",
+			"lung-cancer-chest-imaging"
+		],
+		"Lymphoma, myeloma and histiocytosis": [
+			"hodgkin-lymphoma",
+			"aggressive-lymphoma",
+			"slow-lymphoma",
+			"lymphoma-children",
+			"lymphoma-hiv",
+			"brain-lymphoma",
+			"skin-lymphoma",
+			"multiple-myeloma",
+			"langerhans-cell-histiocytosis",
+			"myeloma-referral-urgency",
+			"lymphadenopathy-referral"
+		],
+		"Metastatic cancer and emergencies": [
+			"cancer-unknown-origin",
+			"neck-lump-cancer-unknown-source",
+			"spinal-cord-compression",
+			"swollen-face-vena-cava",
+			"malignant-bowel-obstruction",
+			"febrile-neutropenia",
+			"tumour-lysis",
+			"chemotherapy-leak"
+		],
+		"Skin cancer": [
+			"skin-cancer-counselling",
+			"skin-cancer",
+			"basal-cell-carcinoma",
+			"merkel-cell-carcinoma",
+			"melanoma",
+			"skin-cancer-screening",
+			"mole-nail-referral",
+			"keratinocyte-lesion-referral"
+		],
+		"Treatment planning and survivorship": [
+			"fertility-before-cancer-treatment",
+			"cancer-survivor-cognition",
+			"childhood-cancer-survivorship-plan",
+			"dental-planning-before-chemotherapy",
+			"discussing-cancer-diagnosis",
+			"vaccines-blood-cancer"
+		],
+		"Nutrition, nausea and bowel symptoms": [
+			"nausea-chemotherapy",
+			"mouth-sores-cancer-treatment",
+			"nausea-palliative-care",
+			"anticipatory-chemotherapy-nausea",
+			"cancer-diarrhoea-warning-signs",
+			"cancer-faecal-impaction",
+			"cancer-feeding-access",
+			"cancer-nutrition-screening",
+			"cancer-nutrition-support",
+			"malignant-bowel-obstruction-palliation",
+			"oral-lesions-immunotherapy"
+		],
+		"Clots, effusions and lung complications": [
+			"cancer-clots-treatment",
+			"cancer-clots-low-platelets",
+			"checkpoint-inhibitor-pneumonitis",
+			"malignant-pericardial-effusion",
+			"malignant-pleural-effusion-drainage"
+		],
+		"Pain, hospice and end-of-life care": [
+			"cancer-pain",
+			"last-days-of-life",
+			"advanced-cancer-hospice-discussion",
+			"cancer-opioid-rotation",
+			"hospice-levels-of-care",
+			"myoclonus-last-hours-cancer"
+		],
+		"Emotional support and caregiver needs": [
+			"antidepressant-interactions-cancer",
+			"bereavement-support-cancer",
+			"cancer-caregiver-assessment",
+			"cancer-distress-assessment",
+			"post-traumatic-stress-cancer",
+			"spiritual-support-cancer"
+		],
+		"Cancer symptoms and side effects": [
+			"cancer-itch-topical-care",
+			"cancer-sleep-disruption",
+			"cancer-symptom-clusters",
+			"stimulant-monitoring-cancer-fatigue"
+		],
+		"Urinary and male genital cancers": [
+			"kidney-cancer",
+			"wilms-tumour",
+			"ureter-cancer",
+			"early-bladder-cancer",
+			"bladder-cancer",
+			"urethral-cancer",
+			"prostate-cancer",
+			"penis-cancer",
+			"testicular-cancer",
+			"bladder-cancer-screening",
+			"prostate-cancer-screening",
+			"testicular-cancer-screening",
+			"prostate-referral-psa",
+			"urinary-bleeding-referral",
+			"penile-lesion-referral"
+		],
+		"Detecting cancer in primary care": [
+			"non-specific-cancer-referral"
+		]
+	},
+	"Heart and circulation": {
+		"Blood pressure and treatment goals": [
+			"hypertension-screening",
+			"va-bp-measurement",
+			"hypertension-starting-treatment",
+			"va-bp-medication",
+			"va-bp-targets",
+			"hypertension-follow-up",
+			"va-bp-team",
+			"va-bp-weight",
+			"va-bp-renal-procedures",
+			"hypertensive-emergency",
+			"diabetic-hypertension-albuminuria",
+			"renal-denervation-selection",
+			"asymptomatic-severe-bp"
+		],
+		"Lipids and cardiovascular prevention": [
+			"diet-activity-cardiovascular-risk",
+			"familial-hypercholesterolaemia",
+			"statin-primary-prevention",
+			"statin-intolerance",
+			"cholesterol-after-heart-attack",
+			"additional-cardiovascular-risk-tests",
+			"aspirin-first-cardiovascular-event",
+			"diet-activity-without-cardiovascular-risk",
+			"ecg-cardiovascular-screening",
+			"vitamins-cardiovascular-cancer-prevention"
+		],
+		"Angina, heart attack and rehabilitation": [
+			"stable-angina",
+			"heart-attack-st-elevation",
+			"heart-attack-no-st-elevation",
+			"clot-in-heart-chamber",
+			"heart-rehabilitation",
+			"acute-chest-pain-ecg-access",
+			"stemi-ambulance-reperfusion",
+			"stemi-fibrinolysis-eligibility",
+			"stemi-fibrinolysis-response",
+			"angina-drug-intolerance",
+			"stemi-multivessel-pci"
+		],
+		"Arrhythmias and pacing": [
+			"atrial-fibrillation-rate-rhythm",
+			"atrial-fibrillation-stroke-prevention",
+			"fast-heartbeat-narrow",
+			"fast-heartbeat-wide",
+			"slow-heartbeat",
+			"transcutaneous-pacing-capture",
+			"temporary-transvenous-pacing-checks",
+			"temporary-transvenous-pacing-failure",
+			"atrial-fibrillation-screening",
+			"warfarin-control-review"
+		],
+		"Heart failure and myocarditis": [
+			"heart-failure-diagnosis",
+			"heart-failure-preserved",
+			"heart-failure-reduced",
+			"pulmonary-oedema",
+			"fulminant-myocarditis",
+			"hfpef-intermediate-probability"
+		],
+		"Valve disease and endocarditis": [
+			"aortic-stenosis",
+			"infective-endocarditis",
+			"rheumatic-fever-prevention"
+		],
+		"Aorta, blood vessels and lymphatics": [
+			"abdominal-aortic-aneurysm-screening",
+			"abdominal-aortic-aneurysm",
+			"aortic-dissection",
+			"takayasu-arteritis",
+			"varicose-veins",
+			"lymphoedema",
+			"carotid-stenosis-screening",
+			"lymphoedema-measurement",
+			"lymphoedema-systemic-signs",
+			"child-lymphoedema-function"
+		],
+		"Pulmonary hypertension": [
+			"pulmonary-arterial-risk-review"
+		],
+		"Congenital heart disease": [
+			"vsd-pulmonary-cath",
+			"fallot-hypercyanotic-spell"
+		],
+		"Vascular malformations": [
+			"naevus-simplex-review",
+			"forehead-port-wine",
+			"warm-facial-birthmark",
+			"cm-avm-family-imaging",
+			"venous-malformation-imaging",
+			"venous-malformation-coagulation",
+			"venous-malformation-compression",
+			"venous-malformation-excision",
+			"lymphatic-malformation-assessment",
+			"lymphatic-malformation-intervention",
+			"hht-brain-screening"
+		]
+	},
+	"Digestive system": {
+		"Oesophagus, stomach and endoscopy": [
+			"achalasia",
+			"dyspepsia",
+			"functional-dyspepsia",
+			"eosinophilic-oesophagitis",
+			"helicobacter-pylori",
+			"oesophageal-thrush",
+			"reflux-adults",
+			"swallowed-object",
+			"endoscopy-blood-thinners",
+			"helicobacter-test-of-cure"
+		],
+		"Diarrhoea, infection and malabsorption": [
+			"acute-diarrhoea-adults",
+			"chronic-diarrhoea",
+			"bowel-bacterial-overgrowth",
+			"c-difficile",
+			"giardia-amoeba",
+			"coeliac-diagnosis",
+			"coeliac-follow-up",
+			"coeliac-disease-screening",
+			"breath-test-high-baseline",
+			"breath-test-substrate"
+		],
+		"Inflammatory bowel disease and diverticulitis": [
+			"acute-severe-ulcerative-colitis",
+			"crohn-emergencies",
+			"diverticulitis",
+			"diverticulitis-older-people"
+		],
+		"Bowel function and colorectal care": [
+			"after-polyp-removal",
+			"anal-fissure",
+			"chronic-constipation",
+			"constipation-palliative-care",
+			"haemorrhoids-complicated",
+			"irritable-bowel-syndrome"
+		],
+		"Appendicitis, obstruction and hernias": [
+			"appendicitis-diagnosis",
+			"appendicitis-treatment",
+			"groin-hernia",
+			"sigmoid-volvulus"
+		],
+		"Hepatitis, liver injury and fatty liver": [
+			"acute-liver-failure",
+			"autoimmune-hepatitis",
+			"cholestatic-liver-disease",
+			"fatty-liver-fibrosis-check",
+			"fatty-liver-treatment",
+			"hepatitis-a-contact",
+			"liver-abscess",
+			"hepatitis-c-fibrosis"
+		],
+		"Cirrhosis and complications": [
+			"cirrhosis-clinic",
+			"cirrhosis-ascites",
+			"hepatic-encephalopathy",
+			"spontaneous-bacterial-peritonitis",
+			"varices-prevention",
+			"variceal-rebleeding"
+		],
+		"Gallbladder and pancreas": [
+			"acute-cholecystitis",
+			"gallbladder-polyp",
+			"gallstones",
+			"acute-pancreatitis",
+			"chronic-pancreatitis",
+			"pancreatic-cyst",
+			"pancreatic-enzymes",
+			"pancreatic-necrosis-escalation",
+			"silent-gallstone-exceptions"
+		]
+	},
+	"Skin and allergy": {
+		"Allergy, swelling and drug reactions": [
+			"allergic-rhinitis",
+			"angioedema",
+			"food-allergy",
+			"hereditary-angioedema",
+			"iron-infusion-reaction",
+			"severe-drug-rash",
+			"urticaria-treatment"
+		],
+		"Acne, dermatitis and inflammatory disease": [
+			"acne",
+			"bullous-pemphigoid",
+			"eczema",
+			"hidradenitis",
+			"lichen-sclerosus",
+			"psoriasis-systemic",
+			"itching-assessment",
+			"nappy-dermatitis",
+			"psoriasis-topical-review"
+		],
+		"Hair, pigmentation and skin lesions": [
+			"alopecia-areata",
+			"infantile-haemangioma",
+			"keloid",
+			"lipoedema",
+			"melasma",
+			"vitiligo",
+			"albinism-surveillance"
+		],
+		"Skin infections and parasites": [
+			"cellulitis",
+			"creeping-eruption",
+			"impetigo",
+			"mrsa-skin-infection",
+			"pilonidal-sinus",
+			"ringworm",
+			"scabies-care-home",
+			"scabies-treatment",
+			"shingles",
+			"warts",
+			"molluscum-care",
+			"nailfold-inflammation",
+			"cellulitis-referral-triage",
+			"impetigo-renal-warning"
+		],
+		"Ulcers and pressure injuries": [
+			"leg-ulcer",
+			"pressure-ulcer-prevention",
+			"va-pressure-risk",
+			"va-pressure-prevention",
+			"va-pressure-offloading",
+			"va-pressure-healing",
+			"va-pressure-adjuncts"
+		]
+	},
+	"Hormones": {
+		"Thyroid disease": [
+			"congenital-hypothyroidism",
+			"underactive-thyroid",
+			"hypothyroidism-older-heart",
+			"overactive-thyroid",
+			"thyroid-nodule",
+			"thyroid-storm",
+			"immunotherapy-thyroid",
+			"thyroid-function-screening"
+		],
+		"Adrenal disease and glucocorticoids": [
+			"adrenal-insufficiency",
+			"cushing-syndrome",
+			"glucocorticoid-stress-dose",
+			"phaeochromocytoma",
+			"stopping-glucocorticoids"
+		],
+		"Pituitary and growth": [
+			"acromegaly",
+			"growth-hormone-deficiency",
+			"immunotherapy-pituitary-adrenal",
+			"raised-prolactin"
+		],
+		"Calcium and parathyroid disorders": [
+			"high-calcium",
+			"low-calcium",
+			"hypoparathyroidism"
+		],
+		"Diabetes complications and hypoglycaemia": [
+			"low-blood-sugar-adults",
+			"type-2-diabetes-kidney-disease",
+			"diabetic-foot-arteries",
+			"diabetic-foot-ulcer"
+		],
+		"Reproductive hormones": [
+			"low-testosterone",
+			"menopause",
+			"pcos-diagnosis",
+			"pcos-treatment",
+			"premature-ovarian-insufficiency",
+			"menopausal-hormones-prevention"
+		]
+	},
+	"Kidneys and urinary tract": {
+		"Kidney function and protection": [
+			"acute-kidney-injury",
+			"chronic-kidney-disease-check",
+			"chronic-kidney-disease-treatment",
+			"kidneys-and-contrast",
+			"sglt2-kidney-disease",
+			"single-kidney",
+			"aki-diuretics",
+			"gadolinium-kidney-risk"
+		],
+		"Nutrition and diabetes in chronic kidney disease": [
+			"ckd-diet-potassium",
+			"ckd-protein-nutrition",
+			"ckd-glucose-monitoring",
+			"finerenone-potassium-review"
+		],
+		"Kidney care for Māori in New Zealand": [
+			"ckd-maori-risk",
+			"ckd-maori-coordination",
+			"ckd-maori-family-learning"
+		],
+		"Kidney care for First Nations Australians": [
+			"ckd-first-nations-screen",
+			"ckd-first-nations-referral",
+			"ckd-first-nations-travel",
+			"ckd-first-nations-education"
+		],
+		"Polycystic kidney disease": [
+			"polycystic-kidney",
+			"adpkd-genetic-results",
+			"adpkd-family-planning",
+			"adpkd-weight-support"
+		],
+		"Glomerular and systemic disease": [
+			"atypical-hus",
+			"lupus-nephritis",
+			"protein-in-urine-swelling",
+			"scleroderma-renal-crisis",
+			"glomerular-filtration-estimates",
+			"glomerular-protein-assessment",
+			"lupus-renal-maintenance"
+		],
+		"Sodium and potassium": [
+			"high-potassium",
+			"hyperkalaemia-raas-inhibitors",
+			"low-sodium"
+		],
+		"Infections, catheters and reflux": [
+			"catheter-urine-infection",
+			"dialysis-catheter-infection",
+			"kidney-infection",
+			"urine-infection-older-people",
+			"urine-reflux-children",
+			"complicated-uti-imaging",
+			"lower-uti-pretreatment-culture"
+		],
+		"Blood in urine and stones": [
+			"blood-in-urine",
+			"renal-colic",
+			"kidney-stone-prevention",
+			"stone-imaging-recurrence",
+			"stone-metabolic-tests",
+			"calcium-stone-diet",
+			"stone-early-drug-therapy",
+			"stone-citrate-review",
+			"renal-stone-operation"
+		],
+		"Bladder symptoms, prolapse and continence": [
+			"nocturia",
+			"overactive-bladder",
+			"prolapse-pessary",
+			"stress-incontinence"
+		],
+		"Prostate and penile health": [
+			"enlarged-prostate",
+			"peyronie-disease",
+			"prostatitis"
+		],
+		"Dialysis and vascular access": [
+			"incremental-haemodialysis",
+			"incremental-dialysis-review",
+			"peritoneal-dialysis-start",
+			"peritoneal-dialysis-prescription",
+			"fistula-infection-surveillance",
+			"home-dialysis-suitability"
+		]
+	},
+	"Bones, joints and pain": {
+		"Pain, back symptoms and fatigue": [
+			"chronic-low-back-pain",
+			"sciatica",
+			"chronic-multisymptom-illness",
+			"chronic-pain",
+			"complex-regional-pain",
+			"fibromyalgia",
+			"nerve-pain",
+			"opioids-for-pain"
+		],
+		"Fracture risk, osteoporosis and frailty": [
+			"falls-prevention",
+			"frailty-in-hospital",
+			"after-hip-fracture",
+			"osteoporosis-assessment",
+			"osteoporosis-screening",
+			"osteoporosis-treatment",
+			"paget-bone",
+			"steroids-and-bones",
+			"fracture-prevention-supplements"
+		],
+		"Knee, shoulder, wrist and foot problems": [
+			"cruciate-ligament",
+			"meniscus-tear",
+			"frozen-shoulder",
+			"shoulder-pain",
+			"scaphoid-fracture",
+			"plantar-heel-pain"
+		],
+		"Osteoarthritis": [
+			"osteoarthritis",
+			"va-oa-movement",
+			"va-oa-medicines",
+			"va-oa-injections",
+			"va-oa-procedures",
+			"osteoarthritis-imaging",
+			"osteoarthritis-gastroprotection",
+			"hip-replacement-consultation"
+		],
+		"Inflammatory arthritis and gout": [
+			"adult-still-disease",
+			"axial-spondyloarthritis",
+			"gout",
+			"hot-swollen-joint",
+			"rheumatoid-arthritis-start",
+			"rheumatoid-arthritis-difficult",
+			"polymyalgia-rheumatica",
+			"arthralgia-rheumatology-review"
+		],
+		"Psoriatic arthritis and targeted treatment": [
+			"psoriatic-arthritis",
+			"psa-baseline-tests",
+			"psa-infection-risk",
+			"psa-tb-biologics",
+			"psa-viral-hepatitis",
+			"psa-heart-risk",
+			"psa-demyelination",
+			"psa-eye-bowel",
+			"psa-surgery",
+			"psa-remission-taper"
+		],
+		"Systemic lupus erythematosus": [
+			"lupus-treatment",
+			"lupus-diagnosis",
+			"lupus-skin-care",
+			"lupus-antiphospholipid-risk",
+			"lupus-bone-protection",
+			"lupus-hypertension",
+			"lupus-remission-review"
+		],
+		"Connective tissue disorders and vasculitis": [
+			"myositis",
+			"sjogren-disease",
+			"systemic-sclerosis-lung",
+			"systemic-sclerosis-raynaud",
+			"anca-vasculitis",
+			"behcet-disease"
+		],
+		"Amputation and rehabilitation": [
+			"leg-amputation-rehabilitation",
+			"va-arm-rehabilitation",
+			"va-arm-prosthesis",
+			"va-arm-phantom-pain"
+		]
+	},
+	"Lungs and breathing": {
+		"Cough, asthma and airway disease": [
+			"cough-adults",
+			"asthma-adults",
+			"asthma-attack-adults",
+			"allergic-aspergillosis",
+			"bronchiectasis-adults",
+			"primary-ciliary-dyskinesia",
+			"cftr-f508del-combinations",
+			"mild-asthma-exacerbation-risk",
+			"asthma-reversibility-uncertain",
+			"asthma-written-plan"
+		],
+		"Chronic obstructive pulmonary disease": [
+			"copd-stable",
+			"copd-exacerbation",
+			"va-copd-risk",
+			"va-copd-steroid-review",
+			"va-copd-oxygen",
+			"va-copd-rehabilitation",
+			"copd-screening"
+		],
+		"Respiratory infections": [
+			"bird-flu",
+			"flu-contact",
+			"flu-treatment",
+			"hospital-pneumonia",
+			"pneumocystis-pneumonia",
+			"pneumonia-adults",
+			"whooping-cough",
+			"pneumonia-low-score-admission",
+			"hospital-pneumonia-duration"
+		],
+		"Pleural disease": [
+			"collapsed-lung",
+			"fluid-around-the-lung",
+			"pus-in-the-chest"
+		],
+		"Fibrosis and systemic disease": [
+			"pulmonary-fibrosis",
+			"rheumatic-disease-lungs",
+			"sarcoidosis"
+		],
+		"Oxygen, sleep and acute breathing problems": [
+			"ards",
+			"breathlessness-palliative-care",
+			"oxygen-at-home",
+			"pulmonary-embolism-at-home",
+			"sleep-apnoea",
+			"swimming-induced-pulmonary-oedema",
+			"sleep-apnoea-screening",
+			"covid-prone-assessment"
+		]
+	},
+	"Blood": {
+		"Anaemia and iron status": [
+			"anaemia-thresholds",
+			"haemoglobin-adjustment",
+			"high-ferritin",
+			"iron-deficiency-anaemia",
+			"large-red-cells",
+			"low-platelets",
+			"menstruation-iron-prevention"
+		],
+		"Red cell disorders": [
+			"haemolytic-anaemia",
+			"polycythaemia-vera",
+			"sickle-cell-crisis"
+		],
+		"Bleeding, haemophilia and platelets": [
+			"bleeding-disorder-pregnancy",
+			"haemophilia-bleed",
+			"haemophilia-joint",
+			"low-ferritin",
+			"thrombotic-thrombocytopenic-purpura",
+			"haemophilia-inhibitor-review"
+		],
+		"Venous thrombosis and prevention": [
+			"clot-prevention-hospital",
+			"deep-vein-thrombosis",
+			"thrombophilia-testing"
+		]
+	},
+	"Brain and nerves": {
+		"Stroke and rehabilitation": [
+			"stroke-first-hours",
+			"basilar-artery-stroke",
+			"lacunar-stroke",
+			"stroke-rehabilitation",
+			"aphasia",
+			"pneumonia-after-stroke",
+			"spasticity-after-stroke",
+			"swallowing-after-stroke",
+			"stroke-decompression-review",
+			"cadasil-diagnostic-confirmation",
+			"moyamoya-imaging-review",
+			"moyamoya-bypass-review",
+			"ich-surgical-consultation",
+			"ich-temperature-monitoring",
+			"ruptured-aneurysm-treatment-choice",
+			"cerebral-venous-thrombosis-imaging"
+		],
+		"Migraine and headache treatment": [
+			"cluster-headache",
+			"va-cluster-prevention",
+			"medication-overuse-headache",
+			"migraine-attack",
+			"migraine-prevention",
+			"tension-type-headache",
+			"va-headache-rehabilitation",
+			"va-headache-toxin",
+			"va-migraine-cgrp",
+			"va-migraine-procedures"
+		],
+		"Head, face and balance symptoms": [
+			"chiari-children",
+			"concussion-adults",
+			"facial-palsy",
+			"giant-cell-arteritis",
+			"intracranial-hypertension",
+			"trigeminal-neuralgia",
+			"vertigo"
+		],
+		"Epilepsy and seizures": [
+			"epilepsy-medicines",
+			"epilepsy-night-safety",
+			"long-seizure",
+			"child-convulsive-seizure-review"
+		],
+		"Consciousness, confusion and memory": [
+			"coma-after-cardiac-arrest",
+			"dementia-activity-mood",
+			"dementia",
+			"postoperative-delirium",
+			"sudden-confusion",
+			"transient-global-amnesia",
+			"cognitive-impairment-screening"
+		],
+		"Movement and neurodegenerative disease": [
+			"huntington-disease",
+			"motor-neuron-disease",
+			"parkinson-medicines",
+			"parkinson-night-bladder-pain",
+			"restless-legs",
+			"restless-legs-augmentation"
+		],
+		"Nerve, muscle and demyelinating disorders": [
+			"chronic-fatigue-syndrome",
+			"chronic-nerve-inflammation",
+			"guillain-barre-syndrome",
+			"multiple-sclerosis",
+			"myasthenia-gravis",
+			"neuromyelitis-optica"
+		],
+		"Infections and encephalitis": [
+			"autoimmune-encephalitis",
+			"neurocysticercosis",
+			"neurosyphilis",
+			"viral-encephalitis"
+		]
+	},
+	"Eyes, ears, nose and teeth": {
+		"Red eye, surface disease and infection": [
+			"cataract-dry-eye",
+			"dry-eye",
+			"endophthalmitis",
+			"infectious-keratitis",
+			"periorbital-cellulitis",
+			"red-eye"
+		],
+		"Vision, screening and eye disease": [
+			"diabetes-eye-check",
+			"glaucoma-open-angle",
+			"keratoconus-children",
+			"lazy-eye",
+			"myopia-children",
+			"thyroid-eye-disease",
+			"child-squint-referral",
+			"child-vision-urgent-referral",
+			"open-angle-glaucoma-screening",
+			"visual-acuity-screening-older-adults",
+			"retinal-laser-risk",
+			"glaucoma-trabeculectomy-review",
+			"cataract-operative-planning",
+			"retinal-dystrophy-family-testing",
+			"macular-neovascularisation-octa"
+		],
+		"Eye injuries": [
+			"eye-chemical-burn",
+			"eye-trauma-referral"
+		],
+		"Ear symptoms and hearing": [
+			"discharging-ear",
+			"hearing-loss-children",
+			"sudden-hearing-loss",
+			"tinnitus",
+			"age-related-hearing-screening",
+			"middle-ear-effusion-children",
+			"outer-ear-infection",
+			"newborn-hearing-retest"
+		],
+		"Nose, throat, voice and adenoids": [
+			"large-adenoids",
+			"sore-throat-emergency",
+			"vocal-fold-paralysis",
+			"nosebleed-care",
+			"tonsillitis-referral-review"
+		],
+		"Teeth, gums and jaw": [
+			"deep-tooth-decay",
+			"dental-infection-children",
+			"jaw-necrosis-prevention",
+			"knocked-out-tooth",
+			"pericoronitis",
+			"severe-gum-disease",
+			"gingivitis-periodontitis-primary-care",
+			"mouth-ulcer-referral",
+			"oral-health-primary-care",
+			"oral-thrush-primary-care",
+			"teething-infants",
+			"endodontic-restorability",
+			"odontogenic-facial-spread"
+		]
+	},
+	"Metabolism and weight": {
+		"Diabetes and metabolic emergencies": [
+			"type-2-diabetes-screening",
+			"type-2-diabetes-target",
+			"type-2-diabetes-medicines",
+			"diabetic-ketoacidosis",
+			"hyperosmolar-hyperglycaemic-state",
+			"argentina-fasting-glucose-confirmation",
+			"type-2-diabetes-capillary-monitoring",
+			"type-2-diabetes-education",
+			"type-2-diabetes-hba1c-review",
+			"type-2-diabetes-hypoglycaemia-review"
+		],
+		"Adult weight management": [
+			"obesity-adults",
+			"diabetes-weight-loss-surgery",
+			"adult-weight-review-interval",
+			"bariatric-nutrition-follow-up",
+			"obesity-activity-progression",
+			"obesity-consent-stigma",
+			"obesity-food-plan",
+			"very-low-energy-diet-suitability",
+			"weight-care-mood-monitoring",
+			"weight-care-sleep",
+			"weight-management-behaviour-goals",
+			"weight-regain-after-goal",
+			"diabetes-bariatric-procedure"
+		],
+		"Undernutrition and deficiencies": [
+			"older-adult-undernutrition",
+			"vitamin-b12-deficiency",
+			"vitamin-d-deficiency-screening",
+			"adult-nutrition-rescreen",
+			"adult-feeding-access-duration"
+		],
+		"Food, salt and fortification": [
+			"free-sugars-intake",
+			"fruit-vegetables-fibre",
+			"sodium-potassium-food",
+			"lower-sodium-salt",
+			"iodised-salt-coverage",
+			"edible-oil-fortification",
+			"staple-grain-fortification",
+			"food-insecurity-screening"
+		],
+		"Inherited metabolic disorders": [
+			"fabry-disease",
+			"phenylketonuria"
+		]
+	},
+	"Pharmacogenetics": {
+		"Infections and respiratory disease": [
+			"pgx-abacavir",
+			"pgx-aminoglycosides",
+			"pgx-atazanavir",
+			"pgx-efavirenz",
+			"pgx-ivacaftor",
+			"pgx-voriconazole-adults",
+			"pgx-voriconazole-children"
+		],
+		"Analgesia and anesthesia": [
+			"pgx-allopurinol",
+			"pgx-codeine-tramadol",
+			"pgx-hydrocodone",
+			"pgx-longer-nsaids",
+			"pgx-malignant-hyperthermia",
+			"pgx-meloxicam",
+			"pgx-shorter-nsaids"
+		],
+		"Antidepressants and ADHD": [
+			"pgx-atomoxetine-adults",
+			"pgx-atomoxetine-children",
+			"pgx-citalopram",
+			"pgx-fluvoxamine",
+			"pgx-paroxetine",
+			"pgx-secondary-tricyclics",
+			"pgx-sertraline",
+			"pgx-tertiary-tricyclics",
+			"pgx-venlafaxine",
+			"pgx-vortioxetine"
+		],
+		"Statins": [
+			"pgx-atorvastatin",
+			"pgx-fluvastatin",
+			"pgx-lovastatin",
+			"pgx-pitavastatin",
+			"pgx-pravastatin",
+			"pgx-rosuvastatin",
+			"pgx-simvastatin"
+		],
+		"Cancer treatment and transplantation": [
+			"pgx-azathioprine",
+			"pgx-fluoropyrimidines",
+			"pgx-mercaptopurine",
+			"pgx-tacrolimus",
+			"pgx-tamoxifen",
+			"pgx-thioguanine"
+		],
+		"Antiseizure medicines": [
+			"pgx-carbamazepine-first",
+			"pgx-carbamazepine-limited",
+			"pgx-carbamazepine-prior",
+			"pgx-oxcarbazepine-first",
+			"pgx-oxcarbazepine-prior",
+			"pgx-phenytoin-first",
+			"pgx-phenytoin-prior"
+		],
+		"Antiplatelets and blood pressure": [
+			"pgx-clopidogrel-acs-pci",
+			"pgx-clopidogrel-neurovascular",
+			"pgx-clopidogrel-other-cardiac",
+			"pgx-hydralazine",
+			"pgx-metoprolol"
+		],
+		"G6PD deficiency and hemolysis": [
+			"pgx-g6pd-high",
+			"pgx-g6pd-low",
+			"pgx-nitrofurantoin",
+			"pgx-primaquine"
+		],
+		"Digestive symptoms": [
+			"pgx-ondansetron",
+			"pgx-proton-pump-inhibitors"
+		]
+	}
+}

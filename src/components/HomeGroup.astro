@@ -3,16 +3,22 @@
 import type { diagrams } from '../lib/library';
 
 interface Group {
+	id: string;
 	name: string;
 	entries: typeof diagrams;
 }
 type Props = Group & { groups?: Group[] };
-const { name, entries, groups } = Astro.props;
+const { id, name, entries, groups } = Astro.props;
 ---
 
 <details>
 	<summary>{name} ({entries.length})</summary>
 	{groups
 		? groups.map((g) => <Astro.self {...g} />)
-		: <ul>{entries.map((d) => <li><a href={d.href}>{d.title}</a>{d.diagram.status === 'draft' && ' (draft)'}<br />{d.diagram.summary}</li>)}</ul>}
+		: <ul id={id}>{entries.map((d) => <li><a href={d.href}>{d.title}</a>{d.diagram.status === 'draft' && ' (draft)'}<br />{d.diagram.summary}</li>)}</ul>}
 </details>
+
+<style>
+	/* A fragment inside the closed details opens its ancestors. Leave the heading visible. */
+	ul:target { scroll-margin-top: calc(var(--sl-nav-height) + 4rem); }
+</style>

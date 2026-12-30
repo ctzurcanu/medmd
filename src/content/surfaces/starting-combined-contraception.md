@@ -50,4 +50,4 @@ flowchart TD
 
 Point at a box to see the recommendation behind it.
 
-Other illnesses, such as migraine with aura or past blood clots, also matter; CDC lists them in its Medical Eligibility Criteria, which are not drawn here. See [ruling out pregnancy](../ruling-out-pregnancy/).
+Check eligibility for [migraine with aura](../mec-headaches/), [previous blood clots](../mec-thrombosis/) and [high blood pressure](../mec-hypertension/). See also [ruling out pregnancy](../ruling-out-pregnancy/).

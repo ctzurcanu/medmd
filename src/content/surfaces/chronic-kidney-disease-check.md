@@ -49,4 +49,4 @@ flowchart TD
 
 Point at a box to see the recommendation behind it.
 
-A sudden fall in kidney function is [another problem](../kidney-injury/). Treatment is in [slowing chronic kidney disease](../chronic-kidney-disease-treatment/).
+For a sudden fall in kidney function, see [acute kidney injury](../acute-kidney-injury/). Treatment is in [slowing chronic kidney disease](../chronic-kidney-disease-treatment/).

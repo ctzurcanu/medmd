@@ -13,13 +13,13 @@ diagram:
   stages: [Diagnosis]
   patients: [Adults]
   boxes:
-    s: [va-sleep-2025/stop]
-    t: [va-sleep-2025/stop]
-    o: [va-sleep-2025/sym]
-    p_: [va-sleep-2025/stop]
-    more_: [va-sleep-2025/risk]
-    two: [va-sleep-2025/stop]
-    ins_: [va-sleep-2025/ins]
+    s: [va-osa-2025/stop]
+    t: [va-osa-2025/stop]
+    o: [va-osa-2025/sym]
+    p_: [va-osa-2025/stop]
+    more_: [va-osa-2025/risk]
+    two: [va-osa-2025/stop]
+    ins_: [va-osa-2025/ins]
     drive: none
     stop_: none
     test_: none

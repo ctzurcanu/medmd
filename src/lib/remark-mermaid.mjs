@@ -41,6 +41,12 @@ export default function remarkMermaid({ base = '/', strict = false } = {}) {
 		visit(tree, 'code', (node) => {
 			if (node.lang === 'mermaid') blocks.push(node);
 		});
+		// Diagram pages remove their trailing slash in the browser. Resolve sibling
+		// links at build time so both forms work, including under a Pages base path.
+		if (blocks.length) visit(tree, 'link', (node) => {
+			const sibling = node.url.match(/^\.\.\/([a-z0-9-]+)\/?$/);
+			if (sibling) node.url = `${folder}diagrams/${sibling[1]}/`;
+		});
 		for (const node of blocks) {
 			const drawn = (queue = queue.then(() => draw(node.value, file, folder, strict)));
 			node.type = 'html';

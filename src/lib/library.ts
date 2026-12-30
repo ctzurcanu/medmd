@@ -6,6 +6,7 @@
  */
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { ANAMNESIS, TOPICS } from '../content.config';
+import subtopics from '../data/subtopics.json';
 
 export type Surface = CollectionEntry<'surfaces'>;
 export type Diagram = NonNullable<Surface['data']['diagram']>;
@@ -103,17 +104,41 @@ export const anamnesis = group(ANAMNESIS, (d) => d.diagram.anamnesis);
 /** The other diagrams under their topics, in the order of TOPICS. */
 export const topics = group(TOPICS, (d) => (d.diagram.anamnesis ? undefined : d.diagram.topic));
 
-/** The list of diagrams: each entry is a topic, or a group of categories. Every diagram is in it once. */
+// Keep the counts and alphabetical order of the medical index. A misplaced
+// diagram must not disappear from navigation or appear in two subgroups.
+const sections: Record<string, Record<string, string[]>> = subtopics;
+for (const name of Object.keys(sections)) {
+	if (!topics.some((topic) => topic.name === name)) throw new Error(`Unknown topic in subtopics.json: ${name}`);
+}
+function subdivide(topic: (typeof topics)[number]) {
+	const section = sections[topic.name];
+	if (!section) return undefined;
+	const remaining = new Set(topic.entries.map((d) => d.id));
+	const groups = Object.entries(section).map(([name, ids]) => {
+		for (const id of ids) {
+			if (!remaining.delete(id)) throw new Error(`[${topic.name} / ${name}] Duplicate or misplaced diagram: ${id}`);
+		}
+		return { name, entries: topic.entries.filter((d) => ids.includes(d.id)) };
+	});
+	if (remaining.size) throw new Error(`[${topic.name}] Assign a group in subtopics.json for ${[...remaining].join(', ')}`);
+	return groups;
+}
+
+const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+/** The same clinical classification and anchors drive the home page and sidebar. */
 export const tree = [
 	{ name: 'Anamnesis', groups: anamnesis, entries: anamnesis.flatMap((a) => a.entries) },
-	...topics.map((t) => ({ ...t, groups: undefined })),
-].filter((t) => t.entries.length);
+	...topics.map((t) => ({ ...t, groups: subdivide(t) })),
+].filter((t) => t.entries.length).map((topic) => {
+	const id = 'topic-' + slug(topic.name);
+	return { ...topic, id, groups: topic.groups?.map((g) => ({ ...g, id: id + '-' + slug(g.name) })) };
+});
 
 /** The other surfaces: the anatomy atlas and other tools. */
 export const tools = surfaces.filter((s) => !s.data.diagram).map((s) => ({ id: s.id, title: text(s.data.title), href: `${base}tools/${s.id}` }));
 
 type Entry = (typeof diagrams)[number];
-const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const facet = (title: string, values: (d: Entry) => string[]) => {
 	const groups = new Map<string, Entry[]>();
 	for (const d of diagrams) for (const v of new Set(values(d))) groups.set(v, [...(groups.get(v) ?? []), d]);

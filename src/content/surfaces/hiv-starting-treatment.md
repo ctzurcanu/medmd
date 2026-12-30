@@ -1,8 +1,8 @@
 ---
-title: 'Starting HIV treatment'
+title: 'Starting HIV treatment in South African hospitals'
 license: za-ndoh
 diagram:
-  summary: 'When to start, and with what.'
+  summary: 'South African guidance for adults weighing at least 30 kg, with separate timing for TB meningitis and other TB.'
   topic: Infections
   status: draft
   drafted: 2026-12-27
@@ -27,27 +27,28 @@ columns:
     id: tx
     title: Diagram
     items:
-      - { id: body, body: true, title: 'Starting HIV treatment' }
+      - { id: body, body: true, title: 'Starting HIV treatment in South African hospitals' }
   - { kind: evidence, id: ev, title: Recommendations }
 links: []
 ---
 
 ```mermaid
 flowchart TD
-  start["HIV confirmed"] --> oi{"Tuberculosis or<br/>cryptococcal meningitis?"}
+  start["HIV confirmed in an adult<br/>weighing at least 30 kg"] --> oi{"Tuberculosis or<br/>cryptococcal meningitis?"}
   oi -->|no| day["Start now, the same<br/>day if ready"]
-  oi -->|tuberculosis| tb{"CD4 under 50?"}
-  oi -->|cryptococcal| cr["Wait 4–6<br/>weeks"]
+  oi -->|TB meningitis| t8["Start at<br/>8 weeks"]
+  oi -->|Other TB| tb{"CD4 below 50 cells/mm³?"}
+  oi -->|Cryptococcal meningitis| cr["Wait 4–6<br/>weeks"]
   tb -->|yes| t2["Start within<br/>2 weeks"]
-  tb -->|no, or meningitis| t8["Start at<br/>8 weeks"]
-  day --> kid{"eGFR under 50?"}
+  tb -->|no| t8
+  day --> kid{"eGFR below 50 mL/min?"}
   t2 --> kid
   t8 --> kid
   cr --> kid
-  kid -->|no| tld["Tenofovir, lamivudine,<br/>dolutegravir"]
+  kid -->|no| tld["Tenofovir disoproxil,<br/>lamivudine and dolutegravir"]
   kid -->|yes| alt["Another choice without<br/>tenofovir disoproxil"]
 ```
 
-Point at a box to see the recommendation behind it.
+This pathway follows the South African adult hospital guideline. [WHO guidance for drug-susceptible TB](../tb-hiv-art-timing/) differs on timing. Check the applicable local protocol and medication interactions.
 
-Waiting applies from the start of treatment of the other infection. With rifampicin, dolutegravir is taken twice a day. See [cryptococcal screening](../cryptococcal-screening-hiv/).
+Waiting applies from the start of treatment of the other infection. When this dolutegravir regimen is used with rifampicin, the guideline specifies an extra dose 12 hours later through two weeks after TB treatment ends. See [cryptococcal screening](../cryptococcal-screening-hiv/).

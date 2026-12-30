@@ -5,6 +5,7 @@
  */
 import MobileMenuFooter from 'virtual:starlight/components/MobileMenuFooter';
 import { base, diagrams, index, tools, tree } from '../lib/library';
+import { sidebarURL } from '../lib/sidebar';
 import { relationTree } from '../lib/relation-tree';
 import DiagramGroup from './DiagramGroup.astro';
 import RelationNode from './RelationNode.astro';
@@ -13,13 +14,14 @@ const roots = await relationTree('en');
 const here = Astro.url.pathname.replace(/\/$/, '');
 const current = (href: string) => (here === href ? 'page' : undefined);
 const pages = [
+	{ href: `${base}guides`, title: 'Guidelines and pathways' },
 	{ href: `${base}sources`, title: 'Sources' },
 	{ href: `${base}coverage`, title: 'Sources checked' },
 	{ href: `${base}guide`, title: 'Adding a diagram' },
 ];
 ---
 
-<div class="rfr-trees">
+<div class="rfr-trees" data-sidebar={sidebarURL}>
 	<details open class="tree">
 		<summary>Diagrams ({diagrams.length})</summary>
 		<ul class="texts-tree wrap">
@@ -31,9 +33,9 @@ const pages = [
 		<ul class="texts-tree">
 			{index.map((f) => (
 				<li>
-					<details>
+					<details data-list={f.id}>
 						<summary>{f.title}</summary>
-						<ul>{f.values.map((v) => <li><a href={`${base}medical-index#${v.id}`} title={v.name}>{v.name}</a></li>)}</ul>
+						<ul><li><a href={`${base}medical-index#${f.id}`}>View in medical index</a></li></ul>
 					</details>
 				</li>
 			))}
@@ -53,8 +55,43 @@ const pages = [
 <div class="md:sl-hidden"><MobileMenuFooter /></div>
 
 <script>
+	import type { SidebarLists } from '../lib/sidebar';
 	import { COUNTS_EVENT, readCount, readHidden, writeHidden } from '../lib/relation-filter';
 	import { setText } from '../lib/set-text';
+
+	// Keep the current group in the HTML. Other lists share a single request, made on first use.
+	const sidebar = document.querySelector<HTMLElement>('[data-sidebar]')!;
+	let request: Promise<SidebarLists> | undefined;
+	async function loadLists(): Promise<SidebarLists> {
+		const response = await fetch(sidebar.dataset.sidebar!);
+		if (!response.ok) throw new Error(`Sidebar request failed (${response.status})`);
+		return response.json();
+	}
+	async function expand(group: HTMLDetailsElement) {
+		const id = group.dataset.list;
+		if (!id || !group.open) return;
+		try {
+			const lists = await (request ??= loadLists());
+			if (!lists[id]) return;
+			const links = lists[id].map(({ href, title }) => {
+				const link = document.createElement('a');
+				link.href = href;
+				link.textContent = link.title = title;
+				const item = document.createElement('li');
+				item.append(link);
+				return item;
+			});
+			group.querySelector('ul')!.replaceChildren(...links);
+			delete group.dataset.list;
+		} catch {
+			// The static link still reaches the group. Retry on the next expansion.
+			request = undefined;
+		}
+	}
+	sidebar.addEventListener('toggle', (event) => {
+		if (event.target instanceof HTMLDetailsElement) expand(event.target);
+	}, true);
+	for (const group of sidebar.querySelectorAll<HTMLDetailsElement>('details[open][data-list]')) expand(group);
 
 	// ---- Relation tree: checkboxes hide/show relation types everywhere ----
 	// A parent (any level) stands for the types below it: its checkbox sets them all, its count is their sum.

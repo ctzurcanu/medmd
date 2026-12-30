@@ -11,6 +11,7 @@ const base = process.env.BASE_PATH || '/';
 export default defineConfig({
 	site: process.env.SITE || 'https://example.github.io',
 	base,
+	redirects: { '/diagrams/kidney-trauma': `${base.replace(/\/?$/, '/')}diagrams/kidney-injury/` },
 	// `[words]{#id}` in Markdown makes a linkable mark (see src/lib/remark-marks.mjs)
 	// `$…$` and `$$…$$` are LaTeX, drawn by KaTeX when the site is built
 	// ```mermaid blocks are diagrams, drawn then too (see src/lib/remark-mermaid.mjs)

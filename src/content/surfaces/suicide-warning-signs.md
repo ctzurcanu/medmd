@@ -13,12 +13,12 @@ diagram:
   stages: [Screening]
   patients: [Adults, Adolescents]
   boxes:
-    see: [va-suicide-card-2024/direct]
-    quiet: [va-suicide-card-2024/indirect]
-    quiet2: [va-suicide-card-2024/indirect]
-    prot: [va-suicide-card-2024/risk]
-    means_: [va-suicide-card-2024/means]
-    after: [va-suicide-card-2024/care]
+    see: [va-suicide-2024/direct]
+    quiet: [va-suicide-2024/indirect]
+    quiet2: [va-suicide-2024/indirect]
+    prot: [va-suicide-2024/risk]
+    means_: [va-suicide-2024/mean]
+    after: [va-suicide-2024/care]
     stay: none
     any: none
     ask_: none

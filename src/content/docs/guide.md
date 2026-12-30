@@ -12,3 +12,5 @@ One `.md` file in `src/content/surfaces/` is one diagram. Copy `hypertension-scr
 6. **Fill in the categories** (`topic`, `conditions`, `specialties`, `systems`, `stages`, `patients`). The medical index is made from them, and `topic` is the heading in the list of diagrams (`TOPICS` in `src/content.config.ts`). A diagram about taking a history also gets `anamnesis:` with one of the categories in `ANAMNESIS`: it is then listed under Anamnesis instead of under its topic.
 7. **Join boxes to anatomy** under `links`: `{ from: 'box:risk', to: kidneys, type: shown-on-body }`. The parts are listed in the `anatomy` column, with ids from [Human Atlas](https://ctzurcanu.github.io/human-atlas/).
 8. **Review.** After a clinician has checked every box against its source, set `status: reviewed`, `reviewedBy` and `reviewedOn`.
+
+Use English for diagram titles, labels, notes and evidence cards. Keep the original publication title in its source record. When a topic has subgroups in `src/data/subtopics.json`, add the diagram’s filename without `.md` to the most relevant subgroup. The medical index can list the diagram under several conditions and specialties.

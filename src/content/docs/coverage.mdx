@@ -1,0 +1,158 @@
+---
+title: Which sources have been checked
+description: Publishers of medical guidelines, by country, with what each allows and what is still to do.
+---
+import { base, diagrams } from '../../lib/library';
+import catalogues from '../../data/catalogues.json';
+import records from '../../data/documents.json';
+
+export const cited = new Set(diagrams.flatMap((d) => d.documents)).size;
+export const used = new Set(diagrams.flatMap((d) => d.authorities)).size;
+export const collections = catalogues.flatMap((p) => p.collections);
+export const linked = collections.reduce((n, c) => n + (c.guides?.length ?? 0), 0);
+export const indexed = collections.filter((c) => c.guides?.length).length;
+export const works = [...records, ...collections.flatMap((c) => c.guides ?? [])];
+
+## External guidelines and pathways
+
+The <a href={`${base}guides`}>searchable directory</a> lists {collections.length} collections from {catalogues.length} publishers and {linked.toLocaleString('en')} individually indexed resources. The 29 December 2026 search covered international registries, national health ministries, guideline programmes, medical societies, reference networks and hospital pathways. It included searches in local languages and checks of publisher indexes for charts, algorithms and clinical protocols.
+
+The date beside a collection records when its listing was checked. Some publishers require registration or list older editions. Individual titles are indexed for {indexed} collections. The other {collections.length - indexed} link directly to a publisher’s catalogue or guide. A catalogue can include many more guides than are shown.
+
+The search prioritised official publications from public health agencies, medical societies, academic hospitals and specialist networks. International registries help find the original issuer. A hospital pathway reflects that hospital’s setting. The search does not cover every website, paywalled resource or unindexed local protocol.
+
+### How copies are counted
+
+Translations, mirrors and alternative formats of one publication share a record. A single record may support several English diagrams when they address different decisions. An independently authored protocol or a chapter that covers a different population can have its own entry.
+
+On 30 December 2026 the comparison covered extracted PDF text, publisher pages, publication identifiers, linked files and selected visual checks. Matching passages were checked for differences in age, setting and clinical steps. For example, the Chiapas and Sonora hypertension charts have the same pathway with different regional seals. Both links appear under one title. The diabetes and hyperosmolar syndrome pathways at Children’s Mercy share an assessment chart but have separate treatment algorithms.
+
+The build checks the registers together for repeated URLs, publication identifiers, recorded alternatives and repeated titles within a publisher. It also compares stored text fingerprints for {works.filter((w) => w.textHash).length.toLocaleString('en')} documents and guides. A fingerprint detects identical extracted text after normalising spaces and equivalent characters. Translation checks use the issuer, publication and edition details. A separate test compares diagram text, branch labels and destinations across all topics, ignoring node names and layout. Similar pathways still require comparison of their clinical decisions.
+
+### Remaining gaps
+
+Some comparisons relied on abstracts, rating tables or publisher records. Login screens, incomplete downloads and image-only files limit full-text matching. Translations without a shared identifier can still escape detection. Some official listings were visible in search results when direct requests failed, including Bolivia’s national standards and Jordan’s cardiovascular risk guide. The Kazakhstan catalogue needs JavaScript to browse. Older editions are included for reference. A link does not grant permission to adapt the guide.
+
+## Sources used for diagrams
+
+The {diagrams.length} diagrams cite {cited} distinct documents from {used} publishers. A citation means that at least one clinical decision is represented. A book can contain other decisions still to review.
+
+A diagram is an adaptation. It can only be made when the publisher or the licence of the article allows adaptations. The full list of documents is under <a href={`${base}sources`}>Sources</a>.
+
+## Used
+
+export const byRegion = Array.from(new Set(diagrams.flatMap(d => d.authorities))).reduce((regions, publisher) => {
+  const names = regions.get(publisher.region) ?? [];
+  names.push(publisher.short);
+  return regions.set(publisher.region, names);
+}, new Map());
+
+<table>
+  <thead><tr><th>Country or region</th><th>Publishers</th></tr></thead>
+  <tbody>
+    {[...byRegion].sort(([a], [b]) => a.localeCompare(b, 'en')).map(([region, names]) => (
+      <tr><td>{region}</td><td>{names.sort((a,b) => a.localeCompare(b, 'en')).join(', ')}</td></tr>
+    ))}
+  </tbody>
+</table>
+
+## Publications with partial coverage
+
+| Publisher | Country or region | Decisions covered and remaining gaps |
+|---|---|---|
+| Ministry of Health | Brazil | Dengue, syphilis testing, advanced HIV and leprosy. Check each protocol for its own adaptation licence. |
+| Pan American Health Organization | Americas | Arboviral illness, leishmaniasis and Chagas disease during immunosuppression. Further publications need individual checks. |
+| Ministry of Health | New Zealand | Adult weight management and opioid substitution treatment. Selected clinical decisions exclude administrative rules and third-party tools. |
+| SAMHSA | United States | Selected decisions from Treatment Improvement Protocol 63. Other protocols and third-party contributions require separate checks. |
+| National Cancer Institute | United States | Adult and childhood cancers, supportive care and end-of-life care. Gaps include rare cancers and childhood brain tumours. |
+| National Department of Health | South Africa | Adult hospital guidelines and selected paediatric and primary care decisions. Check the latest individual chapter revisions before using the collected editions. |
+| Clinical Pharmacogenetics Implementation Consortium | International | Structured prescribing data from ClinPGx. Some guidelines lack structured recommendations in the release examined. |
+| Public Health Agency of Canada | Canada | Selected sexual health and immunisation guidance under the Open Government Licence. Later NACI updates take priority over older chapter text. |
+| Ministry of Health | Argentina | Selected national guidelines, including preterm care, diabetes and heart attack pathways. Check the source and rights for each remaining publication. |
+
+## Reproduction allowed, adaptation not mentioned
+
+These listings need separate permission for adaptation.
+
+| Publisher | Country |
+|---|---|
+| European Centre for Disease Prevention and Control | European Union |
+| Ministry of Health, Uganda Clinical Guidelines | Uganda |
+| IMSS and CENETEC guidelines, for teaching within the national health system | Mexico |
+| Current Care (Käypä hoito) | Finland |
+| Directorate of Health: open data licence, but the meaning may not be changed | Norway |
+
+## Link only
+
+The licence, or the publisher, does not allow a diagram, or no permission was found.
+
+| Publisher | Country |
+|---|---|
+| [Hypertension Canada](https://hypertension.ca/) | Canada |
+| [Canadian Task Force on Preventive Health Care](https://canadiantaskforce.ca/) | Canada |
+| [European Society of Cardiology](https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/all-esc-practice-guidelines/) | Europe |
+| [European Society for Medical Oncology (ESMO Open)](https://www.esmo.org/) | Europe |
+| [European Resuscitation Council](https://www.erc.edu/) | Europe |
+| [World Allergy Organization](https://www.worldallergy.org/) | International |
+| [International Federation of Gynecology and Obstetrics (some guidelines)](https://www.figo.org/) | International |
+| [iCARDIO Alliance](https://pmc.ncbi.nlm.nih.gov/) | International |
+| [International Society on Thrombosis and Haemostasis](https://www.isth.org/) | International |
+| [Surviving Sepsis Campaign](https://www.sccm.org/) | International |
+| [Japan Association of Endocrine Surgery](https://pmc.ncbi.nlm.nih.gov/) | Japan |
+| [National Institute for Health and Care Excellence](https://www.nice.org.uk/guidance) | United Kingdom |
+| [Scottish Intercollegiate Guidelines Network](https://www.sign.ac.uk/) | United Kingdom |
+| [American Society of Hematology](https://www.hematology.org/) | United States |
+| [American Association for the Study of Liver Diseases](https://www.aasld.org/) | United States |
+| [American College of Gastroenterology](https://gi.org/) | United States |
+| Queensland Clinical Guidelines (no adaptations) | Australia |
+| Commission on Safety and Quality in Health Care (no adaptations) | Australia |
+| National Clinical Guidelines | Ireland |
+| National disease management guidelines (NVL) | Germany |
+| Guidelines database of the medical specialists | Netherlands |
+| Indian Council of Medical Research, treatment workflows | India |
+| NASCOP, HIV guidelines | Kenya |
+| Médecins Sans Frontières | International |
+| HIV.gov guidelines (no reuse statement found) | United States |
+
+## Adaptation rights still to check
+
+| Publisher | Country | Why |
+|---|---|---|
+| Haute Autorité de Santé | France | Care pathways located. Adaptation terms still to check |
+| Ministry of Health guidelines | Malaysia, Tanzania | The copyright page was not in the part that could be read |
+| GuíaSalud | Spain | No reuse terms found |
+| AWMF register | Germany | Terms differ for each guideline; those published in open journals are in the table below |
+| National Board of Health | Sweden, Denmark | Check reuse terms for each collection |
+| National guideline system (SNLG) | Italy | Check the national register separately from individual society guidelines |
+| Ministries and academies | Singapore, Hong Kong, Philippines, Thailand, Indonesia, Taiwan, Türkiye, Israel, Egypt, Nigeria, Ethiopia, Chile, Colombia, Peru | Check individual publications before adaptation |
+| Guideline collections in Chinese, Russian, Japanese and Arabic | | Check permissions and match translations to their original editions |
+
+## Open journal articles
+
+The earlier OpenAlex search found **7,487 candidate titles** for guidelines, consensus and position papers published since 2018. These leads have not been accepted into the directory. Each requires verification of the issuing body, article type, edition and licence, and comparison with existing publications.
+
+| Field | Diagrams at the time of the search | Open articles to look at |
+|---|---|---|
+| Cardiology | 42 | 425 |
+| Oncology | 126 | 378 |
+| Infectious diseases | 124 | 703 |
+| Surgery and orthopaedics | 123 | 997 |
+| Emergency and intensive care | 200 | 239 |
+| Lungs | 46 | 594 |
+| Brain and nerves | 73 | 220 |
+| Mental health | 61 | 275 |
+| Digestion and liver | 68 | 233 |
+| Hormones and metabolism | 69 | 399 |
+| Kidneys and urology | 61 | 137 |
+| Women and pregnancy | 113 | 166 |
+| Children | 132 | 116 |
+| Blood | 39 | 181 |
+| Joints and immune system | 49 | 344 |
+| Skin | 39 | 173 |
+| Eyes, ears and teeth | 57 | 197 |
+| Anaesthesia and pain | 29 | 95 |
+| Rehabilitation | 7 | 198 |
+| Radiology and laboratory | 10 | 316 |
+| Public health and general practice | 380 | 1,101 |
+
+A diagram can count in more than one field.

@@ -136,6 +136,7 @@ export const TOPICS = [
 	'Children and adolescents',
 	'Mental health and substance use',
 	'Bones, joints and pain',
+	'Pharmacogenetics',
 ] as const;
 
 /** The categories of "Anamnesis", the part of the list for history taking: what to ask, and what the answers mean. */
@@ -215,6 +216,7 @@ export const collections = {
 			title: z.string(),
 			short: z.string(),
 			url: z.url(),
+			variants: z.array(z.object({ kind: z.enum(['translation', 'mirror', 'format', 'setting']), title: z.string(), url: z.url() })).optional(),
 			// Left out when the document gives no date.
 			published: z.coerce.date().optional(),
 			license: reference('licenses'),
